@@ -1,0 +1,17 @@
+{
+  "_note": "首屏效能預算（位元組）。max 為硬上限；baseline 為 ratchet 基準（超過基準 10 KB 即失敗），用 node scripts/perf-budget.mjs --update 更新。",
+  "max": {
+    "eagerJsGz": 61440,
+    "cssGz": 20480,
+    "firstDataGz": 122880,
+    "terrainBytes": 262144,
+    "firstScreenBytes": 512000
+  },
+  "baseline": {
+    "eagerJsGz": 34493,
+    "cssGz": 4877,
+    "firstDataGz": 41751,
+    "terrainBytes": 145986,
+    "firstScreenBytes": 229713
+  }
+}

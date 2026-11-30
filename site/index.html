@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>歐陸時序 · Chronicles of Europa</title>
+<meta name="description" content="歐洲與地中海世界的歷史互動地圖：從西元前509年到今天，拖動時間軸看疆域變遷，點開城市、人物與戰役補課。">
+<meta name="theme-color" content="#efe4cb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./css/style.css">
+<!-- build:importmap -->
+<!-- build:modulepreload -->
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#atlas" data-i18n="site.skip">跳到地圖</a>
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="./">
+      <span class="seal" aria-hidden="true"><span>歐</span><span>陸</span></span>
+      <span class="brand-text">
+        <span class="brand-name" data-i18n="site.title">歐陸時序</span>
+        <span class="brand-sub" lang="en" data-lang-other data-i18n="site.subtitle">Chronicles of Europa</span>
+      </span>
+    </a>
+    <nav class="tools" data-i18n-attr="aria-label:header.tools" aria-label="工具">
+      <button id="btn-lang" class="tool-btn lang-btn" type="button" lang="en" data-lang-other data-i18n="header.lang" data-i18n-attr="aria-label:header.langAria,title:header.langAria" aria-label="切換為英文介面（Switch to English）">EN</button>
+      <div class="menu">
+        <button id="btn-layers" class="tool-btn" type="button" aria-expanded="false" aria-controls="layers-pop">
+          <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 18 7l-8 4.5L2 7zM3.6 10.2 10 13.8l6.4-3.6L18 11.1l-8 4.4-8-4.4z"/></svg>
+          <span class="tool-label" data-i18n="header.layers">圖層</span>
+        </button>
+        <div id="layers-pop" class="popover" role="group" aria-labelledby="layers-title" hidden>
+          <p class="popover-title" id="layers-title" data-i18n="layers.title">顯示圖層</p>
+          <label class="check"><input type="checkbox" data-layer="terrain" checked><span data-i18n="layers.terrain">地形暈渲</span></label>
+          <label class="check"><input type="checkbox" data-layer="rivers" checked><span data-i18n="layers.rivers">河流</span></label>
+          <label class="check"><input type="checkbox" data-layer="labels" checked><span data-i18n="layers.labels">地名標籤</span></label>
+          <label class="check"><input type="checkbox" data-layer="members"><span data-i18n="layers.members">帝國成員</span></label>
+        </div>
+      </div>
+      <button id="btn-about" class="tool-btn" type="button" data-i18n-attr="aria-label:header.aboutAria" aria-label="關於本站、資料來源與授權">
+        <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.8a8.2 8.2 0 1 1 0 16.4 8.2 8.2 0 0 1 0-16.4zm0 1.6a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2zM9 8.5h2v6H9zm1-3.4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+        <span class="tool-label" data-i18n="header.about">關於</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="stage" id="map">
+    <div class="map-controls" role="group" data-i18n-attr="aria-label:map.controls" aria-label="地圖縮放">
+      <button id="btn-zoom-in" class="icon-btn" type="button" data-i18n-attr="aria-label:map.zoomIn,title:map.zoomIn" aria-label="放大（＋）">＋</button>
+      <button id="btn-zoom-out" class="icon-btn" type="button" data-i18n-attr="aria-label:map.zoomOut,title:map.zoomOut" aria-label="縮小（－）">－</button>
+      <button id="btn-home" class="icon-btn" type="button" data-i18n-attr="aria-label:map.reset,title:map.reset" aria-label="回到全圖（0）">
+        <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 12 8.2 18 10l-6 1.8L10 18l-2-6.2L2 10l6-1.8z"/></svg>
+      </button>
+    </div>
+    <div class="map-scale" data-i18n-attr="aria-label:map.scale" aria-label="比例尺" role="img"><span class="map-scale-bar"></span><span class="map-scale-label"></span></div>
+    <p class="map-status" id="map-status" role="status" hidden></p>
+    <p class="map-attrib">
+      <span class="attrib-approx" data-i18n="attr.approx">疆界為示意性近似，非測繪邊界</span>
+      <span class="attrib-more">
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://github.com/DeanChensj/jiangshan-map" rel="noopener" target="_blank" data-i18n="attr.upstream">改作自江山時序</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <span data-i18n="attr.unofficial">非官方衍生專案</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://github.com/grapycalpis/europa-map/blob/main/data/SOURCES.md" rel="noopener" target="_blank" data-i18n="attr.sources">資料來源</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://github.com/grapycalpis/europa-map/blob/main/LICENSE" rel="noopener" target="_blank">GPL-3.0</a>
+      </span>
+    </p>
+    <aside id="panel" class="panel" hidden></aside>
+  </main>
+
+  <section id="timeline" class="timeline" data-i18n-attr="aria-label:timeline.aria" aria-label="時間軸年份"></section>
+</div>
+<noscript><p class="noscript">歐陸時序需要啟用 JavaScript 才能顯示互動地圖。</p></noscript>
+</body>
+</html>

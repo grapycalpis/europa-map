@@ -1,0 +1,296 @@
+{
+  "hb-world_100": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_100.geojson",
+    "sha256": "d3dba3d4988e481d6438821b7fad847946f7d549c602ebc5a3b49c508358f6ef",
+    "bytes": 1182426,
+    "fetched_at": "2026-11-30T15:03:22.861Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1000": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1000.geojson",
+    "sha256": "2140776fd7888c1d4a30e8f6debdaf56192cdf49587f3b6bb67841930ca82d29",
+    "bytes": 1040461,
+    "fetched_at": "2026-11-30T15:04:45.454Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1100": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1100.geojson",
+    "sha256": "8b038ee5ec8f032d01a67293e7cf08b7bd3ed58e00defc06af9144e67e708a86",
+    "bytes": 1065110,
+    "fetched_at": "2026-11-30T15:04:46.151Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1200": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1200.geojson",
+    "sha256": "2d6913ecedb38e269e41d249c87874d81e3e8d7351754821f57e627442d91525",
+    "bytes": 1050917,
+    "fetched_at": "2026-11-30T15:04:47.603Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1300": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1300.geojson",
+    "sha256": "a27985e60d936611d7933f0c30f1b52c36ef4a17225dfac25fb96abe40fa496f",
+    "bytes": 1021630,
+    "fetched_at": "2026-11-30T15:04:48.107Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1400": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1400.geojson",
+    "sha256": "c6b0efcb42d9520a1a724f981373296e84ea2c0a0527de7a06f8f9e2465eb6ec",
+    "bytes": 1053803,
+    "fetched_at": "2026-11-30T15:04:48.665Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1492": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1492.geojson",
+    "sha256": "b0e6b0f299fc7b191fd427547c83dec9808087d390304a37a32bc0357e97c1b8",
+    "bytes": 3468360,
+    "fetched_at": "2026-11-30T15:04:50.237Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1530": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1530.geojson",
+    "sha256": "984005809f085285a48318600e3a198274eb4679f5360ebfaead29da496e9f5b",
+    "bytes": 1401257,
+    "fetched_at": "2026-11-30T15:04:50.865Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1600": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1600.geojson",
+    "sha256": "7285c07eeedfda9048de5354ea1744d327b07614085e9696c5802bb54c86849c",
+    "bytes": 1680222,
+    "fetched_at": "2026-11-30T15:04:51.507Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1650": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1650.geojson",
+    "sha256": "e691a3b5bab4ca7a0629daffaf8cd31731ee76ad390b19dffc1c267b139de4e2",
+    "bytes": 1650748,
+    "fetched_at": "2026-11-30T15:04:52.106Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1715": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1715.geojson",
+    "sha256": "fdf5097dd21c30c9d7bfb1d5c2c2a11a5a39c397e6910116d7173580619f5b5a",
+    "bytes": 1695707,
+    "fetched_at": "2026-11-30T15:04:52.824Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1783": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1783.geojson",
+    "sha256": "7cfa92418a8628dffa41e386394b86fb6f93310e449d8261990f6903160c1060",
+    "bytes": 1668045,
+    "fetched_at": "2026-11-30T15:04:54.486Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1800": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1800.geojson",
+    "sha256": "51fcb6b1f1c361956a3fc24a9c646844ff88754842aa113780428fb4abcd5f2c",
+    "bytes": 1638994,
+    "fetched_at": "2026-11-30T15:04:55.265Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1815": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1815.geojson",
+    "sha256": "fb654f734583f550904cfa45f361e395c1a488c4960050da2632cb2ac7d1cd1e",
+    "bytes": 2413409,
+    "fetched_at": "2026-11-30T15:04:56.071Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1880": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1880.geojson",
+    "sha256": "4751e30d881d60d31479f5d016ff4d9c1df47e9bb18efaa3a5086601f68f76dc",
+    "bytes": 1302639,
+    "fetched_at": "2026-11-30T15:04:56.688Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1914": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1914.geojson",
+    "sha256": "5adf01da9a7c25c97d89236a90abe7c79ebe04f9dfe01f0cb975775172ad0caf",
+    "bytes": 1324797,
+    "fetched_at": "2026-11-30T15:04:57.200Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1920": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1920.geojson",
+    "sha256": "0ba12dcd8ef5c4477cb4fc76769faf6155c67da4b6fc1ad3176a0b0c98ec4ae9",
+    "bytes": 1603480,
+    "fetched_at": "2026-11-30T15:04:57.860Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1938": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1938.geojson",
+    "sha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813",
+    "bytes": 1637285,
+    "fetched_at": "2026-11-30T15:04:58.557Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1945": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1945.geojson",
+    "sha256": "3005839db7bcc5256d511b3abb01f1140c0cce245189bc5c28e7d557a47bc775",
+    "bytes": 1563965,
+    "fetched_at": "2026-11-30T15:04:59.265Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1960": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1960.geojson",
+    "sha256": "6067386755f8fc120a4fca44f198952a18da89cd062aa8013d5a0d08cbad8988",
+    "bytes": 1502004,
+    "fetched_at": "2026-11-30T15:04:59.919Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_1994": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1994.geojson",
+    "sha256": "5369249d6b9d37d1cb799a87eb7f48783587f6c3b9e6d24de35ff58a4935c216",
+    "bytes": 1952340,
+    "fetched_at": "2026-11-30T15:05:00.654Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_200": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_200.geojson",
+    "sha256": "ef811868efee04b5ae7cfe23538091f1cfa75534ecfad14d754d9cc690b2d2c7",
+    "bytes": 1165201,
+    "fetched_at": "2026-11-30T15:03:23.487Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_300": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_300.geojson",
+    "sha256": "86e6a21cd7a26230184abc57ed042bd9264b569b76406f79ace8618d625b3297",
+    "bytes": 1184706,
+    "fetched_at": "2026-11-30T15:03:24.005Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_400": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_400.geojson",
+    "sha256": "3a3cf57e1d117e81b49b9344af49b73fec0674aa14e7d1d1f1d345d08f9ce1f7",
+    "bytes": 1123300,
+    "fetched_at": "2026-11-30T15:03:24.599Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_500": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_500.geojson",
+    "sha256": "06f7512efec9151b91b5967e8bee3e2dacf8c623e8719de8c64a996bec5ec2c1",
+    "bytes": 968264,
+    "fetched_at": "2026-11-30T15:03:25.649Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_600": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_600.geojson",
+    "sha256": "e8d285de5d4257c55158979e866191d13464abc74e3082fb5f2065b357beec7a",
+    "bytes": 1025118,
+    "fetched_at": "2026-11-30T15:03:26.292Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_700": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_700.geojson",
+    "sha256": "bb66ebee15e57f5d43b0ca524dd9a230651bb821e7e002882b1981a25fd42a38",
+    "bytes": 966976,
+    "fetched_at": "2026-11-30T15:03:52.975Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_800": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_800.geojson",
+    "sha256": "9d046cdc4662109c3f803ae46e2c8cba941aa092ec86eccc7823e6cf1554920c",
+    "bytes": 977296,
+    "fetched_at": "2026-11-30T15:03:53.466Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_900": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_900.geojson",
+    "sha256": "f483b93e799d6518830ed6da6c3772c49170872d0f07515981a53e71d8dbc74c",
+    "bytes": 1056118,
+    "fetched_at": "2026-11-30T15:03:53.962Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc1": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc1.geojson",
+    "sha256": "830fac0104ebafff7b576333cd5ab4a9bf4b6f732ddf828cec47797cf65047cb",
+    "bytes": 1185421,
+    "fetched_at": "2026-11-30T15:03:22.228Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc100": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc100.geojson",
+    "sha256": "80ce07508ef86b4c4943193d7562578dc1150976bd0eb07581c620acf3044874",
+    "bytes": 958695,
+    "fetched_at": "2026-11-30T15:03:21.285Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc200": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc200.geojson",
+    "sha256": "e192a3330a7e51358b61a6bfffaf6ff3e9ebf4eb96b532a23632316e86066a80",
+    "bytes": 948654,
+    "fetched_at": "2026-11-30T15:03:20.516Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc300": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc300.geojson",
+    "sha256": "2183b95488761080d15bf01ce6a07dfed0c07e2ed2b9effd6783af7931019302",
+    "bytes": 942960,
+    "fetched_at": "2026-11-30T15:03:20.015Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc323": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc323.geojson",
+    "sha256": "3e90c33ce668d9559b52b501a8a8d5607e4cc86c4131dac30ae9aa4d6e9a7616",
+    "bytes": 888982,
+    "fetched_at": "2026-11-30T15:03:18.665Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc400": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc400.geojson",
+    "sha256": "7c657b265b2896744efa2c56dd66f0f4a8e647f9dd3c3fbe2c4575515e4b260b",
+    "bytes": 899211,
+    "fetched_at": "2026-11-30T15:03:17.526Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "hb-world_bc500": {
+    "url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_bc500.geojson",
+    "sha256": "f72bc06ca45a9f680f20ef6007aaccd13a929cd1b632bd0fb41f161cb51ba3f6",
+    "bytes": 915851,
+    "fetched_at": "2026-11-30T15:03:16.839Z",
+    "license": "GPL-3.0 (aourednik/historical-basemaps)"
+  },
+  "ne-admin0": {
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+    "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+    "bytes": 4930492,
+    "fetched_at": "2026-11-30T15:03:11.264Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  },
+  "ne-lakes": {
+    "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_lakes.zip",
+    "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+    "bytes": 2349685,
+    "fetched_at": "2026-11-30T14:50:24.238Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  },
+  "ne-land": {
+    "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+    "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "bytes": 3269070,
+    "fetched_at": "2026-11-30T14:50:12.831Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  },
+  "ne-rivers": {
+    "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip",
+    "sha256": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38",
+    "bytes": 2079507,
+    "fetched_at": "2026-11-30T14:50:17.414Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  },
+  "ne-rivers-europe": {
+    "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_europe.zip",
+    "sha256": "c730ccb4cbe21c1f03d006de4032a0dc69ade342de941d10aa1facab59019dbf",
+    "bytes": 599000,
+    "fetched_at": "2026-11-30T14:50:19.058Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  },
+  "ne-sr-hr": {
+    "url": "https://naciscdn.org/naturalearth/10m/raster/SR_HR.zip",
+    "sha256": "b2619fff2fc73c17152983c066adfaa25c4b626916b822bad2fae8bcd9be41a5",
+    "bytes": 44367365,
+    "fetched_at": "2026-11-30T14:51:31.005Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  }
+}

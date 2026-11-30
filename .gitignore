@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+reports/
+test-results/
+playwright-report/
+.DS_Store
+*.log
+.claude/settings.local.json

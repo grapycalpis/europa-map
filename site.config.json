@@ -1,0 +1,13 @@
+{
+  "siteName": { "zh": "歐陸時序", "en": "Chronicles of Europa" },
+  "baseUrl": "https://grapycalpis.github.io/europa-map/",
+  "basePath": "/europa-map/",
+  "defaultLang": "zh-TW",
+  "langs": ["zh-TW", "en"],
+  "upstream": {
+    "name": "江山時序 Jiangshan Atlas",
+    "repo": "https://github.com/DeanChensj/jiangshan-map",
+    "commit": "f2dbc59a65e8b26835852b1d6aefb44b180b2c0e"
+  },
+  "timeline": { "start": -509, "end": 2026 }
+}

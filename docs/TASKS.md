@@ -10,14 +10,14 @@
 - [x] `docs/PLAN.md`（2026-11-30 審核通過）
 
 ## 階段 1：骨架、引擎、底圖、時間軸、CI 骨架
-- [ ] Node 26、devDependency、Playwright Chromium
-- [ ] LICENSE、README（含改作聲明）、CLAUDE.md、site.config.json
-- [ ] `.claude/` hooks、6 個 skill、12 個 agent
-- [ ] `docs/url-protocol.md`
-- [ ] 最小版 lint：schema、markup、zh-tw、sources、wiki-url
-- [ ] Natural Earth 底圖與地形（geodata-engineer）
-- [ ] 投影器、SVG 圖層、相機、時間軸、router、i18n、手機版面（frontend-engineer）
-- [ ] ci.yml、deploy-pages.yml、效能基準
+- [x] Node 26、devDependency、Playwright Chromium
+- [x] LICENSE、README（含改作聲明）、CLAUDE.md、site.config.json
+- [x] `.claude/` hooks、6 個 skill、12 個 agent
+- [x] `docs/url-protocol.md`
+- [x] 最小版 lint：schema、markup、zh-tw、sources、wiki-url
+- [x] Natural Earth 底圖與地形（geodata-engineer）
+- [x] 投影器、SVG 圖層、相機、時間軸、router、i18n、手機版面（frontend-engineer）
+- [x] ci.yml、deploy-pages.yml、效能基準
 
 ## 階段 2：疆域快照
 - [ ] fetch、prepare-snapshot、36 個年份的 NAME 清單

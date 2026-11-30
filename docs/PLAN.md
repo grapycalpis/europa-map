@@ -82,13 +82,13 @@
    | `@playwright/test` | Apache-2.0 | QA | 原專案只用 `--dump-dom`，不能測互動 |
    | `opencc-js` | MIT + Apache-2.0 | 建置時取得簡繁字表，給 lint 用 | 不打包進網站 |
 
-6. **資料流**：
-   - 原始碼放 `data/`。
-   - 建置產物放 `site/data/`，被 gitignore。
+6. **資料流**（實作時調整：`site/` 是前端原始碼、直接上線；建置產物整包輸出到 `dist/`）：
+   - 原始碼放 `data/` 與 `site/`。
+   - `npm run build` 把 `site/` 複製到 `dist/`，產生 `dist/data/*`，並注入 import map。`dist/` 被 gitignore。
    - 下載快取放 `.cache/downloads/`，被 gitignore；下載網址和 sha256 鎖在 `data/sources/downloads.lock.json`。
    - 處理過的幾何和地形圖會 commit，所以 **CI 不需要連網**。
    - lint 和 `--check` 一律不寫檔。
-   - subagent 只跑唯讀的 `npm run check`。只有主 session 會跑會寫檔的 `npm run build`，避免多個 agent 同時寫 `site/data/` 互相衝突。
+   - subagent 只跑唯讀的 `npm run check`。需要預覽時，建置到自己的私有目錄：`node scripts/build/build.mjs --out .cache/build-<agent>`。只有主 session 會寫入 `dist/`。
 7. **部署路徑**：GitHub Pages 的網址是 `/europa-map/`。
    - 所有站內連結都是相對於 BASE 的相對路徑。
    - `npm run serve` 在本機也用 `/europa-map/` 前綴，讓開發環境和正式環境的路徑一樣。
@@ -426,6 +426,15 @@ Natural Earth 的細節：
 - 查核者只拿到出處和要驗證的主張，看不到作者的推理過程。
 - 每一筆都必須自己重新抓證據，不能只讀作者附的摘錄就判定通過。
 - final-auditor 盲查完成後才可以看先前的查核結果。
+
+**實作備註（階段 1）**：
+- 這個 session 啟動時，`.claude/` 還不存在，所以新建立的自訂 agent 沒有被載入，Agent 工具找不到這些類型。
+- 備援做法如下：
+  - 由 `general-purpose` agent 承擔角色。它開始工作前先讀 `.claude/agents/<role>.md` 和其中預載的 skills；model 與 effort 依角色定義，在派工時傳入。
+  - 主 session 派工後，立刻用 `node scripts/register-agent.mjs <agentId> <role>` 登錄角色，寫入 `.cache/agent-roles.json`。
+  - hooks 依登錄的角色套用寫入政策，並記錄帳本。尚未登錄的通用 agent 一律不能寫入。
+  - 角色定義裡的工具限制（例如查核者不能用 Bash）也改由 hook 強制。
+- 下次重新啟動 session 後，自訂 agent 會原生載入，hooks 會直接改用 `agent_type`，不需要另外處理。
 
 **獨立性是結構上的保證，不靠自律**：
 - **PreToolUse hook**（`guard-paths.mjs`）：hook 的輸入帶有 `agent_type`（已查證文件），用它比對寫入路徑。任何 agent 寫自己不該寫的路徑都會被拒，例如查核者改實體檔、作者寫查核檔。

@@ -1,0 +1,31 @@
+name: 史實或資料糾錯
+description: 回報年份、地點、譯名、疆界或出處的錯誤
+title: "[糾錯] "
+labels: [data-error]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 發生錯誤的頁面網址
+      description: 請直接複製網址列（含 ?year= 或 ?event= 等參數）
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 目前的內容
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: 應該是什麼
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 出處
+      description: 請附上著作與章節或頁碼；能附開放全文的網址更好
+    validations:
+      required: true

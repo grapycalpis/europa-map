@@ -1,0 +1,28 @@
+{
+  "name": "europa-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "歐陸時序 · Chronicles of Europa — 歐洲歷史互動地圖（改作自江山時序）",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "build": "node scripts/build/build.mjs",
+    "build:check": "node scripts/build/build.mjs --check",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/lint/index.mjs",
+    "lint": "node scripts/lint/index.mjs --strict",
+    "audit:sources": "node scripts/audit/sources.mjs",
+    "perf:budget": "node scripts/perf-budget.mjs",
+    "test:unit": "node --test tests/unit/",
+    "test:e2e": "playwright test",
+    "ci": "node scripts/ci.mjs",
+    "report:unlinked": "node scripts/report/unlinked-mentions.mjs",
+    "report:verification": "node scripts/report/verification.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "mapshaper": "0.8.15",
+    "opencc-js": "1.4.2"
+  }
+}

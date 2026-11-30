@@ -1,0 +1,33 @@
+{
+  "_note": "中國大陸用語清單（由 zh-tw-editor 維護）。term 用繁體字形；fields: prose＝只檢查顯示文字（不含別名），all＝連別名也檢查。except_regex 為例外樣式（命中的部分不算）。",
+  "terms": [
+    { "term": "信息", "prefer": "資訊／訊息", "severity": "error", "fields": "prose" },
+    { "term": "視頻", "prefer": "影片", "severity": "error", "fields": "prose" },
+    { "term": "軟件", "prefer": "軟體", "severity": "error", "fields": "prose" },
+    { "term": "網絡", "prefer": "網路", "severity": "warn", "fields": "prose", "note": "學術語境的「關係網絡」可接受" },
+    { "term": "默認", "prefer": "預設", "severity": "error", "fields": "prose" },
+    { "term": "鏈接", "prefer": "連結", "severity": "error", "fields": "prose" },
+    { "term": "加載", "prefer": "載入", "severity": "error", "fields": "prose" },
+    { "term": "用戶", "prefer": "使用者", "severity": "warn", "fields": "prose" },
+    { "term": "搜索", "prefer": "搜尋", "severity": "error", "fields": "prose" },
+    { "term": "打印", "prefer": "列印", "severity": "error", "fields": "prose" },
+    { "term": "屏幕", "prefer": "螢幕", "severity": "error", "fields": "prose" },
+    { "term": "菜單", "prefer": "選單", "severity": "error", "fields": "prose" },
+    { "term": "數據", "prefer": "資料", "severity": "warn", "fields": "prose", "note": "統計數字的「數據」可接受" },
+    { "term": "質量", "prefer": "品質", "severity": "warn", "fields": "prose", "note": "物理學的「質量」可接受" },
+    { "term": "公元", "prefer": "西元", "severity": "error", "fields": "prose" },
+    { "term": "奧斯曼", "prefer": "鄂圖曼", "severity": "error", "fields": "prose", "except_regex": "奧斯曼(?=一世|二世|貝伊|加齊)" },
+    { "term": "意大利", "prefer": "義大利", "severity": "error", "fields": "prose" },
+    { "term": "斯大林", "prefer": "史達林", "severity": "error", "fields": "prose" },
+    { "term": "丘吉爾", "prefer": "邱吉爾", "severity": "error", "fields": "prose" },
+    { "term": "那不勒斯", "prefer": "拿坡里", "severity": "error", "fields": "prose" },
+    { "term": "佛羅倫薩", "prefer": "佛羅倫斯", "severity": "error", "fields": "prose" },
+    { "term": "威斯特伐利亞", "prefer": "西發里亞", "severity": "error", "fields": "prose" },
+    { "term": "加洛林", "prefer": "卡洛林", "severity": "error", "fields": "prose" },
+    { "term": "伊斯坦布爾", "prefer": "伊斯坦堡", "severity": "error", "fields": "prose" },
+    { "term": "克羅地亞", "prefer": "克羅埃西亞", "severity": "error", "fields": "prose" },
+    { "term": "格魯吉亞", "prefer": "喬治亞", "severity": "error", "fields": "prose" },
+    { "term": "塞浦路斯", "prefer": "賽普勒斯", "severity": "error", "fields": "prose" },
+    { "term": "悉尼", "prefer": "雪梨", "severity": "error", "fields": "prose" }
+  ]
+}
