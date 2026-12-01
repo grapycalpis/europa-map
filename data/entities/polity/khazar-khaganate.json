@@ -1,0 +1,39 @@
+{
+  "id": "khazar-khaganate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "可薩汗國",
+    "en": "Khazar Khaganate"
+  },
+  "aliases": {
+    "zh": [
+      "哈扎爾汗國"
+    ],
+    "en": [
+      "Khazaria",
+      "Khazars"
+    ]
+  },
+  "wikidata": "Q2090473",
+  "time": {
+    "start": 650,
+    "end": 969,
+    "approx": true
+  },
+  "summary": {
+    "zh": "突厥系的可薩人於7世紀中葉立國，控制伏爾加河下游與北高加索草原，據載統治階層曾改宗猶太教。10世紀60年代遭[[kievan-rus|基輔羅斯]]擊潰而瓦解。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b5a26a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

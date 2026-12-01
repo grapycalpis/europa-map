@@ -1,0 +1,41 @@
+{
+  "id": "mamluk-sultanate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "馬木路克蘇丹國",
+    "en": "Mamluk Sultanate"
+  },
+  "aliases": {
+    "zh": [
+      "馬木路克王朝",
+      "馬穆魯克蘇丹國"
+    ],
+    "en": [
+      "Mamluks",
+      "Mamluke Sultanate"
+    ]
+  },
+  "wikidata": "Q282428",
+  "time": {
+    "start": 1250,
+    "end": 1517
+  },
+  "summary": {
+    "zh": "奴隸軍人出身的馬木路克1250年在埃及奪權，1260年在阿音札魯特擊敗蒙古，1291年攻陷阿卡，終結十字軍國家。統治埃及與敘利亞，1517年被[[ottoman-empire|鄂圖曼帝國]]征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "ayyubid-sultanate"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a98f5e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

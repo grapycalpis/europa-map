@@ -1,0 +1,12 @@
+{
+  "id": "czech-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "捷克", "en": "Czech Republic", "orig": [{ "lang": "cs", "text": "Česká republika" }] },
+  "aliases": { "zh": ["捷克共和國"], "en": ["Czechia"] },
+  "wikidata": "Q213",
+  "time": { "start": 1993 },
+  "summary": { "zh": "1993年[[czechoslovakia|捷克斯洛伐克]]和平分裂後成立，以布拉格為首都；1999年加入北約，2004年加入歐盟。", "en": "" },
+  "detail": { "predecessors": ["czechoslovakia"], "successors": [], "tint": "#7f8fa0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

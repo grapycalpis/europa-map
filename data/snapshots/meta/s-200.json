@@ -1,0 +1,15 @@
+{
+  "id": "s-200",
+  "year": -200,
+  "from": -201,
+  "to": -197,
+  "source": "hb:world_bc200@4b5039e5",
+  "caption": {
+    "zh": "前200年：[[roman-republic|羅馬]]剛贏得第二次布匿戰爭，[[carthage|迦太基]]退回北非，轉而與[[kingdom-of-macedonia|馬其頓]]開戰。",
+    "en": "200 BC: Rome, fresh from victory over Carthage, turns on Macedon."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從第二次布匿戰爭的和約（前201年）到庫諾斯克法萊會戰（前197年），之後馬其頓失去對希臘的主導。已知限制：上游未標示高盧、中歐與伊比利半島內陸的族群，只顯示為陸地；小亞細亞東部至高加索的本都、加拉太、卡帕多細亞、亞美尼亞等國被畫成一塊「諸小國」，無法個別點選；羅德島等愛琴海獨立城邦未標示；東色雷斯一塊上游標為「?」，已捨棄。",
+    "en": "Schematic approximation, not surveyed boundaries. Gaul and central Europe are unlabelled upstream; the minor states of Anatolia and the Caucasus are a single block."
+  }
+}

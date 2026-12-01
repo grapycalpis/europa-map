@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-hejaz",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "漢志王國", "en": "Kingdom of Hejaz", "orig": [{ "lang": "ar", "text": "المملكة الحجازية الهاشمية" }] },
+  "aliases": { "zh": [], "en": ["Hejaz"] },
+  "wikidata": "Q956357",
+  "time": { "start": 1916, "end": 1925 },
+  "summary": { "zh": "1916年麥加謝里夫胡笙發動阿拉伯起義、脫離[[ottoman-empire|鄂圖曼帝國]]後建立的王國，控制麥加與麥地那；1925年被內志的沙烏地家族征服，後併入[[saudi-arabia|沙烏地阿拉伯]]。", "en": "" },
+  "detail": { "predecessors": ["ottoman-empire"], "successors": ["saudi-arabia"], "tint": "#a0a070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

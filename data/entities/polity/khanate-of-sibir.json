@@ -1,0 +1,15 @@
+{
+  "id": "khanate-of-sibir",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西伯利亞汗國", "en": "Khanate of Sibir" },
+  "aliases": { "zh": ["失必兒汗國"], "en": ["Siberian Khanate", "Sibir Khanate"] },
+  "wikidata": null,
+  "time": { "start": 1468, "end": 1598, "approx": true },
+  "summary": {
+    "zh": "[[golden-horde|金帳汗國]]解體後在額爾齊斯河與托博爾河流域形成的韃靼汗國，以伊斯克爾為都，建國年代有15世紀60年代與90年代等說。1582年起遭葉爾馬克率領的哥薩克攻擊，1598年末代汗庫楚姆敗亡。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["golden-horde"], "successors": [], "parent": null, "members": [], "tint": "#8a9a86" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

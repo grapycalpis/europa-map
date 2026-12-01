@@ -1,0 +1,37 @@
+{
+  "id": "duchy-of-saxony",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "薩克森公國",
+    "en": "Duchy of Saxony"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Saxony",
+      "Stem duchy of Saxony"
+    ]
+  },
+  "wikidata": "Q164092",
+  "time": {
+    "start": 850,
+    "end": 1296,
+    "approx": true
+  },
+  "summary": {
+    "zh": "[[east-francia|東法蘭克]]的主要部族公國之一，919年公爵亨利一世當選德意志國王，開啟奧托王朝。1180年獅子亨利被廢後公國瓦解，名號轉移到易北河中游的維滕貝格一帶。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#9aa36e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

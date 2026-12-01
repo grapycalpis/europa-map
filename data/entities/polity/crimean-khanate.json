@@ -1,0 +1,15 @@
+{
+  "id": "crimean-khanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "克里米亞汗國", "en": "Crimean Khanate" },
+  "aliases": { "zh": ["克里木汗國"], "en": ["Khanate of Crimea"] },
+  "wikidata": "Q160440",
+  "time": { "start": 1441, "end": 1783, "approx": true },
+  "summary": {
+    "zh": "成吉思汗後裔哈吉·格來約1441年在克里米亞建立的汗國，脫離[[golden-horde|金帳汗國]]而自立。1470年代起成為[[ottoman-empire|鄂圖曼帝國]]的附庸，長期劫掠東歐，1783年被俄國兼併。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["golden-horde"], "successors": [], "parent": null, "members": [], "tint": "#b0906a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

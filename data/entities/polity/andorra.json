@@ -1,0 +1,15 @@
+{
+  "id": "andorra",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "安道爾", "en": "Andorra" },
+  "aliases": { "zh": ["安道爾公國"], "en": ["Principality of Andorra"] },
+  "wikidata": "Q228",
+  "time": { "start": 1278 },
+  "summary": {
+    "zh": "庇里牛斯山中的小國。1278年烏赫爾主教與富瓦伯爵簽訂共治協議，奠定兩位共治親王並立的體制，富瓦伯爵的權利後由法國元首承襲。1993年頒布憲法，成為議會制的共治公國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#9a7f8f" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

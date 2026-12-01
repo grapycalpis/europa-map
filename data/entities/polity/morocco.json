@@ -1,0 +1,12 @@
+{
+  "id": "morocco",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "摩洛哥", "en": "Morocco", "orig": [{ "lang": "ar", "text": "المغرب" }] },
+  "aliases": { "zh": ["摩洛哥王國"], "en": ["Kingdom of Morocco"] },
+  "wikidata": "Q1028",
+  "time": { "start": 1956 },
+  "summary": { "zh": "1956年結束法國與西班牙的保護統治而獨立，翌年蘇丹改稱國王；1975年起控制[[western-sahara|西撒哈拉]]大部分地區並主張主權，該地歸屬至今仍有爭議。", "en": "" },
+  "detail": { "predecessors": ["french-protectorate-in-morocco", "spanish-protectorate-in-morocco"], "successors": [], "tint": "#a8705a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

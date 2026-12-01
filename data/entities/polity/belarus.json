@@ -1,0 +1,12 @@
+{
+  "id": "belarus",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "白俄羅斯", "en": "Belarus", "orig": [{ "lang": "be", "text": "Беларусь" }] },
+  "aliases": { "zh": ["白俄羅斯共和國"], "en": ["Republic of Belarus", "Byelarus"] },
+  "wikidata": "Q184",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體時獨立，1994年起由同一位總統長期執政，並與[[russia|俄羅斯]]維持緊密的聯盟關係。", "en": "" },
+  "detail": { "predecessors": ["byelorussian-ssr"], "successors": [], "tint": "#8f9f7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

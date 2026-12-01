@@ -1,0 +1,15 @@
+{
+  "id": "duchy-of-milan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "米蘭公國", "en": "Duchy of Milan" },
+  "aliases": { "zh": ["米蘭"], "en": ["Milan", "Ducato di Milano"] },
+  "wikidata": "Q153529",
+  "time": { "start": 1395, "end": 1797 },
+  "summary": {
+    "zh": "1395年皇帝封吉安·加萊亞佐·維斯孔蒂為米蘭公爵而建立，後由斯福爾扎家族繼承，為倫巴底富庶之邦。16世紀成為法國與哈布斯堡爭奪的焦點，1535年起歸西班牙，1714年後歸奧地利，1797年併入[[cisalpine-republic|奇薩爾皮尼共和國]]。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["cisalpine-republic"], "parent": "holy-roman-empire", "members": [], "tint": "#a3956b" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

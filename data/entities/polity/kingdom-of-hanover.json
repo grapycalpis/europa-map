@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-hanover",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "漢諾威王國", "en": "Kingdom of Hanover", "orig": [{ "lang": "de", "text": "Königreich Hannover" }] },
+  "aliases": { "zh": ["漢諾威"], "en": ["Hanover"] },
+  "wikidata": "Q164079",
+  "time": { "start": 1814, "end": 1866 },
+  "summary": { "zh": "1814年由選侯國升格為王國，與英國共奉一君至1837年，因不許女性繼承而分離；1866年普奧戰爭中站在奧地利一方，戰後被[[kingdom-of-prussia|普魯士]]吞併。", "en": "" },
+  "detail": { "predecessors": ["electorate-of-hanover"], "successors": ["kingdom-of-prussia"], "parent": "german-confederation", "tint": "#a8705f" },
+  "provenance": { "authored_by": "historian-modern" }
+}

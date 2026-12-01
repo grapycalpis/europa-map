@@ -1,0 +1,12 @@
+{
+  "id": "tunisia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "突尼西亞", "en": "Tunisia", "orig": [{ "lang": "ar", "text": "تونس" }] },
+  "aliases": { "zh": ["突尼西亞共和國", "突尼斯"], "en": ["Republic of Tunisia"] },
+  "wikidata": "Q948",
+  "time": { "start": 1956 },
+  "summary": { "zh": "1956年結束[[french-protectorate-of-tunisia|法國保護統治]]而獨立，翌年廢除貝伊君主制成立共和國；2010至2011年的革命推翻長期執政的總統，揭開「阿拉伯之春」序幕。", "en": "" },
+  "detail": { "predecessors": ["french-protectorate-of-tunisia"], "successors": [], "tint": "#9a7a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

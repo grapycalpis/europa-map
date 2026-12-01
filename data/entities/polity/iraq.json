@@ -1,0 +1,12 @@
+{
+  "id": "iraq",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "伊拉克", "en": "Iraq", "orig": [{ "lang": "ar", "text": "العراق" }] },
+  "aliases": { "zh": ["伊拉克共和國"], "en": ["Republic of Iraq"] },
+  "wikidata": "Q796",
+  "time": { "start": 1958 },
+  "summary": { "zh": "1958年革命推翻[[kingdom-of-iraq|伊拉克王國]]後成立的共和國，1968年起復興黨執政；1980至1988年兩伊戰爭，1990年入侵科威特，2003年美軍入侵推翻海珊政權。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-iraq"], "successors": [], "tint": "#b08a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

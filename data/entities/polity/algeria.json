@@ -1,0 +1,12 @@
+{
+  "id": "algeria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿爾及利亞", "en": "Algeria", "orig": [{ "lang": "ar", "text": "الجزائر" }] },
+  "aliases": { "zh": ["阿爾及利亞民主人民共和國"], "en": ["People's Democratic Republic of Algeria"] },
+  "wikidata": "Q262",
+  "time": { "start": 1962 },
+  "summary": { "zh": "1954至1962年獨立戰爭後脫離[[french-algeria|法國統治]]，長期由民族解放陣線主政；1990年代爆發內戰，今為非洲面積最大的國家。", "en": "" },
+  "detail": { "predecessors": ["french-algeria"], "successors": [], "tint": "#8a9a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

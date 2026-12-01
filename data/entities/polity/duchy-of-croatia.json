@@ -1,0 +1,39 @@
+{
+  "id": "duchy-of-croatia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "克羅埃西亞公國",
+    "en": "Duchy of Croatia"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Principality of Croatia",
+      "Dalmatian Croatia"
+    ]
+  },
+  "wikidata": "Q2576305",
+  "time": {
+    "start": 800,
+    "end": 925,
+    "approx": true
+  },
+  "summary": {
+    "zh": "達爾馬提亞內陸的克羅埃西亞人公國，9世紀先後受法蘭克與拜占庭影響，逐步取得自主。約925年托米斯拉夫稱王，成為[[kingdom-of-croatia|克羅埃西亞王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-croatia"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#6f97a6"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

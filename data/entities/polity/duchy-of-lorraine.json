@@ -1,0 +1,39 @@
+{
+  "id": "duchy-of-lorraine",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "洛林公國",
+    "en": "Duchy of Lorraine"
+  },
+  "aliases": {
+    "zh": [
+      "上洛林公國"
+    ],
+    "en": [
+      "Lorraine",
+      "Upper Lorraine"
+    ]
+  },
+  "wikidata": "Q155019",
+  "time": {
+    "start": 959,
+    "end": 1766,
+    "approx": true
+  },
+  "summary": {
+    "zh": "959年洛塔林吉亞分為上、下兩公國，上洛林即後來的洛林公國，夾處[[holy-roman-empire|神聖羅馬帝國]]與[[kingdom-of-france|法蘭西]]之間。1766年併入法國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#a87e6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

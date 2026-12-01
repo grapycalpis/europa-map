@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-tlemcen",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "特萊姆森王國", "en": "Kingdom of Tlemcen" },
+  "aliases": { "zh": ["扎揚王朝", "齊亞尼德王朝"], "en": ["Zayyanid dynasty", "Zayyanids", "Abdalwadids"] },
+  "wikidata": "Q17030701",
+  "time": { "start": 1235, "end": 1556 },
+  "summary": {
+    "zh": "扎納塔柏柏人的扎揚王朝1235年脫離[[almohad-caliphate|穆瓦希德王朝]]，以特萊姆森為都，統治今阿爾及利亞西部。夾處[[marinid-sultanate|馬林王朝]]與[[hafsid-sultanate|哈夫斯王朝]]之間屢遭征服，1556年併入[[ottoman-empire|鄂圖曼]]治下的阿爾及爾。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["almohad-caliphate"], "successors": [], "parent": null, "members": [], "tint": "#94a07a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

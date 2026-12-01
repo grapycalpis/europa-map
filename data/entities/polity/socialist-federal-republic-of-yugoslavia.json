@@ -1,0 +1,12 @@
+{
+  "id": "socialist-federal-republic-of-yugoslavia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "南斯拉夫社會主義聯邦共和國", "en": "Socialist Federal Republic of Yugoslavia", "orig": [{ "lang": "sh", "text": "Socijalistička Federativna Republika Jugoslavija" }] },
+  "aliases": { "zh": ["南斯拉夫", "南斯拉夫聯邦人民共和國"], "en": ["Yugoslavia", "SFRY"] },
+  "wikidata": "Q83286",
+  "time": { "start": 1945, "end": 1992 },
+  "summary": { "zh": "二戰中狄托領導的游擊隊解放國土，1945年建立由六個共和國組成的聯邦；1948年與蘇聯決裂而走獨立路線，並參與發起不結盟運動；1991年起各共和國相繼獨立，聯邦解體。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-yugoslavia"], "successors": ["federal-republic-of-yugoslavia", "croatia", "slovenia", "bosnia-and-herzegovina", "north-macedonia"], "tint": "#7a7aa8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

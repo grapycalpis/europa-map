@@ -1,0 +1,12 @@
+{
+  "id": "jordan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "約旦", "en": "Jordan", "orig": [{ "lang": "ar", "text": "الأردن" }] },
+  "aliases": { "zh": ["外約旦酋長國", "約旦哈希姆王國"], "en": ["Emirate of Transjordan", "Hashemite Kingdom of Jordan"] },
+  "wikidata": "Q810",
+  "time": { "start": 1921 },
+  "summary": { "zh": "1921年英國在託管地內設立外約旦酋長國，由哈希姆家族統治；1946年獨立為王國，1950年併入約旦河西岸，1967年失去該地，1988年放棄對西岸的主權主張。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#a0906a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

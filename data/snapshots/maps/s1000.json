@@ -1,0 +1,417 @@
+{
+  "snapshot": "s1000",
+  "source": "hb:world_1000@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Fatimid Caliphate": {
+      "polity": "fatimid-caliphate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Peshemegs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "佩切涅格人",
+        "en": "Pechenegs"
+      },
+      "fix_note": "上游錯拼：Peshemegs 應為 Pechenegs（佩切涅格人）。"
+    },
+    "Kyivan Rus": {
+      "polity": "kievan-rus",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Byzantine Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Denmark-Norway": {
+      "polity": "kingdom-of-denmark",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "時代錯置：「丹麥－挪威」是1524至1814年的聯合王國。1000年斯沃爾德海戰後，挪威大部由拉德伯爵在丹麥國王宗主權下統治，故暫以丹麥王國標示。此 feature 另含整個格陵蘭，但當時諾斯人只在西南沿岸有兩處聚落，且並未臣屬丹麥，需 geodata-engineer 以 override 修正。"
+    },
+    "Caliphate of Córdoba": {
+      "polity": "caliphate-of-cordoba",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Buwayhid Emirates": {
+      "polity": "buyid-dynasty",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Holy Roman Empire": {
+      "polity": "holy-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Volga Bulgars": {
+      "polity": "volga-bulgaria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Kimek-Kipchak khaganate": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "基馬克－欽察部落聯盟",
+        "en": "Kimek–Kipchak confederation"
+      }
+    },
+    "Samis": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Kingdom of France": {
+      "polity": "kingdom-of-france",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Bulgar Khanate": {
+      "polity": "first-bulgarian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱錯誤：多瑙河保加利亞10世紀起君主已稱沙皇，不宜再稱汗國；此即第一保加利亞帝國。"
+    },
+    "Magyars": {
+      "polity": "kingdom-of-hungary",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游以族名標示；1000年伊什特萬一世加冕，匈牙利已成為王國。"
+    },
+    "Khazars": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "可薩人殘部",
+        "en": "Khazar remnants"
+      },
+      "fix_note": "時代錯置：可薩汗國在960年代遭基輔羅斯擊潰後瓦解，1000年時已不是有效的國家，改為文化區。"
+    },
+    "Poland": {
+      "polity": "duchy-of-poland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Makkura": {
+      "polity": "makuria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Sweden": {
+      "polity": "kingdom-of-sweden",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Karelians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "卡累利阿人",
+        "en": "Karelians"
+      }
+    },
+    "Armenia": {
+      "polity": "bagratid-armenia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Baltic tribes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波羅的諸部落",
+        "en": "Baltic tribes"
+      }
+    },
+    "England": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "León": {
+      "polity": "kingdom-of-leon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Celtic kingdoms": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛爾蘭與威爾斯諸王國",
+        "en": "Irish and Welsh kingdoms"
+      }
+    },
+    "Icelandic Commonwealth": {
+      "polity": "icelandic-commonwealth",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Suomi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭人",
+        "en": "Finns"
+      }
+    },
+    "Alans": {
+      "polity": "alania",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "此 feature 另含今摩爾多瓦一帶的一塊，那裡當時屬佩切涅格人活動範圍，與北高加索的阿蘭尼亞無關；同一 feature 無法拆分，需以 override 修正。"
+    },
+    "Kingdom of Georgia": {
+      "polity": "kingdom-of-abkhazia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "時代錯置：統一的喬治亞王國1008年才成立。1000年時此塊（以庫塔伊西為中心的西喬治亞）屬巴格拉特三世的阿布哈茲王國。"
+    },
+    "Burgandy": {
+      "polity": "kingdom-of-burgundy",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游錯拼：Burgandy 應為 Burgundy。1000年時勃艮第（亞爾）王國仍獨立，1032年才歸神聖羅馬帝國。"
+    },
+    "Scotland": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Prussians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古普魯士人",
+        "en": "Old Prussians"
+      }
+    },
+    "Castilla": {
+      "polity": "county-of-castile",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Duchy of Swabia": {
+      "merge_into": "Holy Roman Empire",
+      "fix_note": "士瓦本公國是神聖羅馬帝國的成員；上游只拆出這一個公國，為免造成帝國外框缺口，併入帝國，成員改列在 holy-roman-empire 的 detail.members。"
+    },
+    "Serbia": {
+      "polity": "duklja",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "此塊位於今赫塞哥維納與蒙特內哥羅一帶，1000年前後是杜克利亞（約萬·弗拉基米爾在位），塞爾維亞內陸此時已受保加利亞與拜占庭控制。"
+    },
+    "Pomerania": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波美拉尼亞人",
+        "en": "Pomeranians"
+      }
+    },
+    "Navarre": {
+      "polity": "kingdom-of-navarre",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Croatia": {
+      "polity": "kingdom-of-croatia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Duchy of Benevento": {
+      "polity": "duchy-of-benevento",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Emirate of Sicily": {
+      "polity": "emirate-of-sicily",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Shirvan": {
+      "polity": "shirvanshahs",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Sardinia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩丁尼亞諸法官領地",
+        "en": "Judicates of Sardinia"
+      }
+    },
+    "Britany": {
+      "polity": "duchy-of-brittany",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "kingdom-of-france",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游錯拼：Britany 應為 Brittany。"
+    },
+    "#46": {
+      "merge_into": "Scotland",
+      "fix_note": "上游未命名的蘇格蘭高地，屬阿爾巴（蘇格蘭）王國範圍，併入。"
+    },
+    "Kurs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "庫爾人",
+        "en": "Curonians"
+      }
+    },
+    "Aragón": {
+      "merge_into": "Navarre",
+      "fix_note": "1000年時阿拉貢仍是由潘普洛納（納瓦拉）國王統治的伯國，1035年才成為王國，併入納瓦拉。"
+    },
+    "Chuds": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "楚德人",
+        "en": "Chuds"
+      }
+    },
+    "Arran": {
+      "polity": "shaddadids",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "上游以地區名 Arran 標示；當時統治阿蘭地區的是以甘札為中心的沙達德王朝。"
+    },
+    "Cyprus": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "拜占庭965年收復賽普勒斯，上游畫成獨立區塊，併入拜占庭帝國。"
+    },
+    "Corsica": {
+      "merge_into": "Holy Roman Empire",
+      "fix_note": "上游畫成獨立區塊；科西嘉當時名義上屬義大利王國的托斯卡納邊區，實際由在地領主控制，暫併入神聖羅馬帝國。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Venice": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "#56": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未命名的埃維亞島，屬拜占庭帝國。"
+    },
+    "#59": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未命名的基克拉澤斯群島，屬拜占庭帝國。"
+    },
+    "Georgia": {
+      "drop": true,
+      "fix_note": "約20 km² 的碎片，位於第比利斯一帶，當時屬第比利斯埃米爾國，與喬治亞諸國無關，捨棄。"
+    }
+  }
+}

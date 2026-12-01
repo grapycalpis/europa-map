@@ -1,0 +1,12 @@
+{
+  "id": "spanish-protectorate-in-morocco",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西屬摩洛哥", "en": "Spanish protectorate in Morocco", "orig": [{ "lang": "es", "text": "Protectorado español de Marruecos" }] },
+  "aliases": { "zh": ["西班牙摩洛哥保護區"], "en": ["Spanish Morocco"] },
+  "wikidata": "Q457242",
+  "time": { "start": 1912, "end": 1956 },
+  "summary": { "zh": "1912年依法西兩國協議劃定的摩洛哥北部西班牙保護區，首府得土安，包括里夫山區；1921至1926年里夫戰爭在此爆發，1956年併入獨立的[[morocco|摩洛哥]]。", "en": "" },
+  "detail": { "predecessors": ["sultanate-of-morocco"], "successors": ["morocco"], "tint": "#c8a46a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

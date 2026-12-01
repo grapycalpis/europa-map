@@ -1,0 +1,12 @@
+{
+  "id": "italian-libya",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "義屬利比亞", "en": "Italian Libya", "orig": [{ "lang": "it", "text": "Libia italiana" }] },
+  "aliases": { "zh": [], "en": ["Libya"] },
+  "wikidata": "Q284568",
+  "time": { "start": 1912, "end": 1943 },
+  "summary": { "zh": "1911至1912年義土戰爭後，[[kingdom-of-italy|義大利]]從[[ottoman-empire|鄂圖曼帝國]]奪得的黎波里塔尼亞與昔蘭尼加，1934年合併為利比亞殖民地；1943年北非戰役後被英法軍隊占領。", "en": "" },
+  "detail": { "predecessors": ["ottoman-tripolitania"], "successors": ["british-military-administration-in-libya", "fezzan-ghadames-military-territory"], "tint": "#9ab07a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "s1100",
+  "year": 1100,
+  "from": 1096,
+  "to": 1102,
+  "source": "hb:world_1100@4b5039e5",
+  "caption": {
+    "zh": "1100年：第一次十字軍之後，[[seljuk-empire|塞爾柱]]分裂，[[almoravid-empire|穆拉比特王朝]]統治安達魯斯",
+    "en": "1100: after the First Crusade, the Seljuks fragment and the Almoravids rule al-Andalus"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游未畫出1098至1099年建立的十字軍國家，巴勒斯坦仍屬[[fatimid-caliphate|法蒂瑪王朝]]；神聖羅馬帝國內部諸邦未細分；高加索諸小國以文化區標示。本快照代表1096年第一次十字軍出發至1102年克羅埃西亞與匈牙利結成共主邦聯之間。"
+  }
+}

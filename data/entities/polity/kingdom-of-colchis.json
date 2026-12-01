@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-colchis",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "科爾基斯王國", "en": "Kingdom of Colchis" },
+  "aliases": { "zh": ["科爾基斯", "科爾喀斯"], "en": ["Colchis"] },
+  "wikidata": "Q183150",
+  "time": { "start": -600, "end": -100, "approx": true },
+  "summary": {
+    "zh": "黑海東岸、今喬治亞西部的古國，希臘神話中金羊毛的所在地。沿岸有希臘人的殖民城市，內陸由本地王公統治；約在前2世紀末至前1世紀初被本都的米特里達梯六世兼併。",
+    "en": "Ancient kingdom on the eastern Black Sea coast (western Georgia), land of the Golden Fleece; absorbed by Pontus around 100 BC."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#8fa06a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

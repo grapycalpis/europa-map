@@ -1,0 +1,15 @@
+{
+  "id": "republic-of-florence",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "佛羅倫斯共和國", "en": "Republic of Florence" },
+  "aliases": { "zh": ["佛羅倫斯"], "en": ["Florence", "Florentine Republic"] },
+  "wikidata": "Q148540",
+  "time": { "start": 1115, "end": 1532 },
+  "summary": {
+    "zh": "1115年托斯卡納女侯爵瑪蒂爾達死後逐步自治的城邦，以羊毛業與銀行業致富，是文藝復興的搖籃，1406年征服[[republic-of-pisa|比薩]]。15世紀起由梅迪奇家族掌權，1532年改制為佛羅倫斯公國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["grand-duchy-of-tuscany"], "parent": null, "members": [], "tint": "#b07f6e" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

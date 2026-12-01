@@ -1,0 +1,37 @@
+{
+  "id": "principality-of-serbia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "塞爾維亞公國",
+    "en": "Principality of Serbia"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Serbia",
+      "Early medieval Serbia"
+    ]
+  },
+  "wikidata": "Q13107370",
+  "time": {
+    "start": 780,
+    "end": 960,
+    "approx": true
+  },
+  "summary": {
+    "zh": "巴爾幹西部塞爾維亞人在弗拉斯季米羅維奇王朝治下的早期國家，周旋於[[byzantine-empire|拜占庭]]與[[first-bulgarian-empire|保加利亞]]之間，10世紀中葉查斯拉夫死後瓦解。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a3706f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

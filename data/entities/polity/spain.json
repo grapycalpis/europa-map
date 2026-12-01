@@ -1,0 +1,12 @@
+{
+  "id": "spain",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西班牙", "en": "Spain", "orig": [{ "lang": "es", "text": "Reino de España" }] },
+  "aliases": { "zh": ["西班牙王國"], "en": ["Kingdom of Spain"] },
+  "wikidata": "Q29",
+  "time": { "start": 1975 },
+  "summary": { "zh": "1975年佛朗哥去世後，[[francoist-spain|佛朗哥政權]]在國王主導下轉型為民主國家，1978年憲法確立議會君主制與自治區制度；1986年加入歐洲共同體。", "en": "" },
+  "detail": { "predecessors": ["francoist-spain"], "successors": [], "tint": "#c49c60" },
+  "provenance": { "authored_by": "historian-modern" }
+}

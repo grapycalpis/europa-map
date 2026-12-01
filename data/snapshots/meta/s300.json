@@ -1,0 +1,15 @@
+{
+  "id": "s300",
+  "year": 300,
+  "from": 293,
+  "to": 306,
+  "source": "hb:world_300@4b5039e5",
+  "caption": {
+    "zh": "300年：戴克里先的四帝共治下，[[roman-empire|羅馬帝國]]分區治理，東方的對手已換成[[sasanian-empire|薩珊帝國]]。",
+    "en": "AD 300: Diocletian's Tetrarchy divides the work of ruling Rome, whose eastern rival is now Sasanian Persia."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從四帝共治成立（293年）到君士坦提烏斯一世去世、四帝體制開始瓦解（306年）。已知限制：上游依四帝轄區把帝國切成四塊，這裡併為一個羅馬帝國；上游誤標為「帕提亞帝國」的區塊已改為薩珊帝國；日耳曼尼亞與東歐草原合成一塊無名區，只顯示為陸地。",
+    "en": "Schematic approximation, not surveyed boundaries. The four Tetrarchic zones are merged; upstream 'Parthian Empire' corrected to Sasanian."
+  }
+}

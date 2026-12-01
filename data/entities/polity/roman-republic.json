@@ -1,0 +1,15 @@
+{
+  "id": "roman-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "羅馬共和國", "en": "Roman Republic", "orig": [{ "lang": "la", "text": "Res publica Romana" }] },
+  "aliases": { "zh": ["羅馬共和", "古羅馬共和國"], "en": ["Res publica Romana", "Rome"] },
+  "wikidata": "Q17167",
+  "time": { "start": -509, "end": -27 },
+  "summary": {
+    "zh": "前509年驅逐末代國王後建立，由執政官、元老院與公民大會共治。從義大利中部的城邦逐步擴張，擊敗[[carthage|迦太基]]與希臘化諸國，稱霸地中海；前1世紀內戰不斷，前27年屋大維受封奧古斯都，轉為[[roman-empire|羅馬帝國]]。",
+    "en": "Rome under consuls, Senate and assemblies from 509 BC; conquered the Mediterranean and became the Roman Empire under Augustus in 27 BC."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#a0524a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

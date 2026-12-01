@@ -1,0 +1,8 @@
+{
+  "entity": "western-sahara",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "preview", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://www.icj-cij.org/case/61",
+      "note": "國際法院官方案件頁概述1975年10月16日諮詢意見，結論為提交法院的材料與資訊未能確立西撒哈拉領土與摩洛哥王國之間有任何領土主權聯繫，摘錄逐字相符，支持主張；諮詢意見全文 PDF 回應 403 無法開啟，因此以 loc 所指的案件概述確認。" }
+  ]
+}

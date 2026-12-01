@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-kush",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "庫施王國", "en": "Kingdom of Kush" },
+  "aliases": { "zh": ["庫施", "麥羅埃王國", "古實"], "en": ["Kush", "Meroë", "Meroe", "Kingdom of Meroë"] },
+  "wikidata": "Q241790",
+  "time": { "start": -785, "end": 350, "approx": true },
+  "summary": {
+    "zh": "尼羅河中游努比亞的王國，前8世紀曾征服埃及，建立第二十五王朝。後來先以納帕塔、再以麥羅埃為都，發展出自己的麥羅埃文字；約在4世紀中葉衰亡，一說與阿克蘇姆的入侵有關。",
+    "en": "Nubian kingdom on the middle Nile that ruled Egypt as the 25th Dynasty; later centred on Meroë, declining in the mid-4th century AD."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#7a5a4a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

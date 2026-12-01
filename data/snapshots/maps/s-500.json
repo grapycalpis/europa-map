@@ -1,0 +1,252 @@
+{
+  "snapshot": "s-500",
+  "source": "hb:world_bc500@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#4": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯諸部落",
+        "en": "Arab tribes"
+      },
+      "fix_note": "上游未命名的阿拉伯半島北部；s-200 的同一區塊上游標為 Arabs，此處沿用為文化區標籤，不當作國家。"
+    },
+    "#8": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的斯堪地那維亞；s-400 的同一區塊上游標為 Germanic tribes，此處沿用。日耳曼語族於此時的形成仍有爭議，僅作示意。"
+    },
+    "#10": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      },
+      "fix_note": "上游未命名的不列顛與愛爾蘭；s-400 的同一區塊上游標為 Celts，此處沿用。島嶼鐵器時代居民何時可稱為凱爾特人仍有爭議，僅作示意。"
+    },
+    "#30": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的日德蘭半島與北德意志沿海；與斯堪地那維亞同列為日耳曼諸部落（雅斯托夫文化圈），僅作示意。"
+    },
+    "Saharan pastoral nomads": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      }
+    },
+    "Achaemenid Empire": {
+      "polity": "achaemenid-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Carthaginian Empire": {
+      "polity": "carthage",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Plain-Pottery culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "素面陶文化",
+        "en": "Plain-Pottery culture"
+      }
+    },
+    "Illyrians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "伊利里亞人",
+        "en": "Illyrians"
+      }
+    },
+    "Brushed Pottery culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "刷紋陶文化",
+        "en": "Brushed Pottery culture"
+      }
+    },
+    "Bell-shaped burials culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "鐘形墓文化",
+        "en": "Bell-shaped burials culture"
+      }
+    },
+    "Greek city-states": {
+      "polity": "greek-city-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Milograd culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "米洛格勒文化",
+        "en": "Milograd culture"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Eastern Masurian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "東馬祖里文化",
+        "en": "Eastern Masurian culture"
+      }
+    },
+    "Meroe": {
+      "polity": "kingdom-of-kush",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游以都城麥羅埃（Meroe）為名；政權是庫施王國，s-400 上游即標為 Kush，統一對應。"
+    },
+    "Pomeranian culture ": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波美拉尼亞文化",
+        "en": "Pomeranian culture"
+      },
+      "fix_note": "上游 NAME 結尾多一個空格（鍵照錄以便比對），標籤去除空格。"
+    },
+    "Boii": {
+      "polity": "etruscan-city-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "時代錯置：此塊在亞平寧山北麓的艾米利亞，前500年是伊特拉斯坎人的波河平原屬地（費爾西納，今波隆那）。波利比烏斯《歷史》2.17 說伊特拉斯坎人是波河平原最早的居民，後被凱爾特人逐出；李維 5.34–35 把高盧人南下上推到老塔克文在位時，但波伊人屬於較晚的一波。主流看法把波伊人定居此地放在前400年前後，故改為伊特拉斯坎諸城邦。"
+    },
+    "Western Masurian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西馬祖里文化",
+        "en": "Western Masurian culture"
+      }
+    },
+    "Etrurians": {
+      "polity": "etruscan-city-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游拼作 Etrurians，通稱 Etruscans（伊特拉斯坎人）；伊特拉斯坎是多個獨立城邦組成的聯盟，對應到集合實體。"
+    },
+    "Curonians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西波羅的文化（庫爾蘭）",
+        "en": "Western Balts (Courland)"
+      },
+      "fix_note": "時代錯置：庫爾蘭人（Curonians）之名要到9世紀的文獻才出現；此處改以地區稱呼當地的西波羅的文化。"
+    },
+    "Sabini": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩賓人",
+        "en": "Sabines"
+      }
+    },
+    "Samnites": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩莫奈人",
+        "en": "Samnites"
+      }
+    },
+    "Sambian-Nothangian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "桑比亞－納坦吉亞文化",
+        "en": "Sambian-Natangian culture"
+      }
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Rome": {
+      "polity": "roman-republic",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游只標城市名 Rome；前509年後的政權是羅馬共和國。上游只畫出羅馬城一帶，拉丁姆其餘地區留為無名區塊。"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "novgorod-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "諾夫哥羅德共和國",
+    "en": "Novgorod Republic"
+  },
+  "aliases": {
+    "zh": [
+      "諾夫哥羅德"
+    ],
+    "en": [
+      "Novgorod",
+      "Lord Novgorod the Great"
+    ]
+  },
+  "wikidata": "Q151536",
+  "time": {
+    "start": 1136,
+    "end": 1478
+  },
+  "summary": {
+    "zh": "1136年諾夫哥羅德市民驅逐王公，形成由市民大會與大主教主導的城市共和國，掌控北方毛皮貿易並與漢薩商人往來。蒙古時期向[[golden-horde|金帳汗國]]納貢，1478年被[[grand-duchy-of-moscow|莫斯科大公國]]兼併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7f9a70"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

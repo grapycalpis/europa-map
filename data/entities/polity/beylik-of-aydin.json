@@ -1,0 +1,39 @@
+{
+  "id": "beylik-of-aydin",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "艾登侯國",
+    "en": "Beylik of Aydın"
+  },
+  "aliases": {
+    "zh": [
+      "艾丁侯國"
+    ],
+    "en": [
+      "Aydinids",
+      "Beylik of Aydin"
+    ]
+  },
+  "wikidata": "Q717112",
+  "time": {
+    "start": 1308,
+    "end": 1426,
+    "approx": true
+  },
+  "summary": {
+    "zh": "[[sultanate-of-rum|羅姆蘇丹國]]解體後在安那托利亞西部愛琴海岸興起的突厥侯國，以伊茲密爾一帶為據點從事海上劫掠。1390年被[[ottoman-empire|鄂圖曼]]兼併，安卡拉戰役後復國，1426年再遭吞併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b08a70"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

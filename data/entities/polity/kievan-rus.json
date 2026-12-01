@@ -1,0 +1,38 @@
+{
+  "id": "kievan-rus",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "基輔羅斯",
+    "en": "Kievan Rus'"
+  },
+  "aliases": {
+    "zh": [
+      "羅斯"
+    ],
+    "en": [
+      "Kyivan Rus",
+      "Rus"
+    ]
+  },
+  "wikidata": "Q1108445",
+  "time": {
+    "start": 882,
+    "end": 1240
+  },
+  "summary": {
+    "zh": "882年奧列格奪取基輔，建立以基輔為中心的東斯拉夫國家。988年弗拉基米爾一世接受[[byzantine-empire|拜占庭]]的東正教；12世紀後分裂為諸公國，1240年蒙古攻陷基輔。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a07a58"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

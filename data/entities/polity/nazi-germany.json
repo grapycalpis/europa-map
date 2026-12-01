@@ -1,0 +1,12 @@
+{
+  "id": "nazi-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "納粹德國", "en": "Nazi Germany", "orig": [{ "lang": "de", "text": "Deutsches Reich" }] },
+  "aliases": { "zh": ["第三帝國", "德國"], "en": ["Third Reich", "German Reich"] },
+  "wikidata": "Q7318",
+  "time": { "start": 1933, "end": 1945 },
+  "summary": { "zh": "1933年希特勒出任總理後建立的納粹黨獨裁政權，1938年併吞[[austria|奧地利]]與蘇台德區，1939年入侵波蘭引發第二次世界大戰並進行種族滅絕；1945年戰敗無條件投降。", "en": "" },
+  "detail": { "predecessors": ["weimar-republic"], "successors": ["allied-occupied-germany"], "tint": "#7a6f5f" },
+  "provenance": { "authored_by": "historian-modern" }
+}

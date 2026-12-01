@@ -1,0 +1,12 @@
+{
+  "id": "mauritania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "茅利塔尼亞", "en": "Mauritania", "orig": [{ "lang": "ar", "text": "موريتانيا" }] },
+  "aliases": { "zh": ["茅利塔尼亞伊斯蘭共和國"], "en": ["Islamic Republic of Mauritania"] },
+  "wikidata": "Q1025",
+  "time": { "start": 1960 },
+  "summary": { "zh": "原屬[[french-west-africa|法屬西非]]，1960年11月獨立為伊斯蘭共和國；1976至1979年曾控制[[western-sahara|西撒哈拉]]南部，後放棄對該地的主張。", "en": "" },
+  "detail": { "predecessors": ["french-west-africa"], "successors": [], "tint": "#a89a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

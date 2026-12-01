@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-lysimachus",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "利西馬科斯王國", "en": "Kingdom of Lysimachus" },
+  "aliases": { "zh": ["利西馬庫斯王國", "色雷斯王國"], "en": ["Lysimachian kingdom"] },
+  "wikidata": null,
+  "time": { "start": -306, "end": -281, "approx": true },
+  "summary": {
+    "zh": "繼業者利西馬科斯以色雷斯為核心的王國，前306或305年稱王。伊普蘇斯會戰後奪得小亞細亞大部，一度兼領[[kingdom-of-macedonia|馬其頓]]；前281年在庫魯佩迪安敗於[[seleucid-empire|塞琉古]]而戰死，王國隨之瓦解。",
+    "en": "Thracian-based realm of the Diadochus Lysimachus; gained most of Asia Minor after Ipsus and collapsed when he fell at Corupedium (281 BC)."
+  },
+  "detail": { "predecessors": ["kingdom-of-macedonia"], "successors": ["seleucid-empire"], "parent": null, "members": [], "tint": "#7a8f5f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

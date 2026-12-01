@@ -1,0 +1,35 @@
+{
+  "id": "aghlabid-emirate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿格拉布王朝",
+    "en": "Aghlabid Emirate"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Aghlabids"
+    ]
+  },
+  "wikidata": "Q207600",
+  "time": {
+    "start": 800,
+    "end": 909
+  },
+  "summary": {
+    "zh": "800年[[abbasid-caliphate|阿拔斯哈里發]]委任易卜拉欣·伊本·阿格拉布治理伊夫里奇亞（今突尼西亞），其家族世襲成為半獨立王朝。827年起進攻西西里，909年被[[fatimid-caliphate|法蒂瑪王朝]]推翻。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7fa38a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

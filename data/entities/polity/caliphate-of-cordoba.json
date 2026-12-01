@@ -1,0 +1,37 @@
+{
+  "id": "caliphate-of-cordoba",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "哥多華哈里發國",
+    "en": "Caliphate of Córdoba"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Caliphate of Cordoba"
+    ]
+  },
+  "wikidata": "Q171740",
+  "time": {
+    "start": 929,
+    "end": 1031
+  },
+  "summary": {
+    "zh": "929年哥多華埃米爾自稱哈里發，與[[abbasid-caliphate|阿拔斯]]、[[fatimid-caliphate|法蒂瑪]]兩個哈里發國鼎足而立，安達魯斯文化臻於鼎盛。1009年後陷入內戰，1031年廢除哈里發，分裂為諸泰法小國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "emirate-of-cordoba"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6e9460"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

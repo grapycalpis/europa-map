@@ -1,0 +1,15 @@
+{
+  "id": "nogai-horde",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "諾蓋汗國", "en": "Nogai Horde" },
+  "aliases": { "zh": ["諾蓋部", "諾蓋帳"], "en": ["Nogais", "Mangit Horde"] },
+  "wikidata": "Q631210",
+  "time": { "start": 1440, "end": 1634, "approx": true },
+  "summary": {
+    "zh": "曼吉特部首領也迪古的後裔在伏爾加河與烏拉爾河之間建立的游牧汗國，15世紀中葉脫離[[golden-horde|金帳汗國]]而自立。16世紀後期分裂為大、小諾蓋，17世紀前期在卡爾梅克人壓力下瓦解。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["golden-horde"], "successors": [], "parent": null, "members": [], "tint": "#a8945e" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

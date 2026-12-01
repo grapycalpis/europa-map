@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-pergamon",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "帕加馬王國", "en": "Kingdom of Pergamon" },
+  "aliases": { "zh": ["帕加馬", "別迦摩", "阿塔羅斯王朝"], "en": ["Pergamon", "Pergamum", "Attalid kingdom"] },
+  "wikidata": "Q2022162",
+  "time": { "start": -282, "end": -133 },
+  "summary": {
+    "zh": "小亞細亞西部以帕加馬城為中心的王國，由阿塔羅斯王朝統治。菲勒泰羅斯於前282年脫離[[kingdom-of-lysimachus|利西馬科斯]]自立，歷代與[[roman-republic|羅馬]]結盟而壯大；前133年阿塔羅斯三世把王國遺贈羅馬。",
+    "en": "Attalid kingdom centred on Pergamon in western Asia Minor (from 282 BC); bequeathed to Rome by Attalus III in 133 BC."
+  },
+  "detail": { "predecessors": ["kingdom-of-lysimachus"], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#6f7fb0" },
+  "provenance": { "authored_by": "historian-classical" }
+}

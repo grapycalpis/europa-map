@@ -1,0 +1,15 @@
+{
+  "id": "nabataean-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "納巴泰王國", "en": "Nabataean Kingdom" },
+  "aliases": { "zh": ["納巴泰", "拿巴提王國", "納巴泰人"], "en": ["Nabataea", "Nabatean Kingdom", "Nabataeans"] },
+  "wikidata": "Q11029653",
+  "time": { "start": -168, "end": 106, "approx": true },
+  "summary": {
+    "zh": "阿拉伯西北部納巴泰人的王國，首都佩特拉，以掌控乳香與香料商路致富。第一位可考的國王阿雷塔斯一世見於前169/168年；106年被圖拉真併入[[roman-empire|羅馬帝國]]，設阿拉伯行省。",
+    "en": "Arab kingdom of the Nabataeans, capital Petra, enriched by the incense trade; annexed by Trajan as the province of Arabia in AD 106."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#c08a6a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

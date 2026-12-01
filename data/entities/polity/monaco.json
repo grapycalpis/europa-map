@@ -1,0 +1,15 @@
+{
+  "id": "monaco",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "摩納哥", "en": "Monaco" },
+  "aliases": { "zh": ["摩納哥公國"], "en": ["Principality of Monaco"] },
+  "wikidata": "Q235",
+  "time": { "start": 1297 },
+  "summary": {
+    "zh": "1297年[[republic-of-genoa|熱那亞]]的格里馬爾迪家族奪取摩納哥要塞，此後家族長期統治這片地中海岸小領地，先後受西班牙、法國保護。1861年獲法國承認獨立，至今仍為主權公國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#b46a72" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

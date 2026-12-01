@@ -1,0 +1,39 @@
+{
+  "id": "kingdom-of-navarre",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "納瓦拉王國",
+    "en": "Kingdom of Navarre"
+  },
+  "aliases": {
+    "zh": [
+      "潘普洛納王國"
+    ],
+    "en": [
+      "Kingdom of Pamplona",
+      "Navarre"
+    ]
+  },
+  "wikidata": "Q200262",
+  "time": {
+    "start": 824,
+    "end": 1620,
+    "approx": true
+  },
+  "summary": {
+    "zh": "以潘普洛納為中心的巴斯克王國，早期稱潘普洛納王國。11世紀初桑喬三世時稱霸基督教伊比利，後長期受法國王室影響。1512年南部被卡斯提爾吞併，北部延續至1620年併入法國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8f6f8a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

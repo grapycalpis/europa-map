@@ -7,6 +7,7 @@
 //   input  { year, source }  年份每次改變（拖曳、鍵盤、播放、程式）
 //   change { year }          一次操作結束（放開、按鍵、播放停止）
 //   play   { playing }       播放狀態改變
+// 快照提示：setSnapshotInfo(text, { nearest })，階段 2 由 main.js 依選到的快照呼叫。
 
 import { ERAS, addYears, clampYear, formatYear, eraOf } from '../core/years.js';
 import { buildScale, yearToFrac, fracToYear } from '../core/timescale.js';
@@ -55,6 +56,7 @@ export function createTimeline(root, { start, end, year = 1815, speed = 10 }) {
   playBtn.type = 'button';
   playBtn.setAttribute('aria-pressed', 'false');
   const yearEl = h('output', 'tl-year', head);
+  yearEl.dataset.testid = 'timeline-year';
   yearEl.setAttribute('aria-hidden', 'true'); // 螢幕閱讀器從 slider 的 valuetext 取得年份
   const eraEl = h('span', 'tl-era', head);
   const snapEl = h('span', 'tl-snap', head);
@@ -237,9 +239,10 @@ export function createTimeline(root, { start, end, year = 1815, speed = 10 }) {
     pause: () => setPlaying(false),
     setSpeed(n) { if (SPEEDS.includes(n)) { rate = n; speedSel.value = String(n); } },
     /** 階段 2：顯示「目前顯示 1815 年疆域」；傳 null 隱藏 */
-    setSnapshotInfo(text) {
+    setSnapshotInfo(text, { nearest = false } = {}) {
       snapEl.hidden = !text;
       snapEl.textContent = text || '';
+      snapEl.classList.toggle('is-nearest', !!nearest);
     },
     refreshText,
     scale,

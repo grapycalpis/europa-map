@@ -1,0 +1,15 @@
+{
+  "id": "duchy-of-modena-and-reggio",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "摩德納與雷焦公國", "en": "Duchy of Modena and Reggio" },
+  "aliases": { "zh": ["摩德納公國"], "en": ["Modena", "Duchy of Modena"] },
+  "wikidata": "Q252580",
+  "time": { "start": 1452, "end": 1859 },
+  "summary": {
+    "zh": "1452年埃斯特家族的博爾索受封摩德納與雷焦公爵，1598年失去費拉拉後以摩德納為都。拿破崙時期一度被廢，1814年由哈布斯堡－埃斯特家族復國，1859年在義大利統一戰爭中被推翻，其後併入[[kingdom-of-italy|義大利王國]]。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["kingdom-of-italy"], "parent": null, "members": [], "tint": "#8fa38a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

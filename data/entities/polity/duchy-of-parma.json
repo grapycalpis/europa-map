@@ -1,0 +1,20 @@
+{
+  "id": "duchy-of-parma",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "帕爾馬公國", "en": "Duchy of Parma", "orig": [{ "lang": "it", "text": "Ducato di Parma e Piacenza" }] },
+  "aliases": { "zh": ["帕爾馬與皮亞琴察公國", "帕馬公國"], "en": ["Duchy of Parma and Piacenza"] },
+  "wikidata": "Q165040",
+  "time": { "start": 1545, "end": 1859 },
+  "summary": {
+    "zh": "1545年教宗保祿三世從[[papal-states|教宗國]]劃出帕爾馬與皮亞琴察，封給其子皮耶路易吉·法爾內塞；1731年法爾內塞家族絕嗣後，先後由西班牙波旁家族、奧地利與波旁－帕爾馬支系統治。",
+    "en": "Duchy carved out of the Papal States in 1545 for the Farnese family; later held by Spanish Bourbons, Austria and the Bourbon-Parma line."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#b9a0c8"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

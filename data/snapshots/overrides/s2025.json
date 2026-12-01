@@ -1,0 +1,10 @@
+{
+  "snapshot": "s2025",
+  "note": "Natural Earth admin-0 預設是實際控制線版本。依本專案計畫，以國際普遍承認的邊界為準：把爭議區從實際控制國切出，成為獨立 feature。幾何取自 Natural Earth ne_10m_admin_0_disputed_areas，不自行繪製；由 historian 在 maps 中對應，並加上中性註記。約旦河西岸在 admin-0 中已經是獨立的 Palestine feature，所以不切。加薩走廊在簡化後有一部分落入 Israel，所以從兩個 feature 一起切出。",
+  "cut": [
+    { "source": "ne-disputed", "name": "Crimea", "from": ["Russia"] },
+    { "source": "ne-disputed", "name": "Golan Heights", "from": ["Israel"] },
+    { "source": "ne-disputed", "name": "W. Sahara", "admin": "Morocco", "from": ["Morocco"] },
+    { "source": "ne-disputed", "name": "Gaza", "from": ["Israel", "Palestine"] }
+  ]
+}

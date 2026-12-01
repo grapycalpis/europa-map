@@ -1,0 +1,12 @@
+{
+  "id": "emirate-of-nejd-and-hasa",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "內志與哈薩酋長國", "en": "Emirate of Nejd and Hasa", "orig": [{ "lang": "ar", "text": "إمارة نجد والأحساء" }] },
+  "aliases": { "zh": ["第三沙烏地國家", "內志蘇丹國"], "en": ["Sultanate of Nejd"] },
+  "wikidata": "Q96028967",
+  "time": { "start": 1902, "end": 1921 },
+  "summary": { "zh": "1902年沙烏地家族奪回利雅德後建立的酋長國，1913年從[[ottoman-empire|鄂圖曼帝國]]手中取得東部的哈薩；1921年改稱內志蘇丹國，為日後[[saudi-arabia|沙烏地阿拉伯]]的前身。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["saudi-arabia"], "tint": "#6a8a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

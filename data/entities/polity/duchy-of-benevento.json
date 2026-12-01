@@ -1,0 +1,38 @@
+{
+  "id": "duchy-of-benevento",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "貝內文托公國",
+    "en": "Duchy of Benevento"
+  },
+  "aliases": {
+    "zh": [
+      "貝內文托親王國"
+    ],
+    "en": [
+      "Principality of Benevento"
+    ]
+  },
+  "wikidata": "Q267816",
+  "time": {
+    "start": 571,
+    "end": 1077,
+    "approx": true
+  },
+  "summary": {
+    "zh": "[[kingdom-of-the-lombards|倫巴底王國]]在義大利南部設立的公國，774年王國滅亡後改稱親王國而保持獨立，後分出薩萊諾與卡普阿。11世紀遭諾曼人蠶食，1077年末代親王死後城市歸教宗。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b59a6d"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

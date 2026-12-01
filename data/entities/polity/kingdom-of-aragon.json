@@ -1,0 +1,40 @@
+{
+  "id": "kingdom-of-aragon",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "亞拉岡王國",
+    "en": "Kingdom of Aragon"
+  },
+  "aliases": {
+    "zh": [
+      "阿拉貢王國"
+    ],
+    "en": [
+      "Aragon",
+      "Aragón"
+    ]
+  },
+  "wikidata": "Q199442",
+  "time": {
+    "start": 1035,
+    "end": 1707
+  },
+  "summary": {
+    "zh": "原為納瓦拉治下的伯國，1035年拉米羅一世建立王國。1076至1134年兼領[[kingdom-of-navarre|納瓦拉]]，1118年攻下薩拉戈薩；1137年與巴塞隆納伯國聯姻，日後形成[[crown-of-aragon|亞拉岡王冠]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "crown-of-aragon"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#c09a5a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

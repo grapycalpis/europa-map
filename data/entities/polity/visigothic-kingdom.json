@@ -1,0 +1,15 @@
+{
+  "id": "visigothic-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西哥德王國", "en": "Visigothic Kingdom" },
+  "aliases": { "zh": ["西哥德", "土魯斯王國", "托雷多王國"], "en": ["Kingdom of the Visigoths", "Kingdom of Toulouse", "Kingdom of Toledo"] },
+  "wikidata": "Q126936",
+  "time": { "start": 418, "end": 711 },
+  "summary": {
+    "zh": "西哥德人於418年獲[[western-roman-empire|西羅馬]]准許定居阿基坦，建立以土魯斯為都的王國。507年武耶戰役敗於法蘭克人後，重心移往伊比利半島，以托雷多為都；589年改宗天主教。711年後被[[umayyad-caliphate|伍麥亞哈里發國]]征服。",
+    "en": "Kingdom of the Visigoths, first in Aquitaine (418) and after 507 in Hispania with its capital at Toledo; conquered by the Umayyads from 711."
+  },
+  "detail": { "predecessors": ["western-roman-empire"], "successors": ["umayyad-caliphate", "kingdom-of-asturias"], "parent": null, "members": [], "tint": "#b5835a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

@@ -1,0 +1,190 @@
+{
+  "snapshot": "s200",
+  "source": "hb:world_200@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#2": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的撒哈拉；s-200 以前的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#4": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯諸部落",
+        "en": "Arab tribes"
+      },
+      "fix_note": "上游未命名的阿拉伯半島北部；s-200 的同一區塊上游標為 Arabs，此處沿用。"
+    },
+    "#13": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      },
+      "fix_note": "上游未命名的愛爾蘭；先前快照的同一地區上游標為 Celts，此處沿用。"
+    },
+    "#16": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      },
+      "fix_note": "上游未命名的蘇格蘭北部（喀里多尼亞），羅馬勢力之外；先前快照的不列顛上游標為 Celts，此處沿用。"
+    },
+    "#18": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的紅海西岸丘陵；s-323、s-300 的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#23": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的西蘭島，與北歐同列為日耳曼諸部落。"
+    },
+    "#24": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的日德蘭半島北端，與北歐同列為日耳曼諸部落。"
+    },
+    "Roman Empire": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Sámi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Parthian Empire": {
+      "polity": "parthian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Armenia": {
+      "polity": "kingdom-of-armenia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Himyarite Kingdom": {
+      "polity": "himyarite-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Boihaenum": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "馬科曼尼人與夸迪人",
+        "en": "Marcomanni and Quadi"
+      },
+      "fix_note": "錯拼且位置不符：Boihaenum 應為 Boiohaemum（波希米亞），但這塊位於摩拉維亞至斯洛伐克西部，是夸迪人的居地；改用馬科曼尼人與夸迪人並列的標籤。"
+    },
+    "Meroe": {
+      "polity": "kingdom-of-kush",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游以都城麥羅埃為名；政權是庫施王國，統一對應。"
+    },
+    "Dumonii": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "錯拼且歸屬錯誤：Dumonii 應為 Dumnonii，其領地此時是羅馬不列顛行省內的部族自治區（首府今艾希特），併入羅馬帝國。"
+    },
+    "Bosporian Kingdom": {
+      "polity": "bosporan-kingdom",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "roman-empire",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "錯拼：Bosporian 應為 Bosporan；SUBJECTO 為羅馬，以附庸王國處理。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Heruli": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "赫魯利人",
+        "en": "Heruli"
+      }
+    }
+  }
+}

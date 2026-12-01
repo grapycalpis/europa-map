@@ -1,0 +1,38 @@
+{
+  "id": "buyid-dynasty",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "布維希王朝",
+    "en": "Buyid dynasty"
+  },
+  "aliases": {
+    "zh": [
+      "白益王朝"
+    ],
+    "en": [
+      "Buwayhids",
+      "Buyids"
+    ]
+  },
+  "wikidata": "Q273874",
+  "time": {
+    "start": 934,
+    "end": 1062
+  },
+  "summary": {
+    "zh": "出身裏海南岸代拉姆的什葉派家族，945年進入巴格達，以[[abbasid-caliphate|阿拔斯哈里發]]之名掌握伊拉克與伊朗西部實權。1055年巴格達落入[[seljuk-empire|塞爾柱]]之手，王朝隨後消亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9f8a64"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

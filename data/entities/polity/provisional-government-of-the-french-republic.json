@@ -1,0 +1,12 @@
+{
+  "id": "provisional-government-of-the-french-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法蘭西共和國臨時政府", "en": "Provisional Government of the French Republic", "orig": [{ "lang": "fr", "text": "Gouvernement provisoire de la République française" }] },
+  "aliases": { "zh": ["法國"], "en": ["France", "GPRF"] },
+  "wikidata": "Q783684",
+  "time": { "start": 1944, "end": 1946 },
+  "summary": { "zh": "1944年法國解放後取代維琪政權的臨時政府，負責戰後重建、審判通敵者並籌備新憲法；1946年第四共和憲法通過後結束，之後由第四共和國延續至1958年。", "en": "" },
+  "detail": { "predecessors": ["french-third-republic"], "successors": ["french-fifth-republic"], "tint": "#5f80a8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

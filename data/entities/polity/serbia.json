@@ -1,0 +1,12 @@
+{
+  "id": "serbia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "塞爾維亞", "en": "Serbia", "orig": [{ "lang": "sr", "text": "Србија" }] },
+  "aliases": { "zh": ["塞爾維亞公國", "塞爾維亞王國", "塞爾維亞共和國"], "en": ["Principality of Serbia", "Kingdom of Serbia", "Republic of Serbia"] },
+  "wikidata": "Q403",
+  "time": { "start": 1815 },
+  "summary": { "zh": "1815年起義後逐步取得[[ottoman-empire|鄂圖曼帝國]]下的自治，1878年獨立，1882年稱王國；1918年併入[[kingdom-of-yugoslavia|南斯拉夫]]，2006年蒙特內哥羅獨立後再度成為獨立國家。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#a86a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

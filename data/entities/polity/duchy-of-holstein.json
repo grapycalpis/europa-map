@@ -1,0 +1,15 @@
+{
+  "id": "duchy-of-holstein",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "霍爾斯坦公國", "en": "Duchy of Holstein" },
+  "aliases": { "zh": ["荷爾斯泰因公國"], "en": ["Holstein"] },
+  "wikidata": "Q704288",
+  "time": { "start": 1474, "end": 1864 },
+  "summary": {
+    "zh": "1474年皇帝腓特烈三世把霍爾斯坦伯國升格為公國，由兼任[[kingdom-of-denmark|丹麥]]國王的奧爾登堡家族統治，屬[[holy-roman-empire|神聖羅馬帝國]]，後為[[german-confederation|日耳曼邦聯]]成員。1864年丹麥戰爭後脫離丹麥，1867年併入普魯士。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#a87872" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

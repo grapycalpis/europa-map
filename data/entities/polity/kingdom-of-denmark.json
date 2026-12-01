@@ -1,0 +1,35 @@
+{
+  "id": "kingdom-of-denmark",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "丹麥王國",
+    "en": "Kingdom of Denmark"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Denmark"
+    ]
+  },
+  "wikidata": "Q756617",
+  "time": {
+    "start": 936,
+    "approx": true
+  },
+  "summary": {
+    "zh": "10世紀老戈姆及其子藍牙哈拉爾統一日德蘭與諸島，哈拉爾並引入基督教。11世紀初斯韋恩與克努特一度兼領英格蘭與挪威，1397年主導成立[[kalmar-union|卡爾馬聯合]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b36d6d"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

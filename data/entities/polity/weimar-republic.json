@@ -1,0 +1,12 @@
+{
+  "id": "weimar-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "威瑪共和", "en": "Weimar Republic", "orig": [{ "lang": "de", "text": "Deutsches Reich (Weimarer Republik)" }] },
+  "aliases": { "zh": ["威瑪共和國", "德國"], "en": ["Germany"] },
+  "wikidata": "Q41304",
+  "time": { "start": 1918, "end": 1933 },
+  "summary": { "zh": "1918年德國革命後建立的共和國，1919年在威瑪制定憲法；承受《凡爾賽條約》的賠款與領土損失、惡性通膨與經濟大恐慌，1933年後由[[nazi-germany|納粹政權]]取代。", "en": "" },
+  "detail": { "predecessors": ["german-empire"], "successors": ["nazi-germany"], "tint": "#958a76" },
+  "provenance": { "authored_by": "historian-modern" }
+}

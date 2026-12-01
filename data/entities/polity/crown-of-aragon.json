@@ -1,0 +1,41 @@
+{
+  "id": "crown-of-aragon",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "亞拉岡王冠",
+    "en": "Crown of Aragon"
+  },
+  "aliases": {
+    "zh": [
+      "阿拉貢王冠",
+      "亞拉岡"
+    ],
+    "en": [
+      "Aragon",
+      "Corona d'Aragó"
+    ]
+  },
+  "wikidata": "Q204920",
+  "time": {
+    "start": 1162,
+    "end": 1716
+  },
+  "summary": {
+    "zh": "亞拉岡王國與巴塞隆納伯國聯合而成的王國聯合體，以地中海貿易見長。13至15世紀先後取得巴利亞利群島、西西里、薩丁尼亞與拿坡里，1479年起與[[crown-of-castile|卡斯提爾王冠]]同一君主。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-aragon"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#c4a05e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

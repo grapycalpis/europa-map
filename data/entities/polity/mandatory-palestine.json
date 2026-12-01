@@ -1,0 +1,12 @@
+{
+  "id": "mandatory-palestine",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英屬巴勒斯坦託管地", "en": "Mandatory Palestine" },
+  "aliases": { "zh": ["巴勒斯坦託管地"], "en": ["British Mandate for Palestine"] },
+  "wikidata": "Q193714",
+  "time": { "start": 1920, "end": 1948 },
+  "summary": { "zh": "第一次世界大戰後由英國統治、1922年獲國際聯盟託管授權的地區；猶太移民增加與阿拉伯居民的衝突日益激化，1947年聯合國通過分治方案，1948年英國撤出，[[israel|以色列]]宣布建國。", "en": "" },
+  "detail": { "predecessors": ["ottoman-empire"], "successors": ["israel"], "tint": "#b0a07a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

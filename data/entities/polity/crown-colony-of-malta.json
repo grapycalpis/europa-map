@@ -1,0 +1,12 @@
+{
+  "id": "crown-colony-of-malta",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英屬馬爾他", "en": "Crown Colony of Malta" },
+  "aliases": { "zh": ["馬爾他殖民地"], "en": ["British Malta"] },
+  "wikidata": "Q6744657",
+  "time": { "start": 1813, "end": 1964 },
+  "summary": { "zh": "英國於1800年逐出法軍後控制馬爾他，1813年設為直轄殖民地，翌年《巴黎條約》確認歸屬；長期為英國地中海艦隊基地，1964年獨立為[[malta|馬爾他]]。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["malta"], "tint": "#b07a70" },
+  "provenance": { "authored_by": "historian-modern" }
+}

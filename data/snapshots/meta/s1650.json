@@ -1,0 +1,15 @@
+{
+  "id": "s1650",
+  "year": 1650,
+  "from": 1648,
+  "to": 1658,
+  "source": "hb:world_1650@4b5039e5",
+  "caption": {
+    "zh": "1650年：三十年戰爭以西發里亞和約告終，[[commonwealth-of-england|英格蘭]]已處決國王改行共和",
+    "en": "1650: after the Peace of Westphalia; England has become a republic"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1648年西發里亞和約為始，適用到1658年羅斯基勒和約（丹麥割讓斯堪尼亞給瑞典）為止。已知限制：[[holy-roman-empire|神聖羅馬帝國]]內部諸邦未細分，[[habsburg-monarchy|哈布斯堡君主國]]的世襲領地、王室匈牙利與克羅埃西亞都被併在帝國塊中；上游標為「Austrian Empire」的小塊其實是波蘭的瓦爾米亞；大不里士、提比里斯與西班牙的奧蘭被畫給鄂圖曼；北高加索、阿拉伯半島以部落區呈現。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: HRE members and the Habsburg Monarchy not subdivided; the upstream 'Austrian Empire' patch is actually Polish Warmia."
+  }
+}

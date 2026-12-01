@@ -1,0 +1,39 @@
+{
+  "id": "emirate-of-cordoba",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "哥多華埃米爾國",
+    "en": "Emirate of Córdoba"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Emirate of Cordoba"
+    ]
+  },
+  "wikidata": "Q1337854",
+  "time": {
+    "start": 756,
+    "end": 929
+  },
+  "summary": {
+    "zh": "[[umayyad-caliphate|伍麥亞]]王族的倖存者756年在哥多華自立為埃米爾，不承認[[abbasid-caliphate|阿拔斯哈里發]]，統治伊比利半島大部。929年埃米爾改稱哈里發，成為[[caliphate-of-cordoba|哥多華哈里發國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "umayyad-caliphate"
+    ],
+    "successors": [
+      "caliphate-of-cordoba"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#7a9b5e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

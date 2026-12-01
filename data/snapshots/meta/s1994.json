@@ -1,0 +1,15 @@
+{
+  "id": "s1994",
+  "year": 1994,
+  "from": 1993,
+  "to": 2006,
+  "source": "hb:world_1994@4b5039e5",
+  "caption": {
+    "zh": "1994年：[[soviet-union|蘇聯]]與[[socialist-federal-republic-of-yugoslavia|南斯拉夫]]解體後的歐洲",
+    "en": "1994: Europe after the breakup of the Soviet Union and Yugoslavia"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1993年捷克斯洛伐克分裂為始，適用到2006年蒙特內哥羅獨立為止。已知限制：上游的「塞爾維亞」與「蒙特內哥羅」已合併為[[federal-republic-of-yugoslavia|南斯拉夫聯盟共和國]]；瑞士國土在上游為無名 feature，已以索引指定；波士尼亞與克羅埃西亞境內戰時的控制區未區分；外涅斯特里亞、阿布哈茲、南奧塞提亞依國際普遍承認的邊界併在所屬國內；約旦河西岸與加薩走廊依國際法院諮詢案的用語標為被占領的[[state-of-palestine|巴勒斯坦]]領土；[[turkish-republic-of-northern-cyprus|北賽普勒斯]]與[[western-sahara|西撒哈拉]]標為爭議地區。",
+    "en": "Approximate, not surveyed boundaries. Upstream 'Serbia' and 'Montenegro' are merged into FR Yugoslavia; Switzerland's territory is an unnamed upstream feature; disputed areas follow internationally recognized borders."
+  }
+}

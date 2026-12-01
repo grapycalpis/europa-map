@@ -1,0 +1,39 @@
+{
+  "id": "republic-of-venice",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "威尼斯共和國",
+    "en": "Republic of Venice"
+  },
+  "aliases": {
+    "zh": [
+      "威尼斯"
+    ],
+    "en": [
+      "Venice",
+      "Serenissima"
+    ]
+  },
+  "wikidata": "Q4948",
+  "time": {
+    "start": 697,
+    "end": 1797,
+    "approx": true
+  },
+  "summary": {
+    "zh": "依傳統，697年潟湖居民選出第一位總督，威尼斯由[[byzantine-empire|拜占庭]]屬地發展為獨立的商業共和國，主導1204年第四次十字軍，掌握亞得里亞海與東地中海據點。1797年為拿破崙所滅。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a95e55"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

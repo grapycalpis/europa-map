@@ -1,0 +1,15 @@
+{
+  "id": "ptolemaic-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "托勒密王國", "en": "Ptolemaic Kingdom" },
+  "aliases": { "zh": ["托勒密王朝", "托勒密埃及"], "en": ["Ptolemaic Egypt", "Ptolemaic dynasty"] },
+  "wikidata": "Q2320005",
+  "time": { "start": -305, "end": -30 },
+  "summary": {
+    "zh": "亞歷山大部將托勒密一世在埃及建立的希臘化王國（前305年稱王），首都亞歷山卓，以博物館與圖書館聞名。歷代與[[seleucid-empire|塞琉古]]爭奪敘利亞南部；末代女王克麗奧佩脫拉七世於前30年自盡，埃及併入[[roman-empire|羅馬]]。",
+    "en": "Hellenistic kingdom of Egypt founded by Ptolemy I (305 BC), ruled from Alexandria; annexed by Rome after Cleopatra VII's death in 30 BC."
+  },
+  "detail": { "predecessors": ["kingdom-of-macedonia"], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#5f8f7a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

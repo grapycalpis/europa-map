@@ -1,0 +1,12 @@
+{
+  "id": "byelorussian-ssr",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "白俄羅斯蘇維埃社會主義共和國", "en": "Byelorussian Soviet Socialist Republic", "orig": [{ "lang": "be", "text": "Беларуская Савецкая Сацыялістычная Рэспубліка" }] },
+  "aliases": { "zh": ["蘇維埃白俄羅斯"], "en": ["Byelorussian SSR", "White Russia"] },
+  "wikidata": "Q2895",
+  "time": { "start": 1919, "end": 1991 },
+  "summary": { "zh": "1919年宣布成立，1920年波蘇戰爭中重建；1922年為[[soviet-union|蘇聯]]創始加盟共和國之一，二戰後疆域西擴，1991年宣布獨立為[[belarus|白俄羅斯]]。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["belarus"], "tint": "#8f9f7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

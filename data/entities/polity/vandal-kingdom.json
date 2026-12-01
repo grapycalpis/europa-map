@@ -1,0 +1,15 @@
+{
+  "id": "vandal-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "汪達爾王國", "en": "Vandal Kingdom" },
+  "aliases": { "zh": ["汪達爾－阿蘭王國", "汪達爾人"], "en": ["Kingdom of the Vandals and Alans", "Vandals"] },
+  "wikidata": "Q10416611",
+  "time": { "start": 435, "end": 534 },
+  "summary": {
+    "zh": "汪達爾人在蓋薩里克率領下於429年渡海進入北非，435年與[[western-roman-empire|西羅馬]]締約定居，439年攻取迦太基城並以此為都，455年曾洗劫羅馬。534年被[[byzantine-empire|拜占庭]]將領貝利撒留攻滅。",
+    "en": "Kingdom of the Vandals in North Africa, centred on Carthage from 439; sacked Rome in 455 and was destroyed by Belisarius in 534."
+  },
+  "detail": { "predecessors": ["western-roman-empire"], "successors": ["byzantine-empire"], "parent": null, "members": [], "tint": "#5f7f9a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "condominium-of-bosnia-and-herzegovina",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧匈治下的波士尼亞與赫塞哥維納", "en": "Condominium of Bosnia and Herzegovina", "orig": [{ "lang": "de", "text": "Bosnien und Herzegowina" }] },
+  "aliases": { "zh": ["波士尼亞與赫塞哥維納共管地"], "en": ["Austro-Hungarian Bosnia"] },
+  "wikidata": "Q609233",
+  "time": { "start": 1878, "end": 1918 },
+  "summary": { "zh": "1878年《柏林條約》授權[[austria-hungary|奧匈帝國]]占領並管理此地，主權名義上仍屬[[ottoman-empire|鄂圖曼帝國]]；1908年被奧匈正式吞併，引發波士尼亞危機。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["kingdom-of-yugoslavia"], "tint": "#c4a86a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

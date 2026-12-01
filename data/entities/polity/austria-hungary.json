@@ -1,0 +1,12 @@
+{
+  "id": "austria-hungary",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧匈帝國", "en": "Austria-Hungary", "orig": [{ "lang": "de", "text": "Österreich-Ungarn" }, { "lang": "hu", "text": "Osztrák–Magyar Monarchia" }] },
+  "aliases": { "zh": ["奧匈二元君主國"], "en": ["Austro-Hungarian Empire", "Dual Monarchy"] },
+  "wikidata": "Q28513",
+  "time": { "start": 1867, "end": 1918 },
+  "summary": { "zh": "1867年[[austrian-empire|奧地利帝國]]與匈牙利達成妥協後形成的二元君主國，兩國共奉一君並共管外交、軍事與相關財政；1908年吞併波士尼亞與赫塞哥維納，第一次世界大戰戰敗後於1918年解體。", "en": "" },
+  "detail": { "predecessors": ["austrian-empire"], "successors": ["austria", "hungary", "czechoslovakia"], "tint": "#bfa052" },
+  "provenance": { "authored_by": "historian-modern" }
+}

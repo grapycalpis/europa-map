@@ -1,0 +1,37 @@
+{
+  "id": "kingdom-of-portugal",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "葡萄牙王國",
+    "en": "Kingdom of Portugal"
+  },
+  "aliases": {
+    "zh": [
+      "葡萄牙"
+    ],
+    "en": [
+      "Portugal"
+    ]
+  },
+  "wikidata": "Q45670",
+  "time": {
+    "start": 1139,
+    "end": 1910
+  },
+  "summary": {
+    "zh": "1139年阿方索·恩里克斯在奧里基戰役後自稱國王，1143年獲[[kingdom-of-leon|雷昂]]承認。1249年攻下阿爾加維，大致奠定今日疆界，15世紀起展開海外探險。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6f9a7e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

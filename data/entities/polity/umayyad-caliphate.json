@@ -1,0 +1,41 @@
+{
+  "id": "umayyad-caliphate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "伍麥亞哈里發國",
+    "en": "Umayyad Caliphate"
+  },
+  "aliases": {
+    "zh": [
+      "伍麥亞王朝",
+      "倭馬亞王朝"
+    ],
+    "en": [
+      "Umayyads"
+    ]
+  },
+  "wikidata": "Q8575586",
+  "time": {
+    "start": 661,
+    "end": 750
+  },
+  "summary": {
+    "zh": "穆阿維亞於661年建立的世襲哈里發國，以大馬士革為都，疆域西起伊比利半島、東抵中亞與印度河流域。750年被[[abbasid-caliphate|阿拔斯王朝]]推翻，倖存王族另在西班牙建立[[emirate-of-cordoba|哥多華埃米爾國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "abbasid-caliphate",
+      "emirate-of-cordoba"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#6d9a74"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

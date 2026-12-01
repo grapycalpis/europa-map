@@ -32,3 +32,1020 @@
 {"at":"2026-11-30T15:04:35.303Z","agent":"frontend-engineer","tool":"Write","file":"scripts/build/importmap.mjs","agent_id":"ac3b7ccdd81ea6e7b"}
 {"at":"2026-11-30T15:06:48.015Z","agent":"geodata-engineer","tool":"Write","file":"scripts/geo/prepare-snapshot.mjs","agent_id":"a622bb0ad6dca3648"}
 {"at":"2026-11-30T15:09:54.976Z","agent":"geodata-engineer","tool":"Write","file":"tests/unit/geo-snapshots.test.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:46:38.552Z","agent":"frontend-engineer","tool":"Write","file":"site/js/core/snapshots.js","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:46:59.799Z","agent":"frontend-engineer","tool":"Write","file":"tests/unit/snapshots.test.mjs","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:47:15.955Z","agent":"geodata-engineer","tool":"Write","file":"scripts/build/snapshots.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:47:37.908Z","agent":"frontend-engineer","tool":"Edit","file":"scripts/build/importmap.mjs","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:47:38.004Z","agent":"frontend-engineer","tool":"Edit","file":"scripts/build/importmap.mjs","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:47:46.409Z","agent":"geodata-engineer","tool":"Write","file":"scripts/geo/topology-raster.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:48:36.769Z","agent":"geodata-engineer","tool":"Write","file":"scripts/geo/audit-topology.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:48:41.721Z","agent":"frontend-engineer","tool":"Write","file":"site/js/ui/polities.js","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:49:20.100Z","agent":"frontend-engineer","tool":"Write","file":"site/js/ui/snapshots.js","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:49:46.896Z","agent":"frontend-engineer","tool":"Write","file":"site/js/ui/polity-card.js","agent_id":"ac3b7ccdd81ea6e7b"}
+{"at":"2026-11-30T18:51:22.369Z","agent":"geodata-engineer","tool":"Write","file":"scripts/geo/repair-topology.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:55:15.766Z","agent":"geodata-engineer","tool":"Write","file":"tests/unit/geo-build-snapshots.test.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:55:15.892Z","agent":"geodata-engineer","tool":"Write","file":"tests/unit/geo-topology.test.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-11-30T18:55:30.315Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-500.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:55:49.425Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-400.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:56:13.299Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-323.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:56:35.883Z","agent":"main","tool":"Edit","file":"docs/snapshot-format.md"}
+{"at":"2026-11-30T18:56:42.288Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-300.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:57:24.438Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-200.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:57:47.700Z","agent":"historian-classical","tool":"Edit","file":"data/snapshots/maps/s-200.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:58:12.503Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-100.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:58:43.871Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s-1.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:58:51.870Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/maps/s1492.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T18:58:57.074Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1492.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T18:58:57.169Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1492.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T18:59:12.027Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s100.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:59:29.263Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s200.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:59:51.195Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s300.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T18:59:59.563Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/maps/s1530.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T19:00:23.071Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/maps/s400.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:41:52.548Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1492.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:41:52.652Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1530.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:41:57.258Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/russian-empire.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:13.946Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/ottoman-empire.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.041Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/habsburg-monarchy.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.136Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-prussia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.230Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/denmark-norway.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.323Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-sweden.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.418Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-spain.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.509Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-portugal.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.604Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-great-britain.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:14.701Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-ireland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.201Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/sultanate-of-morocco.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.296Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/regency-of-algiers.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.392Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/beylik-of-tunis.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.485Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/ottoman-tripolitania.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.581Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-naples.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.679Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-sardinia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.774Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/papal-states.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.868Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/grand-duchy-of-tuscany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:32.962Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/duchy-of-parma.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:33.056Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/duchy-of-modena-and-reggio.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:37.201Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/maps/s1600.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:42:49.132Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-500.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.226Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-400.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.318Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-323.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.410Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-300.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.505Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-200.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.599Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-100.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.692Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s-1.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.788Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s100.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.882Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s200.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:49.977Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s300.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:50.070Z","agent":"historian-classical","tool":"Write","file":"data/snapshots/meta/s400.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:42:54.089Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/republic-of-lucca.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.184Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/emirate-of-diriyah.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.276Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kazakh-khanate.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.368Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/holy-roman-empire.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.462Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/electorate-of-saxony.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.557Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/electorate-of-bavaria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.653Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/electorate-of-hanover.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.747Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/margraviate-of-baden.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.842Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/duchy-of-wurttemberg.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:54.936Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/duchy-of-mecklenburg-schwerin.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:55.030Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/duchy-of-holstein.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:42:55.124Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/duchy-of-oldenburg.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:15.762Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/principalities-of-anhalt.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:15.856Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/ernestine-duchies.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:15.950Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/principality-of-waldeck.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.043Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/schaumburg-lippe.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.138Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/principalities-of-hohenzollern.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.232Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/principality-of-brunswick-wolfenbuttel.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.327Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/free-city-of-hamburg.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.422Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/free-city-of-lubeck.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.516Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/free-city-of-bremen.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.610Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-denmark.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.708Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/egypt-eyalet.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:16.805Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/san-marino.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:24.236Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/maps/s1650.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:43:27.830Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/andorra.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:27.929Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/liechtenstein.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:28.023Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/monaco.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:28.119Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/greenland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:28.212Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/kingdom-of-france.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:28.307Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/dutch-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:43:28.404Z","agent":"historian-modern","tool":"Write","file":"data/inbox/historian-modern/old-swiss-confederacy.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.282Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-first-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.379Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/batavian-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.476Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/helvetic-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.569Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/cisalpine-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.667Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/qajar-iran.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.762Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/bourbon-restoration.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.856Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/united-kingdom-of-great-britain-and-ireland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:08.950Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/austrian-empire.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:09.044Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/sweden-norway.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:09.137Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-the-netherlands.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:09.231Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/german-confederation.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:40.103Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/achaemenid-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.202Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/carthage.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.297Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/roman-republic.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.391Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/roman-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.485Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/western-roman-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.580Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/byzantine-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.675Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/greek-city-states.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.768Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/etruscan-city-states.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.863Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-macedonia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:40.957Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/antigonid-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:44:41.784Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/maps/s1715.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:44:48.996Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-saxony.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.097Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-bavaria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.190Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-wurttemberg.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.283Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-hanover.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.377Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-baden.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.470Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-hesse.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.565Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/electorate-of-hesse.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.659Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-mecklenburg-schwerin.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.764Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-mecklenburg-strelitz.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.859Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-oldenburg.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:49.954Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/duchy-of-brunswick.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:44:50.056Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-luxembourg.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:23.463Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/seleucid-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:23.560Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/ptolemaic-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:23.653Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-lysimachus.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:23.752Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-cappadocia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:23.847Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/media-atropatene.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:23.942Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-armenia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:24.039Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/bosporan-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:24.134Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-colchis.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:24.228Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-bithynia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:24.322Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-pergamon.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:45:29.135Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-the-two-sicilies.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.232Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/duchy-of-lucca.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.329Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/free-city-of-krakow.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.424Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/swiss-confederation-1815-1848.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.517Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/duchy-of-nassau.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.609Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/principality-of-lippe.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.702Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/khedivate-of-egypt.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.801Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/emirate-of-jabal-shammar.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.896Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/austria-hungary.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:29.990Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-third-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:30.085Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/german-empire.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:45:30.180Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-algeria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:08.732Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/nabataean-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:08.828Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-numidia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:08.922Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-mauretania.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.014Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-kush.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.106Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/himyarite-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.201Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/parthian-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.296Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/sasanian-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.365Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-italy.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:09.410Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/odrysian-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.468Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/romania.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:09.507Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/herodian-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.562Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/bulgaria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:09.605Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-dacia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.655Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/greece.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:09.704Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/hunnic-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:09.781Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/serbia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:09.822Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:09.878Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/condominium-of-bosnia-and-herzegovina.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:09.974Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/switzerland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:10.069Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-belgium.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:10.171Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/montenegro.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:10.268Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/crown-colony-of-malta.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:10.364Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/italian-libya.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:10.460Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/emirate-of-nejd-and-hasa.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:15.468Z","agent":"historian-classical","tool":"Edit","file":"data/entities/polity/achaemenid-empire.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:15.564Z","agent":"historian-classical","tool":"Edit","file":"data/entities/polity/antigonid-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:34.287Z","agent":"historian-classical","tool":"Edit","file":"data/entities/polity/kingdom-of-bithynia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:34.385Z","agent":"historian-classical","tool":"Edit","file":"data/entities/polity/greek-city-states.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-11-30T23:46:41.003Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/meta/s1492.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:41.102Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/meta/s1530.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:41.198Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/meta/s1600.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:41.291Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/meta/s1650.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:41.391Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/meta/s1715.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:41.494Z","agent":"historian-early-modern","tool":"Write","file":"data/snapshots/meta/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:46:49.774Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-protectorate-in-morocco.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:49.873Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-finland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:49.967Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-west-africa.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.063Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/norway.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.160Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/spanish-sahara.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.255Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-protectorate-of-tunisia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.352Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/portugal.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.448Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/anglo-egyptian-sudan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.544Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/spanish-protectorate-in-morocco.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.642Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/albania.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.739Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/russian-sfsr.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:46:50.844Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/sultanate-of-egypt.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:32.554Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/mandatory-iraq.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:32.651Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/ukrainian-ssr.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:32.746Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/weimar-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:32.847Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/poland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:32.943Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/finland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.037Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-mandate-for-syria-and-the-lebanon.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.130Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-hejaz.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.222Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-yugoslavia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.315Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/first-republic-of-armenia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.411Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/czechoslovakia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.505Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/byelorussian-ssr.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.600Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1650.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:33.611Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/azerbaijan-ssr.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:47:33.698Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1715.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:33.793Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:33.894Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1715.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:33.989Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:34.085Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1715.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:34.178Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:34.273Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:34.369Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:34.466Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1783.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:47:34.561Z","agent":"historian-early-modern","tool":"Edit","file":"data/snapshots/maps/s1715.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:03.757Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s500.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:48:11.478Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/hungary.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:11.575Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/iceland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:11.725Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/austria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:11.822Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/democratic-republic-of-georgia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:11.916Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/lithuania.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.010Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/latvia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.109Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/estonia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.205Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/mandatory-palestine.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.298Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/south-russian-government.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.400Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/soviet-union.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.496Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-egypt.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:12.590Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/nazi-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:28.516Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s600.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:48:33.909Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/habsburg-monarchy.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.007Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/kingdom-of-spain.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.100Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/denmark-norway.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.192Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/polish-lithuanian-commonwealth.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.286Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/dutch-republic.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.381Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/spanish-netherlands.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.474Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/austrian-netherlands.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.566Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/kingdom-of-prussia.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.663Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-prussia.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:34.759Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/tsardom-of-russia.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:48:56.150Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-iraq.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.246Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/second-spanish-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.340Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/turkey.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.434Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/saudi-arabia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.529Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/pahlavi-iran.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.622Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/united-kingdom.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.719Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/ireland.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.813Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/provisional-government-of-the-french-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:56.908Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/allied-occupied-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:57.010Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/soviet-occupation-zone-of-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:57.104Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/american-occupation-zone-of-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:57.196Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/british-occupation-zone-of-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:48:57.290Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-occupation-zone-of-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:04.575Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s700.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:49:17.145Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/russian-empire.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.243Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/kingdom-of-great-britain.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.336Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/kingdom-of-ireland.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.433Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/commonwealth-of-england.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.527Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/grand-duchy-of-tuscany.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.623Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-parma.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.716Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-mantua.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.811Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/safavid-empire.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:17.910Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/zand-dynasty.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:18.005Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/saadi-sultanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:23.314Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/zand-dynasty.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:23.416Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/saadi-sultanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:49:30.968Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s800.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:49:40.277Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/british-military-administration-in-libya.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.373Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/fezzan-ghadames-military-territory.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.469Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/socialist-federal-republic-of-yugoslavia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.566Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/syria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.663Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/lebanon.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.767Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/francoist-spain.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.861Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/jordan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:40.961Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/united-arab-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:41.058Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/morocco.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:41.153Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/tunisia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:41.247Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kingdom-of-libya.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:41.341Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/libya.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:49:41.436Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/mauritania.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:04.288Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s900.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:50:05.220Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/sultanate-of-morocco.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.315Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/regency-of-algiers.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.408Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/beylik-of-tunis.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.502Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/ottoman-tripolitania.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.597Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/egypt-eyalet.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.689Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/emirate-of-diriyah.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.783Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/kingdom-of-kartli-kakheti.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.877Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/khanate-of-khiva.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:05.974Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/kalmyk-khanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:06.068Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/prince-bishopric-of-montenegro.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:16.275Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/west-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.371Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/east-germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.464Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/italy.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.560Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/sudan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.656Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/mali.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.750Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/israel.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.852Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/cyprus.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:16.950Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/iraq.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:17.046Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/algeria.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:17.141Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kazakhstan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:17.238Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/egypt.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:38.844Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s1000.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:50:43.580Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/un-ga-res-68-262.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:43.676Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/un-sc-res-541.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:43.771Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/icj-kosovo-advisory-2010.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:43.865Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/icj-wall-advisory-2004.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:43.961Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/icj-western-sahara-advisory-1975.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:44.057Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/osce-mission-to-moldova.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:44.153Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/un-ga-res-78-283.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:44.249Z","agent":"historian-modern","tool":"Write","file":"data/sources/works/un-sc-res-497.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:50:59.233Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/republic-of-geneva.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.329Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/republic-of-the-seven-zenden.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.421Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/electorate-of-hanover.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.517Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/electorate-of-bavaria.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.611Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-wurttemberg.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.704Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-mecklenburg-schwerin.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.797Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-oldenburg.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.892Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/principalities-of-hohenzollern.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:50:59.989Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/principalities-of-anhalt.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:00.084Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/county-of-lippe.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:00.179Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/schaumburg-lippe.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:00.272Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/principality-of-waldeck.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:20.898Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/russia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:20.996Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/ukraine.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.093Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/georgia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.188Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/moldova.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.282Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/kosovo.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.375Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/turkish-republic-of-northern-cyprus.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.469Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/western-sahara.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.563Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/state-of-palestine.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:51:21.868Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s1100.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:51:48.945Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/nogai-horde.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.040Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/aq-qoyunlu.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.138Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/khanate-of-sibir.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.233Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/crimean-khanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.329Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/kingdom-of-tlemcen.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.422Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/grand-duchy-of-ryazan.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.513Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/wattasid-sultanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.609Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/pskov-republic.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.704Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/livonian-confederation.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:49.798Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/kazan-khanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:51:58.613Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s1200.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:52:01.959Z","agent":"historian-medieval","tool":"Edit","file":"data/snapshots/maps/s1200.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:52:09.530Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/astrakhan-khanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:09.625Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/habsburg-netherlands.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:09.718Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/republic-of-florence.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:09.815Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/duchy-of-savoy.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:09.911Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/duchy-of-milan.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:10.006Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/prince-bishopric-of-sion.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:10.102Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/free-county-of-burgundy.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:10.196Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/duchy-of-massa-and-carrara.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:10.290Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/county-of-oldenburg.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:13.840Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/french-fifth-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:13.935Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/spain.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.030Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/germany.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.126Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/iran.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.222Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/belarus.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.319Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/federal-republic-of-yugoslavia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.425Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/azerbaijan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.520Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/czech-republic.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.614Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/croatia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.709Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/bosnia-and-herzegovina.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.806Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/slovakia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.900Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/armenia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:14.994Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/north-macedonia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:15.096Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/uzbekistan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:15.190Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/slovenia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:15.285Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/turkmenistan.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:15.380Z","agent":"historian-modern","tool":"Write","file":"data/entities/polity/malta.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:22.167Z","agent":"historian-modern","tool":"Edit","file":"data/entities/polity/israel.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:52:29.496Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/vienna.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:29.589Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/madrid.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:29.682Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/copenhagen.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:29.775Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/krakow.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:29.889Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/warsaw.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:29.927Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s1300.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:52:29.990Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/the-hague.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:30.092Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/brussels.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:30.191Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/berlin.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:30.287Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/konigsberg.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:30.384Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/moscow.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:30.480Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/saint-petersburg.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:30.574Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/london.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.253Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/dublin.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.352Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/cairo.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.446Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/munich.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.540Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/hanover.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.635Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/stuttgart.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.727Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/cetinje.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.822Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/marrakesh.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:49.914Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/meknes.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:50.008Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/tabriz.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:50.102Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/qazvin.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:50.197Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/isfahan.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:50.291Z","agent":"historian-early-modern","tool":"Write","file":"data/inbox/historian-early-modern/shiraz.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-11-30T23:52:59.769Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/maps/s1400.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:38.683Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s500.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:38.782Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s600.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:38.880Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1800.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:53:38.893Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s700.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:38.987Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s800.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:39.091Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s900.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:39.184Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s1000.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:39.278Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s1100.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:39.371Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s1200.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:39.465Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s1300.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:39.559Z","agent":"historian-medieval","tool":"Write","file":"data/snapshots/meta/s1400.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:53.749Z","agent":"historian-medieval","tool":"Edit","file":"data/snapshots/meta/s1100.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:53.842Z","agent":"historian-medieval","tool":"Edit","file":"data/snapshots/meta/s1000.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:53:53.946Z","agent":"historian-medieval","tool":"Edit","file":"data/snapshots/maps/s700.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/abbasid-caliphate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/aghlabid-emirate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/alania.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/almohad-caliphate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/almoravid-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/angevin-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/avar-khaganate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/ayyubid-sultanate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/bagratid-armenia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/beylik-of-aydin.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/beylik-of-karaman.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/buyid-dynasty.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/caliphate-of-cordoba.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/carolingian-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/county-of-castile.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/county-of-toulouse.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/crown-of-aragon.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/crown-of-castile.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-apulia-and-calabria.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-austria.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-bavaria.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-benevento.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-brittany.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-croatia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-lorraine.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-poland.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-saxony.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duchy-of-swabia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/duklja.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/east-francia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/emirate-of-cordoba.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/emirate-of-granada.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/emirate-of-sicily.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/empire-of-trebizond.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/fatimid-caliphate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/first-bulgarian-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/galicia-volhynia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/golden-horde.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/grand-duchy-of-lithuania.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/grand-duchy-of-moscow.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/great-moravia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/hafsid-sultanate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/holy-roman-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/icelandic-commonwealth.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/idrisid-dynasty.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/ilkhanate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kalmar-union.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/khazar-khaganate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kievan-rus.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-abkhazia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-aragon.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-asturias.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-bohemia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-bosnia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-burgundy.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-castile.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-croatia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-cyprus.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-denmark.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-england.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-france.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-georgia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-hungary.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-italy-medieval.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-leon.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-mercia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-naples.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-navarre.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-northumbria.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-norway.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-poland.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-portugal.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-scotland.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-serbia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-sicily.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-sweden.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-the-franks.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-the-lombards.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/kingdom-of-wessex.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/makuria.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/mamluk-sultanate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/margraviate-of-brandenburg.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/marinid-sultanate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/novgorod-republic.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/ostrogothic-kingdom.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/ottoman-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/papal-states.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/principality-of-hungary.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/principality-of-kyiv.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/principality-of-moldavia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/principality-of-polotsk.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/principality-of-serbia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/qara-khitai.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/republic-of-genoa.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/republic-of-pisa.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/republic-of-venice.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/second-bulgarian-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/seljuk-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/shaddadids.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/shirvanshahs.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/state-of-the-teutonic-order.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/sultanate-of-rum.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/timurid-empire.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/umayyad-caliphate.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/vladimir-suzdal.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/volga-bulgaria.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/wallachia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/entities/polity/west-francia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/caucasian-albania.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/kingdom-of-the-burgundians.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/kingdom-of-the-suebi.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/kingdom-of-the-thuringians.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/nobatia.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/vandal-kingdom.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:45.579Z","agent":"historian-medieval","tool":"Bash(script)","file":"data/inbox/historian-medieval/visigothic-kingdom.json","backfill":"main session 補登：該 agent 以腳本寫入，hook 未記錄"}
+{"at":"2026-11-30T23:54:51.630Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1800.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:54:51.727Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1815.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:55:40.412Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1880.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:56:24.363Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1914.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:57:26.994Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1920.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:58:20.536Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1938.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:59:05.092Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1945.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-11-30T23:59:39.920Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:00:37.154Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:00:37.252Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:00:37.355Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:01:25.980Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:01:42.366Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:01:42.462Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:01:42.564Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:58.856Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1800.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:58.953Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1815.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.049Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1880.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.144Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1914.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.239Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1920.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.334Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1938.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.428Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1945.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.524Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.617Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:02:59.712Z","agent":"historian-modern","tool":"Write","file":"data/snapshots/meta/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:05:36.265Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/meta/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T00:05:36.362Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/meta/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:42:03.270Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/greenland.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:03.373Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/liechtenstein.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:03.469Z","agent":"historian-early-modern","tool":"Write","file":"data/entities/polity/duchy-of-massa-and-carrara.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:03.568Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/kingdom-of-spain.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:06.254Z","agent":"geodata-engineer","tool":"Edit","file":"scripts/geo/fetch.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-12-01T04:42:18.678Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/habsburg-monarchy.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:18.773Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/kingdom-of-spain.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:18.873Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/denmark-norway.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:18.970Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/polish-lithuanian-commonwealth.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.066Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/dutch-republic.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.166Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/spanish-netherlands.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.262Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/austrian-netherlands.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.360Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/kingdom-of-prussia.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.463Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/duchy-of-prussia.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.560Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/tsardom-of-russia.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.656Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/russian-empire.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:19.758Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/kingdom-of-great-britain.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:32.690Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/kingdom-of-ireland.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:32.789Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/commonwealth-of-england.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:32.887Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/safavid-empire.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:32.983Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/zand-dynasty.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.083Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/saadi-sultanate.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.180Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/sultanate-of-morocco.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.278Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/egypt-eyalet.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.376Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/prince-bishopric-of-montenegro.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.475Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/electorate-of-hanover.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.573Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/electorate-of-bavaria.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:42:33.670Z","agent":"historian-early-modern","tool":"Edit","file":"data/entities/polity/duchy-of-wurttemberg.json","agent_id":"af4255f01f306148b"}
+{"at":"2026-12-01T04:43:04.139Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/visigothic-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.236Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/vandal-kingdom.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.329Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-the-burgundians.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.424Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-the-suebi.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.521Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/kingdom-of-the-thuringians.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.614Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/nobatia.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.708Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/caucasian-albania.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:43:04.803Z","agent":"historian-classical","tool":"Write","file":"data/entities/polity/san-marino.json","agent_id":"a060c7b08b2c2ff28"}
+{"at":"2026-12-01T04:45:03.635Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/nogai-horde.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:03.731Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/aq-qoyunlu.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:03.826Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/khanate-of-sibir.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:03.922Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/crimean-khanate.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.016Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/kingdom-of-tlemcen.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.111Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/grand-duchy-of-ryazan.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.204Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/wattasid-sultanate.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.297Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/pskov-republic.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.390Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/livonian-confederation.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.482Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/kazan-khanate.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.575Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/astrakhan-khanate.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.670Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/republic-of-florence.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.765Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/duchy-of-savoy.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.857Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/duchy-of-milan.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:04.950Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/prince-bishopric-of-sion.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.045Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/free-county-of-burgundy.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.139Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/county-of-oldenburg.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.232Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/habsburg-netherlands.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.325Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/duchy-of-holstein.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.419Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/duchy-of-modena-and-reggio.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.513Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/andorra.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.612Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/electorate-of-saxony.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.706Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/ernestine-duchies.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.800Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/free-city-of-bremen.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.894Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/free-city-of-hamburg.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:05.988Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/free-city-of-lubeck.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.081Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/kazakh-khanate.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.181Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/kingdom-of-sardinia.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.280Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/margraviate-of-baden.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.375Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/old-swiss-confederacy.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.469Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/principality-of-brunswick-wolfenbuttel.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.563Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/republic-of-lucca.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:06.658Z","agent":"historian-medieval","tool":"Write","file":"data/entities/polity/monaco.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:16.724Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/abbasid-caliphate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:18.714Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/achaemenid-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:19.884Z","agent":"historian-medieval","tool":"Edit","file":"data/snapshots/meta/s700.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:19.980Z","agent":"historian-medieval","tool":"Edit","file":"data/snapshots/meta/s700.json","agent_id":"ab1329e344eb0eb69"}
+{"at":"2026-12-01T04:45:29.577Z","agent":"geodata-engineer","tool":"Write","file":"tests/unit/geo-cut.test.mjs","agent_id":"a622bb0ad6dca3648"}
+{"at":"2026-12-01T04:45:36.156Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/aghlabid-emirate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.255Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/alania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.357Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/albania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.453Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/algeria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.549Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/allied-occupied-germany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.644Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/almohad-caliphate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.740Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/almoravid-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.835Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/angevin-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:36.930Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/anglo-egyptian-sudan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.026Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/armenia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.123Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/austria-hungary.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.218Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/austria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.313Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/austrian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.411Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/austrian-netherlands.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.515Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/avar-khaganate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.615Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ayyubid-sultanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.715Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/azerbaijan-ssr.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.812Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/azerbaijan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:37.908Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/bagratid-armenia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.008Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/batavian-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.104Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/belarus.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.199Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/beylik-of-aydin.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.302Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/beylik-of-karaman.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.406Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/beylik-of-tunis.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.511Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/bosnia-and-herzegovina.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:45:38.623Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/bosporan-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.372Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/bourbon-restoration.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.471Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/bulgaria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.568Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/buyid-dynasty.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.666Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/byelorussian-ssr.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.765Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/byzantine-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.861Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/caliphate-of-cordoba.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:17.957Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/carolingian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.055Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/carthage.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.154Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/cisalpine-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.250Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/commonwealth-of-england.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.347Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/condominium-of-bosnia-and-herzegovina.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.443Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/county-of-lippe.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.542Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/county-of-toulouse.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.651Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/croatia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.748Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/crown-colony-of-malta.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.845Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/crown-of-aragon.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:18.942Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/crown-of-castile.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.038Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/cyprus.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.132Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/czech-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.227Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/czechoslovakia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.323Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/democratic-republic-of-georgia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.421Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/denmark-norway.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.518Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-apulia-and-calabria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.624Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-austria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.719Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-bavaria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.817Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-benevento.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:19.915Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-brittany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.015Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-brunswick.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.110Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-croatia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.209Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-lorraine.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.303Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-lucca.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.399Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-mantua.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.494Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-mecklenburg-schwerin.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.591Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-nassau.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.688Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-oldenburg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.787Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-parma.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:20.884Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-poland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:38.513Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:46:38.611Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:46:38.706Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:46:38.807Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:46:38.908Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:46:54.950Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-prussia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.050Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-saxony.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.149Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-swabia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.246Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-wurttemberg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.340Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duklja.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.437Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/dutch-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.533Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/east-francia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.640Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/east-germany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.746Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/egypt-eyalet.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.842Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/egypt.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:55.939Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/electorate-of-bavaria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.035Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/electorate-of-hanover.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.131Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/electorate-of-hesse.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.228Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/emirate-of-cordoba.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.324Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/emirate-of-diriyah.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.421Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/emirate-of-granada.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.521Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/emirate-of-jabal-shammar.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.622Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/emirate-of-nejd-and-hasa.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.720Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/emirate-of-sicily.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.818Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/empire-of-trebizond.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:56.915Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/estonia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.009Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/fatimid-caliphate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.104Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/federal-republic-of-yugoslavia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.207Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/finland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.304Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/first-bulgarian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.400Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/first-republic-of-armenia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.495Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/francoist-spain.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.592Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/free-city-of-krakow.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.691Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-algeria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.788Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-fifth-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.883Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-first-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:57.983Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-protectorate-in-morocco.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:58.080Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-protectorate-of-tunisia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:58.177Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-third-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:58.275Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/french-west-africa.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:46:58.372Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/galicia-volhynia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:47:03.208Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:47:03.315Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:47:03.417Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:47:03.521Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/meta/s1960.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:47:03.632Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/meta/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:47:03.737Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/meta/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:50:27.623Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-mecklenburg-schwerin.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:27.718Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-mecklenburg-strelitz.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:27.813Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-moscow.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:27.911Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-oldenburg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.007Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-tuscany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.103Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/great-moravia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.199Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/greece.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.296Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/habsburg-monarchy.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.392Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/hafsid-sultanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.489Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/helvetic-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.584Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/herodian-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.680Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/himyarite-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.783Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/holy-roman-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.882Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/hungary.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:28.980Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/hunnic-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.077Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/iceland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.172Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/icelandic-commonwealth.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.273Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/idrisid-dynasty.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.370Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ilkhanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.465Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/iran.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.562Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/iraq.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.657Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ireland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.759Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/israel.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.859Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/italian-libya.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:29.955Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/italy.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.050Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/jordan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.146Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kalmar-union.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.241Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kalmyk-khanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.337Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kazakhstan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.436Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/khanate-of-khiva.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.538Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/khazar-khaganate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.636Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/khedivate-of-egypt.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.732Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kievan-rus.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.833Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-abkhazia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:30.929Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-aragon.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.024Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-armenia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.120Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-asturias.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.216Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-bavaria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.316Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-belgium.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.411Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-bithynia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.509Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-bohemia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.606Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-bosnia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.701Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-cappadocia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.804Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-castile.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.902Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-colchis.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:31.996Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-croatia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.095Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-cyprus.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.190Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-denmark.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.285Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-egypt.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.388Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-england.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.487Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-france.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.582Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-georgia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.678Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-great-britain.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.778Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-hanover.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.877Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-hejaz.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:32.970Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-hungary.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:50:33.066Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-iraq.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:30.978Z","agent":"fact-checker","tool":"Write","file":"data/checks/russia.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:42.834Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/grand-duchy-of-oldenburg.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:51:42.929Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/grand-duchy-of-oldenburg.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:51:43.024Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/grand-duchy-of-oldenburg.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:51:43.122Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/duchy-of-lucca.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:51:43.225Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/duchy-of-lucca.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:51:43.319Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/kingdom-of-sweden.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:51:52.828Z","agent":"fact-checker","tool":"Write","file":"data/checks/ukraine.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:52.937Z","agent":"fact-checker","tool":"Write","file":"data/checks/georgia.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:53.031Z","agent":"fact-checker","tool":"Write","file":"data/checks/moldova.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:53.127Z","agent":"fact-checker","tool":"Write","file":"data/checks/kosovo.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:53.221Z","agent":"fact-checker","tool":"Write","file":"data/checks/turkish-republic-of-northern-cyprus.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:53.315Z","agent":"fact-checker","tool":"Write","file":"data/checks/western-sahara.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:53.410Z","agent":"fact-checker","tool":"Write","file":"data/checks/state-of-palestine.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:53.504Z","agent":"fact-checker","tool":"Write","file":"data/checks/israel.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:51:54.448Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-ireland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:54.546Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-italy.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:54.644Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-kartli-kakheti.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:54.741Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-kush.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:54.843Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-leon.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:54.941Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-libya.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.038Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-mauretania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.134Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-mercia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.232Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-naples.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.327Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-navarre.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.424Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-northumbria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.521Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-norway.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.618Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-numidia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.714Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-pergamon.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.815Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-portugal.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:55.915Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-prussia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.013Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-saxony.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.111Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-scotland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.208Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-serbia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.305Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-sicily.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.401Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-spain.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.498Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-sweden.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.596Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-the-franks.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.693Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-the-lombards.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.790Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-the-netherlands.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.894Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-the-two-sicilies.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:56.991Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-wessex.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.089Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-wurttemberg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.187Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-yugoslavia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.284Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kosovo.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.381Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/latvia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.477Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/lebanon.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.574Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/libya.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.669Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/lithuania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.766Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/makuria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:51:57.868Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/mali.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:52:57.028Z","agent":"historian-modern","tool":"Edit","file":"data/entities/polity/israel.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:52:57.125Z","agent":"historian-modern","tool":"Edit","file":"data/sources/works/un-sc-res-497.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:52:57.222Z","agent":"historian-modern","tool":"Edit","file":"data/sources/works/un-ga-res-78-283.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:52:57.314Z","agent":"historian-modern","tool":"Edit","file":"data/sources/works/un-ga-res-78-283.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:52:57.410Z","agent":"historian-modern","tool":"Edit","file":"data/entities/polity/georgia.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:52:57.506Z","agent":"historian-modern","tool":"Edit","file":"data/entities/polity/state-of-palestine.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:52:57.599Z","agent":"historian-modern","tool":"Edit","file":"data/entities/polity/state-of-palestine.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:53:10.269Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:53:10.366Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:53:10.464Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:53:10.558Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/maps/s2025.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:53:10.653Z","agent":"historian-modern","tool":"Edit","file":"data/snapshots/meta/s1994.json","agent_id":"adfc9231fb19b559c"}
+{"at":"2026-12-01T04:54:00.520Z","agent":"zh-tw-editor","tool":"Write","file":"data/glossary/zh-tw.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:54:03.989Z","agent":"fact-checker","tool":"Write","file":"data/checks/israel.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:54:04.085Z","agent":"fact-checker","tool":"Write","file":"data/checks/georgia.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:54:04.181Z","agent":"fact-checker","tool":"Write","file":"data/checks/state-of-palestine.json","agent_id":"a8fa1ee17c7cd2748"}
+{"at":"2026-12-01T04:54:06.365Z","agent":"zh-tw-editor","tool":"Edit","file":"data/glossary/zh-tw.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:54:06.460Z","agent":"zh-tw-editor","tool":"Edit","file":"data/glossary/zh-tw.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:54:06.559Z","agent":"zh-tw-editor","tool":"Edit","file":"data/glossary/zh-tw.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:54:15.386Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/malta.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:15.488Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/mamluk-sultanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:15.585Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/mandatory-iraq.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:15.680Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/mandatory-palestine.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:15.779Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/margraviate-of-brandenburg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:15.879Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/marinid-sultanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:15.976Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/mauritania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.075Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/media-atropatene.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.175Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/moldova.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.271Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/montenegro.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.371Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/morocco.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.469Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/nabataean-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.566Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/nazi-germany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.664Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/north-macedonia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.764Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/norway.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.862Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/novgorod-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:16.958Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/odrysian-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.062Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ostrogothic-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.163Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ottoman-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.262Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ottoman-tripolitania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.360Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/pahlavi-iran.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.467Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/papal-states.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.563Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/parthian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.659Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/poland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.755Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/polish-lithuanian-commonwealth.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.850Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/portugal.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:17.950Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/prince-bishopric-of-montenegro.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.046Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-hungary.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.099Z","agent":"zh-tw-editor","tool":"Edit","file":"data/glossary/mainland-terms.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:54:18.146Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-kyiv.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.259Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-lippe.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.367Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-moldavia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.473Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-polotsk.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.575Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-serbia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.671Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-waldeck.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.767Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/provisional-government-of-the-french-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.861Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ptolemaic-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:18.961Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/qajar-iran.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.060Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/qara-khitai.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.159Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/regency-of-algiers.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.265Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/republic-of-geneva.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.361Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/republic-of-genoa.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.461Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/republic-of-pisa.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.558Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/republic-of-venice.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.655Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/roman-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.752Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/roman-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.848Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/romania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:19.945Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/russia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:54:27.245Z","agent":"zh-tw-editor","tool":"Edit","file":"data/entities/polity/kingdom-of-cappadocia.json","agent_id":"a6869ebcdbcb771eb"}
+{"at":"2026-12-01T04:55:12.472Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/russian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:12.573Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/russian-sfsr.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:12.673Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/safavid-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:12.770Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/sasanian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:12.876Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/saudi-arabia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:12.982Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/schaumburg-lippe.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.092Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/second-bulgarian-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.195Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/second-spanish-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.311Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/seleucid-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.420Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/seljuk-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.529Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/serbia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.633Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/shaddadids.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.742Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/shirvanshahs.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.843Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/slovakia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:13.952Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/slovenia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.062Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/socialist-federal-republic-of-yugoslavia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.170Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/south-russian-government.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.278Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/soviet-occupation-zone-of-germany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.382Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/soviet-union.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.494Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/spain.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.596Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-spain.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.694Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/spanish-netherlands.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.808Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/spanish-protectorate-in-morocco.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:14.906Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/spanish-sahara.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.005Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/state-of-palestine.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.103Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/state-of-the-teutonic-order.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.201Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/sudan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.297Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/sultanate-of-egypt.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.395Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/sultanate-of-morocco.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.493Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/sultanate-of-rum.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.590Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/switzerland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.686Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/syria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.783Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/timurid-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.880Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/tsardom-of-russia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:15.976Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/tunisia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:16.080Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/turkey.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T04:55:16.181Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/turkmenistan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:41:53.814Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/weimar-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:41:53.916Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/west-francia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:41:54.014Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/west-germany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:41:54.113Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/western-roman-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:41:54.213Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/western-sahara.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:41:54.311Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/zand-dynasty.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.242Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/andorra.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.348Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/aq-qoyunlu.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.446Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/astrakhan-khanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.545Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/caucasian-albania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.643Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/crimean-khanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.739Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/county-of-oldenburg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.836Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-milan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:27.937Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-modena-and-reggio.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.033Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-holstein.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.128Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-savoy.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.226Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/duchy-of-massa-and-carrara.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.321Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/electorate-of-saxony.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.417Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ernestine-duchies.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.523Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/germany.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.623Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-hesse.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.720Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/german-empire.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.816Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/free-city-of-lubeck.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:28.913Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/german-confederation.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.009Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/greenland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.104Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-finland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.203Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-baden.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.304Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/georgia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.401Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-luxembourg.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.497Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/golden-horde.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.593Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/grand-duchy-of-lithuania.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.687Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/habsburg-netherlands.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.784Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kazakh-khanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.886Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kazan-khanate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:29.986Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-sardinia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.083Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-the-burgundians.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.179Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-the-suebi.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.274Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/livonian-confederation.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.370Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/kingdom-of-tlemcen.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.464Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/liechtenstein.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.560Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/old-swiss-confederacy.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.660Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/nobatia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.755Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/monaco.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.856Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/nogai-horde.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:30.954Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/prince-bishopric-of-sion.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.049Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/principality-of-brunswick-wolfenbuttel.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.148Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/pskov-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.243Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/republic-of-lucca.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.343Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/republic-of-florence.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.440Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/san-marino.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.536Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/umayyad-caliphate.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.631Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ukrainian-ssr.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.728Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/uzbekistan.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.825Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/united-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:31.922Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/vladimir-suzdal.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.023Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/united-arab-republic.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.124Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/ukraine.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.221Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/vandal-kingdom.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.317Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/volga-bulgaria.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.413Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/united-kingdom-of-great-britain-and-ireland.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.511Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/wallachia.json","agent_id":"a9e60a8ed9a900caa"}
+{"at":"2026-12-01T09:45:32.606Z","agent":"entity-linker","tool":"Edit","file":"data/entities/polity/visigothic-kingdom.json","agent_id":"a9e60a8ed9a900caa"}

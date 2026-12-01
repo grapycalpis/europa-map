@@ -1,0 +1,16 @@
+{
+  "id": "kosovo",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "科索沃", "en": "Kosovo", "orig": [{ "lang": "sq", "text": "Kosova" }, { "lang": "sr", "text": "Косово" }] },
+  "aliases": { "zh": ["科索沃共和國"], "en": ["Republic of Kosovo"] },
+  "wikidata": "Q1246",
+  "time": { "start": 2008 },
+  "summary": { "zh": "1999年科索沃戰爭後由聯合國臨時管理，2008年宣布脫離[[serbia|塞爾維亞]]獨立，獲部分國家承認，塞爾維亞則不承認；國際法院2010年諮詢意見認為該宣言未違反國際法。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#9a8aa8" },
+  "sources": [
+    { "id": "s1", "work": "icj-kosovo-advisory-2010", "loc": "Advisory Opinion of 22 July 2010, case summary", "claim": "國際法院認為2008年2月17日的獨立宣言未違反國際法",
+      "evidence": { "url": "https://www.icj-cij.org/case/141", "quote": "the declaration of independence of Kosovo adopted on 17 February 2008 did not violate international law" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

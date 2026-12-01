@@ -1,0 +1,12 @@
+{
+  "id": "croatia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "克羅埃西亞", "en": "Croatia", "orig": [{ "lang": "hr", "text": "Hrvatska" }] },
+  "aliases": { "zh": ["克羅埃西亞共和國"], "en": ["Republic of Croatia"] },
+  "wikidata": "Q224",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年宣布脫離[[socialist-federal-republic-of-yugoslavia|南斯拉夫]]獨立，隨即爆發獨立戰爭至1995年；2009年加入北約，2013年加入歐盟。", "en": "" },
+  "detail": { "predecessors": ["socialist-federal-republic-of-yugoslavia"], "successors": [], "tint": "#8a6a7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

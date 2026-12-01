@@ -1,0 +1,41 @@
+{
+  "id": "kingdom-of-sicily",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "西西里王國",
+    "en": "Kingdom of Sicily"
+  },
+  "aliases": {
+    "zh": [
+      "西西里"
+    ],
+    "en": [
+      "Sicily",
+      "Regnum Siciliae"
+    ]
+  },
+  "wikidata": "Q188586",
+  "time": {
+    "start": 1130,
+    "end": 1816
+  },
+  "summary": {
+    "zh": "1130年諾曼人羅傑二世統合西西里與義大利南部而建立。1282年西西里晚禱事件後，島嶼歸亞拉岡王室，大陸部分由安茹王室統治而另稱[[kingdom-of-naples|拿坡里王國]]，兩者都沿用西西里王國之名。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "duchy-of-apulia-and-calabria",
+      "emirate-of-sicily"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b7965f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

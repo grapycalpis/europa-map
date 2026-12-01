@@ -1,0 +1,12 @@
+{
+  "id": "french-protectorate-in-morocco",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法屬摩洛哥", "en": "French protectorate in Morocco", "orig": [{ "lang": "fr", "text": "Protectorat français au Maroc" }] },
+  "aliases": { "zh": ["法國摩洛哥保護國"], "en": ["French Morocco"] },
+  "wikidata": "Q907234",
+  "time": { "start": 1912, "end": 1956 },
+  "summary": { "zh": "1912年《非斯條約》使摩洛哥成為法國保護國，蘇丹名義上保留，實權在法國總督；北部另劃為[[spanish-protectorate-in-morocco|西屬摩洛哥]]，1956年獨立為[[morocco|摩洛哥]]。", "en": "" },
+  "detail": { "predecessors": ["sultanate-of-morocco"], "successors": ["morocco"], "tint": "#7d97b8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

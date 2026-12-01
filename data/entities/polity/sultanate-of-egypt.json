@@ -1,0 +1,12 @@
+{
+  "id": "sultanate-of-egypt",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "埃及蘇丹國", "en": "Sultanate of Egypt", "orig": [{ "lang": "ar", "text": "السلطنة المصرية" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q370173",
+  "time": { "start": 1914, "end": 1922 },
+  "summary": { "zh": "1914年第一次世界大戰爆發後，英國宣布埃及為保護國，終止[[ottoman-empire|鄂圖曼帝國]]的名義宗主權並改稱蘇丹國；1919年革命後，英國於1922年單方面承認埃及獨立。", "en": "" },
+  "detail": { "predecessors": ["khedivate-of-egypt"], "successors": ["kingdom-of-egypt"], "tint": "#c4a070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

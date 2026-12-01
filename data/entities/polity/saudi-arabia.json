@@ -1,0 +1,12 @@
+{
+  "id": "saudi-arabia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "沙烏地阿拉伯", "en": "Saudi Arabia", "orig": [{ "lang": "ar", "text": "المملكة العربية السعودية" }] },
+  "aliases": { "zh": ["沙烏地阿拉伯王國", "沙特阿拉伯"], "en": ["Kingdom of Saudi Arabia"] },
+  "wikidata": "Q851",
+  "time": { "start": 1932 },
+  "summary": { "zh": "沙烏地家族於1932年將[[kingdom-of-hejaz|漢志]]與內志合併為沙烏地阿拉伯王國，以利雅德為首都；1938年發現大型油田，此後成為主要產油國。", "en": "" },
+  "detail": { "predecessors": ["emirate-of-nejd-and-hasa", "kingdom-of-hejaz"], "successors": [], "tint": "#6a8a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

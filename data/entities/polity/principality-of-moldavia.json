@@ -1,0 +1,40 @@
+{
+  "id": "principality-of-moldavia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "摩爾達維亞公國",
+    "en": "Principality of Moldavia"
+  },
+  "aliases": {
+    "zh": [
+      "摩達維亞",
+      "摩爾多瓦"
+    ],
+    "en": [
+      "Moldavia",
+      "Moldova"
+    ]
+  },
+  "wikidata": "Q10957559",
+  "time": {
+    "start": 1346,
+    "end": 1859,
+    "approx": true
+  },
+  "summary": {
+    "zh": "喀爾巴阡山東麓的羅馬尼亞人公國，14世紀中葉由匈牙利的邊區發展而來，1359年前後在博格丹一世領導下獨立。15世紀後期抵抗[[ottoman-empire|鄂圖曼]]，1859年與[[wallachia|瓦拉幾亞]]合併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8f9a6f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

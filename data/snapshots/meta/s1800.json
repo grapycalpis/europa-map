@@ -1,0 +1,15 @@
+{
+  "id": "s1800",
+  "year": 1800,
+  "from": 1798,
+  "to": 1801,
+  "source": "hb:world_1800@4b5039e5",
+  "caption": {
+    "zh": "1800年：[[french-first-republic|法蘭西共和國]]與其「姊妹共和國」主宰西歐，[[holy-roman-empire|神聖羅馬帝國]]步入最後幾年",
+    "en": "1800: the French Republic and its sister republics dominate western Europe in the last years of the Holy Roman Empire"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1798年[[helvetic-republic|赫爾維蒂共和國]]成立為始，適用到1801年《呂內維爾條約》與英愛合併為止。已知限制：上游對神聖羅馬帝國的分割粗略，法蘭克尼亞、黑森一帶被合成一塊並誤標為 Swabia，漢諾威被誤標為梅克倫堡－施特雷利茨，已改標但幾何未修；帝國諸邦僅在「顯示帝國成員」圖層呈現；多瑙河兩公國等鄂圖曼屬國未分開；南高加索諸汗國與喬治亞合為一塊，以地區標示。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: the Holy Roman Empire's subdivision is coarse and partly mislabeled (relabeled here, geometry unchanged); Ottoman vassal principalities are not separated."
+  }
+}

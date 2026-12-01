@@ -1,0 +1,12 @@
+{
+  "id": "democratic-republic-of-georgia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "喬治亞民主共和國", "en": "Democratic Republic of Georgia", "orig": [{ "lang": "ka", "text": "საქართველოს დემოკრატიული რესპუბლიკა" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q245160",
+  "time": { "start": 1918, "end": 1921 },
+  "summary": { "zh": "1918年宣布獨立，由孟什維克主導的社會民主黨執政；1920年獲[[russian-sfsr|蘇俄]]承認，但1921年2月遭紅軍入侵，政府流亡，喬治亞成為蘇維埃共和國。", "en": "" },
+  "detail": { "predecessors": ["russian-empire"], "successors": ["georgia"], "tint": "#9a6a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

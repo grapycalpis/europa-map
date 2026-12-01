@@ -1,0 +1,14 @@
+{
+  "id": "s900",
+  "year": 900,
+  "from": 899,
+  "to": 907,
+  "source": "hb:world_900@4b5039e5",
+  "caption": {
+    "zh": "900年：卡洛林世界分裂，馬札爾人進入[[principality-of-hungary|喀爾巴阡盆地]]",
+    "en": "900: the Carolingian world splinters as the Magyars enter the Carpathian Basin"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游的「卡洛林帝國」一塊實際包含義大利王國、勃艮第諸王國與洛塔林吉亞，本快照暫以[[kingdom-of-italy-medieval|義大利王國]]標示；英格蘭格局沿用800年，丹麥法區只部分改正。本快照代表899年阿佛烈大帝去世至907年大摩拉維亞覆滅之間。"
+  }
+}

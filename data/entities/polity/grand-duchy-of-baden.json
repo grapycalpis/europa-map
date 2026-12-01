@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-baden",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴登大公國", "en": "Grand Duchy of Baden", "orig": [{ "lang": "de", "text": "Großherzogtum Baden" }] },
+  "aliases": { "zh": ["巴登"], "en": ["Baden"] },
+  "wikidata": "Q186320",
+  "time": { "start": 1806, "end": 1918 },
+  "summary": { "zh": "1806年由選侯國升格為大公國，沿萊茵河右岸狹長分布，首都卡爾斯魯厄；1818年頒布憲法，為南德自由主義重鎮，1871年加入[[german-empire|德意志帝國]]。", "en": "" },
+  "detail": { "predecessors": ["margraviate-of-baden"], "successors": [], "parent": "german-confederation", "tint": "#b59a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

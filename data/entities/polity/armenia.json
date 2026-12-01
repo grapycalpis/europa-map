@@ -1,0 +1,12 @@
+{
+  "id": "armenia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "亞美尼亞", "en": "Armenia", "orig": [{ "lang": "hy", "text": "Հայաստան" }] },
+  "aliases": { "zh": ["亞美尼亞共和國"], "en": ["Republic of Armenia"] },
+  "wikidata": "Q399",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體時獨立，與[[azerbaijan|亞塞拜然]]就納戈爾諾－卡拉巴赫長期衝突；2023年該地區的亞美尼亞裔居民大規模出走。", "en": "" },
+  "detail": { "predecessors": ["first-republic-of-armenia"], "successors": [], "tint": "#b5856a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

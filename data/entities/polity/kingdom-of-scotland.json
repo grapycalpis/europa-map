@@ -1,0 +1,40 @@
+{
+  "id": "kingdom-of-scotland",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "蘇格蘭王國",
+    "en": "Kingdom of Scotland"
+  },
+  "aliases": {
+    "zh": [
+      "阿爾巴王國",
+      "蘇格蘭"
+    ],
+    "en": [
+      "Alba",
+      "Scotland"
+    ]
+  },
+  "wikidata": "Q230791",
+  "time": {
+    "start": 843,
+    "end": 1707,
+    "approx": true
+  },
+  "summary": {
+    "zh": "傳統上以843年肯尼斯一世合併皮克特人與蘇格蘭人為開端，10世紀起稱阿爾巴王國。與[[kingdom-of-england|英格蘭]]屢有戰爭，14世紀初經獨立戰爭保持主權，1707年與英格蘭合併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6f8f9e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

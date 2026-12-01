@@ -1,0 +1,21 @@
+{
+  "id": "saadi-sultanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩阿德王朝", "en": "Saadi Sultanate", "orig": [{ "lang": "ar", "text": "السعديون" }] },
+  "aliases": { "zh": ["薩阿德蘇丹國", "薩迪王朝"], "en": ["Saadian dynasty", "Saadian Sultanate"] },
+  "wikidata": null,
+  "time": { "start": 1510, "end": 1659 },
+  "summary": {
+    "zh": "源自摩洛哥南部的謝里夫家族，16世紀初崛起於蘇斯地區，1554年攻取非斯、取代[[wattasid-sultanate|瓦塔斯王朝]]；1578年在三王之戰大敗葡萄牙，1603年後陷入分裂，1659年終結。",
+    "en": "Sharifian dynasty from southern Morocco that replaced the Wattasids in 1554 and defeated Portugal in 1578; fragmented after 1603."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["wattasid-sultanate"],
+    "successors": ["sultanate-of-morocco"],
+    "parent": null,
+    "tint": "#b89a6a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kazakhstan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "哈薩克", "en": "Kazakhstan", "orig": [{ "lang": "kk", "text": "Қазақстан" }] },
+  "aliases": { "zh": ["哈薩克共和國", "哈薩克斯坦"], "en": ["Republic of Kazakhstan"] },
+  "wikidata": "Q232",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體時獨立，為世界面積最大的內陸國，國土橫跨歐亞，西端烏拉河以西屬歐洲部分。", "en": "" },
+  "detail": { "predecessors": ["soviet-union"], "successors": [], "tint": "#6aa0a8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

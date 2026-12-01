@@ -1,0 +1,36 @@
+{
+  "id": "kingdom-of-mercia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "麥西亞王國",
+    "en": "Kingdom of Mercia"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Mercia"
+    ]
+  },
+  "wikidata": "Q105092",
+  "time": {
+    "start": 527,
+    "end": 918,
+    "approx": true
+  },
+  "summary": {
+    "zh": "盎格魯－撒克遜七國之一，位於英格蘭中部。8世紀奧法在位時稱霸南英格蘭；9世紀後衰落，東半部落入丹麥人之手，西半部最終由[[kingdom-of-wessex|威塞克斯]]吸收。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a86f5f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

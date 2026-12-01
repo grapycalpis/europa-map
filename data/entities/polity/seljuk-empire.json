@@ -1,0 +1,38 @@
+{
+  "id": "seljuk-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "塞爾柱帝國",
+    "en": "Seljuk Empire"
+  },
+  "aliases": {
+    "zh": [
+      "大塞爾柱帝國"
+    ],
+    "en": [
+      "Great Seljuk Empire",
+      "Seljuks"
+    ]
+  },
+  "wikidata": "Q3708094",
+  "time": {
+    "start": 1037,
+    "end": 1194
+  },
+  "summary": {
+    "zh": "烏古斯突厥塞爾柱家族建立的帝國，1055年圖赫里勒進入巴格達，以蘇丹名號保護[[abbasid-caliphate|阿拔斯哈里發]]。1071年在曼齊刻爾特擊敗[[byzantine-empire|拜占庭]]，1092年馬立克沙去世後分裂。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a58b6f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

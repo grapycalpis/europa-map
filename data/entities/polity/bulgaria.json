@@ -1,0 +1,12 @@
+{
+  "id": "bulgaria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "保加利亞", "en": "Bulgaria", "orig": [{ "lang": "bg", "text": "България" }] },
+  "aliases": { "zh": ["保加利亞公國", "保加利亞王國", "保加利亞人民共和國"], "en": ["Principality of Bulgaria", "Tsardom of Bulgaria", "People's Republic of Bulgaria"] },
+  "wikidata": "Q219",
+  "time": { "start": 1878 },
+  "summary": { "zh": "1878年《柏林條約》設立受[[ottoman-empire|鄂圖曼帝國]]宗主的自治公國，1885年合併東魯米利亞，1908年宣布獨立並稱王國；二戰後成為人民共和國，1990年起轉型為議會民主共和國。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#8a9a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

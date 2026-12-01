@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-oldenburg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧爾登堡大公國", "en": "Grand Duchy of Oldenburg", "orig": [{ "lang": "de", "text": "Großherzogtum Oldenburg" }] },
+  "aliases": { "zh": ["奧登堡大公國", "奧登堡", "奧爾登堡"], "en": ["Oldenburg"] },
+  "wikidata": "Q693669",
+  "time": { "start": 1815, "end": 1918 },
+  "summary": { "zh": "奧爾登堡公國在維也納會議上獲升格為大公國，位於北海沿岸，另有呂貝克侯國等飛地；為[[german-confederation|日耳曼邦聯]]成員，1871年加入[[german-empire|德意志帝國]]。", "en": "" },
+  "detail": { "predecessors": ["duchy-of-oldenburg"], "successors": [], "parent": "german-confederation", "tint": "#5f8f9a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

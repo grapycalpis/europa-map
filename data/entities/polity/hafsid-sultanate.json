@@ -1,0 +1,36 @@
+{
+  "id": "hafsid-sultanate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "哈夫斯王朝",
+    "en": "Hafsid Sultanate"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Hafsids",
+      "Hafsid Caliphate"
+    ]
+  },
+  "wikidata": "Q752662",
+  "time": {
+    "start": 1229,
+    "end": 1574
+  },
+  "summary": {
+    "zh": "原為[[almohad-caliphate|穆瓦希德王朝]]派駐突尼斯的總督家族，1229年自立，13世紀中葉起一度自稱哈里發。統治伊夫里奇亞三百餘年，1574年被[[ottoman-empire|鄂圖曼帝國]]兼併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7f9a8a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

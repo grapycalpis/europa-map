@@ -1,0 +1,40 @@
+{
+  "id": "golden-horde",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "金帳汗國",
+    "en": "Golden Horde"
+  },
+  "aliases": {
+    "zh": [
+      "欽察汗國",
+      "朮赤兀魯思"
+    ],
+    "en": [
+      "Ulus of Jochi",
+      "Kipchak Khanate"
+    ]
+  },
+  "wikidata": "Q79965",
+  "time": {
+    "start": 1242,
+    "end": 1502,
+    "approx": true
+  },
+  "summary": {
+    "zh": "成吉思汗長子朮赤一系在欽察草原建立的汗國，拔都西征後以伏爾加河下游的薩萊為都，向羅斯諸公國徵收貢賦。14世紀後期內亂頻仍，15世紀分裂出喀山、克里米亞等汗國，1502年滅亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b99a5b"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

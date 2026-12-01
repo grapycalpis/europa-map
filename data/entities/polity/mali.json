@@ -1,0 +1,12 @@
+{
+  "id": "mali",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "馬利", "en": "Mali", "orig": [{ "lang": "fr", "text": "République du Mali" }] },
+  "aliases": { "zh": ["馬利共和國"], "en": ["Republic of Mali"] },
+  "wikidata": "Q912",
+  "time": { "start": 1960 },
+  "summary": { "zh": "原為[[french-west-africa|法屬西非]]的法屬蘇丹，1960年與塞內加爾組成的馬利聯邦解體後，獨立為馬利共和國；北部撒哈拉地區長期有武裝衝突。", "en": "" },
+  "detail": { "predecessors": ["french-west-africa"], "successors": [], "tint": "#a8905a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

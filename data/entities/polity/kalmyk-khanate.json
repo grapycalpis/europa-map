@@ -1,0 +1,20 @@
+{
+  "id": "kalmyk-khanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "卡爾梅克汗國", "en": "Kalmyk Khanate" },
+  "aliases": { "zh": ["土爾扈特汗國"], "en": ["Kalmyk Horde", "Torghut Khanate"] },
+  "wikidata": "Q4210248",
+  "time": { "start": 1630, "end": 1771 },
+  "summary": {
+    "zh": "衛拉特蒙古的土爾扈特部於17世紀初西遷，在窩瓦河下游草原建立的遊牧汗國，逐出當地的[[nogai-horde|諾蓋人]]；1771年大部分部眾東返準噶爾故地，汗國隨之瓦解。",
+    "en": "Nomadic khanate of the Torghut Oirats on the lower Volga steppe, established in the 1630s; dissolved after most of its people left eastward in 1771."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#a89878"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

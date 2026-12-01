@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-luxembourg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "盧森堡大公國", "en": "Grand Duchy of Luxembourg", "orig": [{ "lang": "lb", "text": "Groussherzogtum Lëtzebuerg" }, { "lang": "fr", "text": "Grand-Duché de Luxembourg" }] },
+  "aliases": { "zh": ["盧森堡"], "en": ["Luxembourg"] },
+  "wikidata": "Q32",
+  "time": { "start": 1815 },
+  "summary": { "zh": "1815年維也納會議設立，與[[kingdom-of-the-netherlands|荷蘭]]共奉一君並為[[german-confederation|日耳曼邦聯]]成員；1839年西半部劃歸比利時，1867年確立永久中立，1890年共主聯盟結束，今為歐盟創始會員國。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#6a8ab0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

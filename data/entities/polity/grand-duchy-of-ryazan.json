@@ -1,0 +1,15 @@
+{
+  "id": "grand-duchy-of-ryazan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "梁贊大公國", "en": "Grand Duchy of Ryazan" },
+  "aliases": { "zh": ["梁贊公國"], "en": ["Principality of Ryazan", "Ryazan"] },
+  "wikidata": null,
+  "time": { "start": 1129, "end": 1521, "approx": true },
+  "summary": {
+    "zh": "奧卡河中游的羅斯公國，12世紀前期自切爾尼戈夫分出，1237年首當蒙古西征之衝。14世紀起統治者稱大公，與[[grand-duchy-of-moscow|莫斯科]]爭雄，後逐漸受其控制，1521年被兼併。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["kievan-rus"], "successors": ["grand-duchy-of-moscow"], "parent": null, "members": [], "tint": "#9f7b68" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

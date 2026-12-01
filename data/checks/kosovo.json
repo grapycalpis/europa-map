@@ -1,0 +1,8 @@
+{
+  "entity": "kosovo",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "preview", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://www.icj-cij.org/case/141",
+      "note": "國際法院官方案件頁的案件概述引述2010年7月22日諮詢意見的結論，認定2008年2月17日通過的科索沃獨立宣言未違反國際法，摘錄逐字相符，支持主張；諮詢意見全文 PDF 回應 403 無法開啟，因此以 loc 所指的案件概述確認。" }
+  ]
+}

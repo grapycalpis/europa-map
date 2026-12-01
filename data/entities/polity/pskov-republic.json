@@ -1,0 +1,15 @@
+{
+  "id": "pskov-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "普斯科夫共和國", "en": "Pskov Republic" },
+  "aliases": { "zh": ["普斯科夫"], "en": ["Pskov"] },
+  "wikidata": "Q317078",
+  "time": { "start": 1348, "end": 1510 },
+  "summary": {
+    "zh": "原屬[[novgorod-republic|諾夫哥羅德]]的城市，1348年獲承認自治，由市民大會治理，屢與利沃尼亞的騎士團交戰。1510年被[[grand-duchy-of-moscow|莫斯科大公國]]的瓦西里三世兼併。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["novgorod-republic"], "successors": ["grand-duchy-of-moscow"], "parent": null, "members": [], "tint": "#86a07a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

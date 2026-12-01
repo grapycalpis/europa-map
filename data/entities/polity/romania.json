@@ -1,0 +1,12 @@
+{
+  "id": "romania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "羅馬尼亞", "en": "Romania", "orig": [{ "lang": "ro", "text": "România" }] },
+  "aliases": { "zh": ["羅馬尼亞王國", "羅馬尼亞社會主義共和國", "羅馬尼亞公國"], "en": ["Kingdom of Romania", "Socialist Republic of Romania", "United Principalities"] },
+  "wikidata": "Q218",
+  "time": { "start": 1862 },
+  "summary": { "zh": "摩爾達維亞與瓦拉幾亞兩公國1859年共選一君，1862年正式以羅馬尼亞為名；1878年獨立，1881年稱王國，1918年併入外西凡尼亞等地，1947年改為人民共和國，1989年革命後轉型為民主共和國。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#b58a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

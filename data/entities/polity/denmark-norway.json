@@ -1,0 +1,21 @@
+{
+  "id": "denmark-norway",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "丹麥－挪威", "en": "Denmark–Norway", "orig": [{ "lang": "da", "text": "Danmark-Norge" }] },
+  "aliases": { "zh": ["丹挪聯合王國"], "en": ["Denmark-Norway", "Dano-Norwegian Realm"] },
+  "wikidata": "Q62651",
+  "time": { "start": 1524, "end": 1814 },
+  "summary": {
+    "zh": "[[kalmar-union|卡爾馬聯合]]因瑞典脫離而瓦解後，丹麥與挪威仍由同一君主統治的聯合王國，並領有冰島、法羅群島與荷爾斯泰因等地；1536年後挪威失去自身的國務會議，1814年聯合結束。",
+    "en": "Realm of the Danish kings after the Kalmar Union broke up, comprising Denmark, Norway and their North Atlantic dependencies until 1814."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["kalmar-union"],
+    "successors": [],
+    "parent": null,
+    "tint": "#b0566a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

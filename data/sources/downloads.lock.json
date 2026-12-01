@@ -258,6 +258,13 @@
     "fetched_at": "2026-11-30T15:03:11.264Z",
     "license": "Public Domain (Natural Earth Terms of Use)"
   },
+  "ne-disputed": {
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip",
+    "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+    "bytes": 215221,
+    "fetched_at": "2026-12-01T04:42:07.392Z",
+    "license": "Public Domain (Natural Earth Terms of Use)"
+  },
   "ne-lakes": {
     "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_lakes.zip",
     "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",

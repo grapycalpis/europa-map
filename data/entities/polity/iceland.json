@@ -1,0 +1,12 @@
+{
+  "id": "iceland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "冰島", "en": "Iceland", "orig": [{ "lang": "is", "text": "Ísland" }] },
+  "aliases": { "zh": ["冰島王國", "冰島共和國"], "en": ["Kingdom of Iceland", "Republic of Iceland"] },
+  "wikidata": "Q189",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年成為與[[kingdom-of-denmark|丹麥]]共奉一君的主權王國，1944年公投後改為共和國；為北約創始會員國，未加入歐盟。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-denmark"], "successors": [], "tint": "#8aa8b8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

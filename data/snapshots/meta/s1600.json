@@ -1,0 +1,15 @@
+{
+  "id": "s1600",
+  "year": 1600,
+  "from": 1590,
+  "to": 1618,
+  "source": "hb:world_1600@4b5039e5",
+  "caption": {
+    "zh": "1600年：[[kingdom-of-spain|西班牙]]兼領葡萄牙，[[dutch-republic|尼德蘭聯省共和國]]與之交戰，[[tsardom-of-russia|俄羅斯]]陷入動亂時期",
+    "en": "1600: Spain rules Portugal and fights the Dutch Republic; Russia enters the Time of Troubles"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1590年鄂圖曼與薩法維議和（鄂圖曼取得大不里士與南高加索）為始，適用到1618年三十年戰爭爆發為止；1603年後薩法維已收復大不里士。已知限制：[[holy-roman-empire|神聖羅馬帝國]]內部諸邦與哈布斯堡家族領地未細分；英格蘭與愛爾蘭兩王國合為一塊；上游把威尼斯的克里特、西班牙的奧蘭畫給鄂圖曼；托斯卡尼塊包含曼托瓦、摩德納與盧卡。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: HRE members and Habsburg lands not subdivided; England and Ireland merged; Venetian Crete shown as Ottoman."
+  }
+}

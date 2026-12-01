@@ -1,0 +1,15 @@
+{
+  "id": "s1945",
+  "year": 1945,
+  "from": 1945,
+  "to": 1949,
+  "source": "hb:world_1945@4b5039e5",
+  "caption": {
+    "zh": "1945年：第二次世界大戰結束，[[allied-occupied-germany|德國]]由四強分區占領，國界整體西移",
+    "en": "1945: the Second World War ends; Germany is divided into four occupation zones"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1945年大戰結束為始，適用到1949年兩德分立為止。德國四個占領區只在「顯示帝國成員」圖層分開呈現；柏林與奧地利的分區未畫出。波羅的海三國在本快照中屬[[soviet-union|蘇聯]]範圍（1940年被併入，1990–1991年恢復獨立）。已知限制：上游的以色列、茅利塔尼亞、馬利屬時代錯置，已分別改為巴勒斯坦託管地與法屬西非；1947年的的里雅斯特自由區與薩爾保護領未分出；多德卡尼斯群島缺漏。",
+    "en": "Approximate, not surveyed boundaries. German occupation zones appear only in the members layer. Upstream anachronisms (Israel, Mauritania, Mali) have been corrected."
+  }
+}

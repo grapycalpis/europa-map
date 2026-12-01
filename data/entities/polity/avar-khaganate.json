@@ -1,0 +1,36 @@
+{
+  "id": "avar-khaganate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿瓦爾汗國",
+    "en": "Avar Khaganate"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Avars"
+    ]
+  },
+  "wikidata": "Q28411",
+  "time": {
+    "start": 567,
+    "end": 822,
+    "approx": true
+  },
+  "summary": {
+    "zh": "游牧的阿瓦爾人於6世紀後期進入潘諾尼亞盆地，屢次侵擾[[byzantine-empire|拜占庭]]。8世紀末遭[[kingdom-of-the-franks|法蘭克王國]]的查理曼擊潰，此後逐漸從史料中消失。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a27c5b"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

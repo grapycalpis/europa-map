@@ -1,0 +1,12 @@
+{
+  "id": "italy",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "義大利", "en": "Italy", "orig": [{ "lang": "it", "text": "Repubblica Italiana" }] },
+  "aliases": { "zh": ["義大利共和國"], "en": ["Italian Republic"] },
+  "wikidata": "Q38",
+  "time": { "start": 1946 },
+  "summary": { "zh": "1946年公投廢除君主制後取代[[kingdom-of-italy|義大利王國]]成立的共和國，為北約與歐洲經濟共同體的創始會員國；1954年取得的里雅斯特市區。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-italy"], "successors": [], "tint": "#86a070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

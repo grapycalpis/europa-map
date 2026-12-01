@@ -1,0 +1,43 @@
+{
+  "id": "kingdom-of-the-franks",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "法蘭克王國",
+    "en": "Kingdom of the Franks"
+  },
+  "aliases": {
+    "zh": [
+      "法蘭克尼亞"
+    ],
+    "en": [
+      "Francia",
+      "Frankish Kingdom"
+    ]
+  },
+  "wikidata": "Q146246",
+  "time": {
+    "start": 481,
+    "end": 843,
+    "approx": true
+  },
+  "summary": {
+    "zh": "約481年克洛維繼位後統一法蘭克諸部，建立墨洛溫王朝的王國，8世紀改由卡洛林家族掌權。843年《凡爾登條約》將其分為[[west-francia|西法蘭克]]、中法蘭克與[[east-francia|東法蘭克]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "carolingian-empire",
+      "west-francia",
+      "east-francia"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#6f8fb0"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

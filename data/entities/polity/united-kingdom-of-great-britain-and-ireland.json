@@ -1,0 +1,12 @@
+{
+  "id": "united-kingdom-of-great-britain-and-ireland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "大不列顛及愛爾蘭聯合王國", "en": "United Kingdom of Great Britain and Ireland" },
+  "aliases": { "zh": ["英國", "聯合王國"], "en": ["United Kingdom", "UK"] },
+  "wikidata": "Q174193",
+  "time": { "start": 1801, "end": 1922 },
+  "summary": { "zh": "依1800年《聯合法》，[[kingdom-of-great-britain|大不列顛王國]]與[[kingdom-of-ireland|愛爾蘭王國]]於1801年合併而成；19世紀為全球首要的工業與海上強權，1922年愛爾蘭自由邦分出後改組為今日的[[united-kingdom|英國]]。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-great-britain", "kingdom-of-ireland"], "successors": ["united-kingdom", "ireland"], "tint": "#b0675e" },
+  "provenance": { "authored_by": "historian-modern" }
+}

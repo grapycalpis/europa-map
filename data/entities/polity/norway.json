@@ -1,0 +1,12 @@
+{
+  "id": "norway",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "挪威", "en": "Norway", "orig": [{ "lang": "nb", "text": "Norge" }] },
+  "aliases": { "zh": ["挪威王國"], "en": ["Kingdom of Norway"] },
+  "wikidata": "Q20",
+  "time": { "start": 1905 },
+  "summary": { "zh": "1905年終止與瑞典的[[sweden-norway|共主聯盟]]而完全獨立，迎立丹麥王子為國王；第二次世界大戰中遭德國占領，戰後為北約創始會員國，今為君主立憲國。", "en": "" },
+  "detail": { "predecessors": ["sweden-norway"], "successors": [], "tint": "#a5786a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

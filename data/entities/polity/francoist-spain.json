@@ -1,0 +1,12 @@
+{
+  "id": "francoist-spain",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "佛朗哥時期的西班牙", "en": "Francoist Spain", "orig": [{ "lang": "es", "text": "Estado Español" }] },
+  "aliases": { "zh": ["西班牙國", "佛朗哥政權"], "en": ["Spanish State"] },
+  "wikidata": "Q13474305",
+  "time": { "start": 1939, "end": 1975 },
+  "summary": { "zh": "1939年內戰結束後佛朗哥建立的獨裁政權，二戰中維持非交戰狀態，1950年代與美國結盟並加入聯合國；1975年佛朗哥去世後轉型為民主的[[spain|西班牙]]。", "en": "" },
+  "detail": { "predecessors": ["second-spanish-republic"], "successors": ["spain"], "tint": "#b9955a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "duchy-of-brunswick",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "不倫瑞克公國", "en": "Duchy of Brunswick", "orig": [{ "lang": "de", "text": "Herzogtum Braunschweig" }] },
+  "aliases": { "zh": ["布倫瑞克公國"], "en": ["Brunswick"] },
+  "wikidata": "Q326029",
+  "time": { "start": 1815, "end": 1918 },
+  "summary": { "zh": "[[principality-of-brunswick-wolfenbuttel|不倫瑞克－沃爾芬比特爾]]在拿破崙時期被併入西發里亞王國，1813年復國，1815年起稱不倫瑞克公國；為[[german-confederation|日耳曼邦聯]]成員，1871年加入[[german-empire|德意志帝國]]。", "en": "" },
+  "detail": { "predecessors": ["principality-of-brunswick-wolfenbuttel"], "successors": [], "parent": "german-confederation", "tint": "#a08f5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

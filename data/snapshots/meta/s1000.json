@@ -1,0 +1,14 @@
+{
+  "id": "s1000",
+  "year": 1000,
+  "from": 1000,
+  "to": 1008,
+  "source": "hb:world_1000@4b5039e5",
+  "caption": {
+    "zh": "1000年：[[holy-roman-empire|神聖羅馬帝國]]鼎盛，[[kingdom-of-hungary|匈牙利]]與[[duchy-of-poland|波蘭]]加入基督教世界",
+    "en": "1000: the Holy Roman Empire at its height; Hungary and Poland join Latin Christendom"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。神聖羅馬帝國內部諸公國未細分，成員列在政權資料中；上游把整個格陵蘭畫入丹麥，實際上當時只有西南沿岸的諾斯聚落。本快照代表1000年至1008年喬治亞統一之前；隨後1009年哥多華哈里發國也陷入內戰。"
+  }
+}

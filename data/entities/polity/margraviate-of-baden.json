@@ -1,0 +1,15 @@
+{
+  "id": "margraviate-of-baden",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴登藩侯國", "en": "Margraviate of Baden" },
+  "aliases": { "zh": ["巴登邊區伯國"], "en": ["Baden"] },
+  "wikidata": null,
+  "time": { "start": 1112, "end": 1803, "approx": true },
+  "summary": {
+    "zh": "策林根家族的一支自1112年前後以巴登為封號，領地位於萊茵河上游東岸。1535年分為巴登－巴登與巴登－杜拉赫兩支，1771年重新合一，1803年升為選侯國，後成為[[grand-duchy-of-baden|巴登大公國]]。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["grand-duchy-of-baden"], "parent": "holy-roman-empire", "members": [], "tint": "#b39a62" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

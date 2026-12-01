@@ -1,0 +1,21 @@
+{
+  "id": "electorate-of-bavaria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴伐利亞選侯國", "en": "Electorate of Bavaria", "orig": [{ "lang": "de", "text": "Kurfürstentum Bayern" }] },
+  "aliases": { "zh": ["巴伐利亞"], "en": ["Bavaria", "Electoral Bavaria"] },
+  "wikidata": "Q256961",
+  "time": { "start": 1623, "end": 1806 },
+  "summary": {
+    "zh": "三十年戰爭中，維特爾斯巴赫家族的巴伐利亞公爵馬克西米連一世於1623年取得原屬普法爾茨的選侯資格；1777年與普法爾茨由同一選侯統治，1806年升為[[kingdom-of-bavaria|巴伐利亞王國]]。",
+    "en": "Wittelsbach Bavaria after Maximilian I received the electoral dignity in 1623; joined with the Palatinate in 1777 and became a kingdom in 1806."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["kingdom-of-bavaria"],
+    "parent": "holy-roman-empire",
+    "tint": "#6f8fb5"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

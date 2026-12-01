@@ -1,0 +1,12 @@
+{
+  "id": "soviet-occupation-zone-of-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德國蘇聯占領區", "en": "Soviet occupation zone of Germany", "orig": [{ "lang": "de", "text": "Sowjetische Besatzungszone" }] },
+  "aliases": { "zh": ["蘇占區"], "en": ["SBZ"] },
+  "wikidata": "Q55300",
+  "time": { "start": 1945, "end": 1949 },
+  "summary": { "zh": "1945至1949年由[[soviet-union|蘇聯]]管理的德國東部占領區，柏林位於其中而另行分區；1949年在此成立[[east-germany|德意志民主共和國]]。", "en": "" },
+  "detail": { "predecessors": ["nazi-germany"], "successors": ["east-germany"], "parent": "allied-occupied-germany", "tint": "#a08a70" },
+  "provenance": { "authored_by": "historian-modern" }
+}

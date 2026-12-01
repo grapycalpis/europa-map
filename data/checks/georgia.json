@@ -1,0 +1,8 @@
+{
+  "entity": "georgia",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "fulltext", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://documents.un.org/api/symbol/access?s=A/RES/78/283&l=en&t=pdf",
+      "note": "重新開啟聯合國原文 A/RES/78/283：2024年6月4日第85次全體會議通過，標題以「Abkhazia, Georgia」與「Tskhinvali region/South Ossetia, Georgia」稱呼兩地；修正後的摘錄（含逗號）與原文標題逐字相符，loc 正確，支持主張。" }
+  ]
+}

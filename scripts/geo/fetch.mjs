@@ -50,6 +50,9 @@ export const ITEMS = {
   'ne-sr-hr': { source: 'natural-earth', url: `${NE}/10m/raster/SR_HR.zip`, license: NE_LICENSE },
   // 現今國界（s2025）：Natural Earth 預設的 de facto 版本
   'ne-admin0': { source: 'natural-earth', url: `${NE}/10m/cultural/ne_10m_admin_0_countries.zip`, license: NE_LICENSE },
+  // 爭議區（Natural Earth 主題「Breakaway and disputed areas」）。naciscdn 上的實際檔名是
+  // ne_10m_admin_0_disputed_areas.zip；ne_10m_admin_0_breakaway_disputed_areas.zip 不存在（HTTP 403）。
+  'ne-disputed': { source: 'natural-earth', url: `${NE}/10m/cultural/ne_10m_admin_0_disputed_areas.zip`, license: NE_LICENSE },
 };
 
 /** 年份 → historical-basemaps 下載項目名稱（西元前 n 年 → world_bc<n>；-1 → world_bc1，已對照上游 index.json） */

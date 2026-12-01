@@ -64,9 +64,18 @@ description: 新增或修改歐陸時序的疆域快照，流程為選年份、�
 | `relation` | `sovereign`、`member`、`vassal`、`tributary`、`personal-union`、`colony`、`occupied`、`contested` 之一。 |
 | `kind` | `state`、`culture`、`unclaimed` 之一。`culture` 只畫淡色紋理，不當作國家。 |
 | `label_rank` | 1 到 4。數字越大，越晚才顯示標籤；小邦設為 4，並加上 `group`。 |
+| `suzerain` | 宗主政權的實體 id。附庸、朝貢、共主邦聯必填。前端會用宗主的色相加上紋理來畫。 |
 | `drop: true` | 捨棄這個 feature，直接顯示為陸地。 |
 | `merge_into` | 把這個 feature 併入另一個 NAME。用於上游把同一個政權切成多塊的情況。 |
 | `fix_note` | **只要修正了上游的錯誤，就必填**，寫明理由。 |
+
+**群組名稱**：可在 maps 頂層加上 `"groups": { "italian-states": { "zh": "義大利諸邦", "en": "Italian states" } }`。
+
+**鍵的寫法**：
+- 一般用上游的 NAME 字串，必須逐字相同，包含結尾空白。NAME 為 null 或空字串的 feature，鍵寫 `""`。
+- 要指定單一 feature 時，用 `"#<索引>"`，索引就是它在 `names/<id>.json` 的 `features` 陣列中的位置（從 0 起算）。`"#<索引>"` 優先於 NAME。
+  - 典型用途：上游把真實疆域放在無名 feature 上（例如 s1994 的瑞士國土）；或同名的多塊需要分給不同政權。
+- `names` 檔中的 `dropped` 陣列，列的是裁切後已經消失的 feature，**不需要**對應；有需要時在 `fix_note` 中說明。
 
 修正上游錯誤時的原則：
 - **不捏造幾何**。如果上游的形狀大錯，在 `fix_note` 記下來並回報給主 session，由 geodata-engineer 在 `data/snapshots/overrides/` 加入有出處的修正。

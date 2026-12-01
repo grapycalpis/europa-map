@@ -1,0 +1,40 @@
+{
+  "id": "kingdom-of-croatia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "克羅埃西亞王國",
+    "en": "Kingdom of Croatia"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Croatia"
+    ]
+  },
+  "wikidata": "Q858841",
+  "time": {
+    "start": 925,
+    "end": 1102,
+    "approx": true
+  },
+  "summary": {
+    "zh": "托米斯拉夫約於925年稱王後建立，領有達爾馬提亞內陸與部分沿海城市。1091年本土王朝絕嗣後陷入繼承戰爭，1102年與[[kingdom-of-hungary|匈牙利王國]]結成共主邦聯。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "duchy-of-croatia"
+    ],
+    "successors": [
+      "kingdom-of-hungary"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#5f8fa0"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

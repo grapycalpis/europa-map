@@ -1,0 +1,39 @@
+{
+  "id": "sultanate-of-rum",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "羅姆蘇丹國",
+    "en": "Sultanate of Rum"
+  },
+  "aliases": {
+    "zh": [
+      "魯姆蘇丹國"
+    ],
+    "en": [
+      "Seljuk Sultanate of Rum",
+      "Anatolian Seljuks"
+    ]
+  },
+  "wikidata": "Q975405",
+  "time": {
+    "start": 1077,
+    "end": 1308,
+    "approx": true
+  },
+  "summary": {
+    "zh": "[[seljuk-empire|塞爾柱]]支系在安那托利亞建立的蘇丹國，後以科尼亞為都。1243年克塞山戰役敗於蒙古，成為[[ilkhanate|伊兒汗國]]的附庸，14世紀初解體為諸突厥侯國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a8826a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

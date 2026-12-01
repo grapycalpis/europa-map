@@ -1,0 +1,15 @@
+{
+  "id": "s-100",
+  "year": -100,
+  "from": -121,
+  "to": -88,
+  "source": "hb:world_bc100@4b5039e5",
+  "caption": {
+    "zh": "前100年：[[roman-republic|羅馬共和國]]已據有西班牙、南高盧、希臘與小亞細亞西部，[[seleucid-empire|塞琉古]]則日薄西山。",
+    "en": "100 BC: the Roman Republic holds Spain, southern Gaul, Greece and western Asia Minor while the Seleucids decline."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從南高盧建省（前121年）到第一次米特里達梯戰爭爆發（前88年）。已知限制：上游嚴重錯誤，仍把美索不達米亞與米底亞畫給塞琉古，而且完全沒有[[parthian-empire|帕提亞帝國]]（此時帕提亞早已據有兩地）；本都、亞美尼亞等國被畫成一塊「諸小國」；高盧、日耳曼尼亞與東歐草原北部未標示。幾何問題已回報，待修正。",
+    "en": "Schematic approximation, not surveyed boundaries. Upstream wrongly gives Mesopotamia to the Seleucids and omits Parthia entirely."
+  }
+}

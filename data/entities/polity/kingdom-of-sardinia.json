@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-sardinia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩丁尼亞王國", "en": "Kingdom of Sardinia" },
+  "aliases": { "zh": ["撒丁王國", "薩丁尼亞－皮埃蒙特"], "en": ["Sardinia-Piedmont", "Regnum Sardiniae"] },
+  "wikidata": "Q165154",
+  "time": { "start": 1324, "end": 1861 },
+  "summary": {
+    "zh": "教宗1297年把薩丁尼亞封給[[crown-of-aragon|亞拉岡]]，1324年起逐步征服而成王國，後隨亞拉岡歸西班牙。1714年割讓奧地利，1720年與[[duchy-of-savoy|薩伏依]]交換西西里，王國重心移至杜林，1861年改建為[[kingdom-of-italy|義大利王國]]。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["duchy-of-savoy"], "successors": ["kingdom-of-italy"], "parent": null, "members": [], "tint": "#6f8fa8" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

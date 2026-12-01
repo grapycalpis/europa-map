@@ -1,0 +1,39 @@
+{
+  "id": "qara-khitai",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "西遼",
+    "en": "Qara Khitai"
+  },
+  "aliases": {
+    "zh": [
+      "黑契丹"
+    ],
+    "en": [
+      "Kara Khitai",
+      "Western Liao"
+    ]
+  },
+  "wikidata": "Q862304",
+  "time": {
+    "start": 1124,
+    "end": 1218,
+    "approx": true
+  },
+  "summary": {
+    "zh": "遼朝滅亡後，耶律大石率部西遷，在中亞建立的契丹政權，以虎思斡耳朵為都；1141年在卡特萬擊敗[[seljuk-empire|塞爾柱]]蘇丹桑賈爾。1218年被蒙古所滅。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8f8a7a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

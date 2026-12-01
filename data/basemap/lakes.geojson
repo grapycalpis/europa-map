@@ -34,7 +34,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Saimaa","name_zh":"塞馬湖","name_zh_review":true},
+      "properties": {"name_en":"Saimaa","name_zh":"塞馬湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -51,7 +51,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Päijänne","name_zh":"派延奈湖","name_zh_review":true},
+      "properties": {"name_en":"Päijänne","name_zh":"派延奈湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -74,7 +74,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Vättern","name_zh":"韋特恩湖","name_zh_review":true},
+      "properties": {"name_en":"Vättern","name_zh":"維特恩湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -84,7 +84,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Mälaren","name_zh":"梅拉倫湖","name_zh_review":true},
+      "properties": {"name_en":"Mälaren","name_zh":"梅拉倫湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -94,7 +94,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Peipus","name_zh":"楚德湖","name_zh_review":true},
+      "properties": {"name_en":"Peipus","name_zh":"楚德湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -104,7 +104,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Pihkva","name_zh":"普斯科夫湖","name_zh_review":true},
+      "properties": {"name_en":"Pihkva","name_zh":"普斯科夫湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -114,7 +114,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Ilmen","name_zh":"伊爾門湖","name_zh_review":true},
+      "properties": {"name_en":"Ilmen","name_zh":"伊爾門湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -124,7 +124,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"IJsselmeer","name_zh":"艾瑟湖","name_zh_review":true},
+      "properties": {"name_en":"IJsselmeer","name_zh":"艾瑟爾湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -135,7 +135,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Neagh","name_zh":"內伊湖","name_zh_review":true},
+      "properties": {"name_en":"Neagh","name_zh":"內伊湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -165,7 +165,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Garda","name_zh":"加爾達湖","name_zh_review":true},
+      "properties": {"name_en":"Garda","name_zh":"加爾達湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -195,7 +195,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Skadar","name_zh":"斯庫台湖","name_zh_review":true},
+      "properties": {"name_en":"Skadar","name_zh":"斯庫台湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -215,7 +215,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Urmia","name_zh":"烏爾米亞湖","name_zh_review":true},
+      "properties": {"name_en":"Urmia","name_zh":"烏爾米亞湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -236,7 +236,7 @@
     },
     {
       "type": "Feature",
-      "properties": {"name_en":"Tuz","name_zh":"圖茲湖","name_zh_review":true},
+      "properties": {"name_en":"Tuz","name_zh":"圖茲湖"},
       "geometry": {
         "type": "Polygon",
         "coordinates": [

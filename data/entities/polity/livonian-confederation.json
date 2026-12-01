@@ -1,0 +1,15 @@
+{
+  "id": "livonian-confederation",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "利沃尼亞邦聯", "en": "Livonian Confederation" },
+  "aliases": { "zh": ["利沃尼亞聯盟"], "en": ["Terra Mariana", "Old Livonia"] },
+  "wikidata": "Q1064825",
+  "time": { "start": 1435, "end": 1561 },
+  "summary": {
+    "zh": "今愛沙尼亞與拉脫維亞一帶的鬆散聯合，由[[state-of-the-teutonic-order|條頓騎士團]]的利沃尼亞分支、里加大主教、數個主教領與城市組成，1435年結盟並召開共同議會。1558年起遭莫斯科入侵，1561年瓦解。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#8f9399" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

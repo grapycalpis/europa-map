@@ -1,0 +1,15 @@
+{
+  "id": "parthian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "帕提亞帝國", "en": "Parthian Empire" },
+  "aliases": { "zh": ["安息", "安息帝國", "帕提亞", "阿薩息斯王朝"], "en": ["Parthia", "Arsacid Empire", "Arsacid dynasty"] },
+  "wikidata": "Q1986139",
+  "time": { "start": -247, "end": 224, "approx": true },
+  "summary": {
+    "zh": "伊朗東北部帕尼人的阿薩息斯王朝所建的帝國，中國史書稱「安息」。前2世紀米特里達梯一世奪取米底亞與美索不達米亞，此後與[[roman-republic|羅馬]]在幼發拉底河一線長期對峙；224年被阿爾達希爾一世推翻，由[[sasanian-empire|薩珊帝國]]取代。",
+    "en": "Arsacid Iranian empire (Anxi in Chinese sources); rival of Rome along the Euphrates until overthrown by Ardashir I in 224."
+  },
+  "detail": { "predecessors": ["seleucid-empire"], "successors": ["sasanian-empire"], "parent": null, "members": [], "tint": "#6a8f6a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

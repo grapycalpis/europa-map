@@ -1,0 +1,41 @@
+{
+  "id": "kalmar-union",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "卡爾馬聯合",
+    "en": "Kalmar Union"
+  },
+  "aliases": {
+    "zh": [
+      "卡爾馬同盟"
+    ],
+    "en": [
+      "Kalmarunionen"
+    ]
+  },
+  "wikidata": "Q62623",
+  "time": {
+    "start": 1397,
+    "end": 1523
+  },
+  "summary": {
+    "zh": "1397年在瑪格麗特一世主導下，[[kingdom-of-denmark|丹麥]]、[[kingdom-of-norway|挪威]]與[[kingdom-of-sweden|瑞典]]於卡爾馬共立一位國王。瑞典貴族屢次反抗，1523年古斯塔夫·瓦薩即位瑞典國王，聯合瓦解。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [
+      "kingdom-of-denmark",
+      "kingdom-of-norway",
+      "kingdom-of-sweden"
+    ],
+    "tint": "#7389a6"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

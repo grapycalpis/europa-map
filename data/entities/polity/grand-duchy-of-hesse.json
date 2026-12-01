@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-hesse",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "黑森大公國", "en": "Grand Duchy of Hesse", "orig": [{ "lang": "de", "text": "Großherzogtum Hessen" }] },
+  "aliases": { "zh": ["黑森－達姆施塔特"], "en": ["Hesse-Darmstadt"] },
+  "wikidata": "Q20135",
+  "time": { "start": 1806, "end": 1918 },
+  "summary": { "zh": "由黑森－達姆施塔特方伯國於1806年升格而成，1815年後獲萊茵河左岸的美因茲一帶，首都達姆施塔特；為[[german-confederation|日耳曼邦聯]]成員，1871年加入[[german-empire|德意志帝國]]。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "parent": "german-confederation", "tint": "#8f7a9a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

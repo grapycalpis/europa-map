@@ -1,0 +1,8 @@
+{
+  "entity": "state-of-palestine",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "preview", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://www.icj-cij.org/case/131",
+      "note": "重新開啟國際法院官方案件頁：大會以2003年12月8日決議 ES-10/14 提出的諮詢問題逐字含摘錄，以「Occupied Palestinian Territory」稱呼該地區並稱以色列為「the occupying Power」，修正後的主張已正確歸於大會的提問，支持主張；諮詢意見全文 PDF 回應 403，以 loc 所指的案件頁確認。" }
+  ]
+}

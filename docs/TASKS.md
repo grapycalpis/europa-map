@@ -20,12 +20,15 @@
 - [x] ci.yml、deploy-pages.yml、效能基準
 
 ## 階段 2：疆域快照
-- [ ] fetch、prepare-snapshot、36 個年份的 NAME 清單
-- [ ] Wikidata 解析器與分級檢查
-- [ ] 譯名表種子與中國大陸用語清單
-- [ ] 各時代的 maps、meta、polity 實體
-- [ ] VLQ 打包、拓撲稽核
-- [ ] 快照切換、成員圖層、標籤避讓、政權卡
+- [x] fetch、prepare-snapshot、36 個年份的 NAME 清單
+- [x] Wikidata 解析器與分級檢查
+- [x] 譯名表種子與中國大陸用語清單
+- [x] 各時代的 maps、meta、polity 實體
+- [x] VLQ 打包、拓撲稽核
+- [x] 快照切換、成員圖層、標籤避讓、政權卡
+- [x] 爭議區依 Natural Earth disputed areas 切出（occupied／contested 獨立單位）
+- [x] 爭議政權出處：10 筆全數 verified（1 筆 failed 經原作者修正後複查通過）
+- [ ] 上游幾何錯誤待修（見 docs/snapshot-issues.md，列為後續工作）
 
 ## 階段 3：實體庫與補課
 - [ ] 嚴格 lint、出處稽核加帳本比對、未連結提及報告

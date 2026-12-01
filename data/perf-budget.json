@@ -8,10 +8,10 @@
     "firstScreenBytes": 512000
   },
   "baseline": {
-    "eagerJsGz": 34493,
-    "cssGz": 4877,
-    "firstDataGz": 41751,
+    "eagerJsGz": 36766,
+    "cssGz": 5357,
+    "firstDataGz": 73498,
     "terrainBytes": 145986,
-    "firstScreenBytes": 229713
+    "firstScreenBytes": 264708
   }
 }

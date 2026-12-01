@@ -1,0 +1,15 @@
+{
+  "id": "s400",
+  "year": 400,
+  "from": 395,
+  "to": 406,
+  "source": "hb:world_400@4b5039e5",
+  "caption": {
+    "zh": "400年：狄奧多西一世死後帝國分治，[[western-roman-empire|西羅馬]]與[[byzantine-empire|東羅馬]]並立，[[hunnic-empire|匈人]]已推進到多瑙河以北。",
+    "en": "AD 400: after Theodosius I the empire is split between West and East, with the Huns north of the Danube."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從帝國東西分治（395年）到汪達爾人、阿蘭人與蘇維匯人渡過萊茵河（406年底）。已知限制：西哥德人的位置是亞拉里克在伊庇魯斯的時期（397–401年）；東哥德人、格皮德人等族此時多受匈人支配；上游把威爾斯與英格蘭北部畫在羅馬之外，該區塊已暫時捨棄，待修正；日耳曼尼亞與東歐草原合成一塊無名區。",
+    "en": "Schematic approximation, not surveyed boundaries. Visigoths shown in Epirus (397–401); upstream wrongly excludes Wales and northern England from Rome (block dropped pending fix)."
+  }
+}

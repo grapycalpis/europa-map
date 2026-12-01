@@ -1,0 +1,21 @@
+{
+  "id": "kingdom-of-great-britain",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "大不列顛王國", "en": "Kingdom of Great Britain" },
+  "aliases": { "zh": ["大不列顛", "英國"], "en": ["Great Britain"] },
+  "wikidata": "Q161885",
+  "time": { "start": 1707, "end": 1800 },
+  "summary": {
+    "zh": "1707年[[kingdom-of-england|英格蘭王國]]與[[kingdom-of-scotland|蘇格蘭王國]]依聯合法案合併而成，設單一國會；18世紀成為海上與殖民強權，1801年再與[[kingdom-of-ireland|愛爾蘭王國]]合併為[[united-kingdom-of-great-britain-and-ireland|聯合王國]]。",
+    "en": "State formed by the 1707 union of England and Scotland; merged with Ireland into the United Kingdom on 1 January 1801."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["kingdom-of-england", "kingdom-of-scotland"],
+    "successors": ["united-kingdom-of-great-britain-and-ireland"],
+    "parent": null,
+    "tint": "#a8505a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

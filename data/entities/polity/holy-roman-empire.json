@@ -1,0 +1,50 @@
+{
+  "id": "holy-roman-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "神聖羅馬帝國",
+    "en": "Holy Roman Empire"
+  },
+  "aliases": {
+    "zh": [
+      "神聖羅馬"
+    ],
+    "en": [
+      "HRE",
+      "Sacrum Imperium Romanum"
+    ]
+  },
+  "wikidata": "Q12548",
+  "time": {
+    "start": 962,
+    "end": 1806
+  },
+  "summary": {
+    "zh": "962年[[east-francia|東法蘭克]]國王奧托一世在羅馬加冕稱帝而建立，涵蓋德意志、[[kingdom-of-italy-medieval|義大利]]與[[kingdom-of-burgundy|勃艮第]]等王國。皇權受諸侯、教會與城市制約，帝國長期分權，1806年解散。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "east-francia"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [
+      "duchy-of-saxony",
+      "duchy-of-bavaria",
+      "duchy-of-swabia",
+      "duchy-of-lorraine",
+      "kingdom-of-bohemia",
+      "duchy-of-austria",
+      "margraviate-of-brandenburg",
+      "kingdom-of-italy-medieval",
+      "kingdom-of-burgundy"
+    ],
+    "tint": "#c2a467"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-finland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "芬蘭大公國", "en": "Grand Duchy of Finland", "orig": [{ "lang": "fi", "text": "Suomen suuriruhtinaskunta" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q62633",
+  "time": { "start": 1809, "end": 1917 },
+  "summary": { "zh": "1809年[[kingdom-of-sweden|瑞典]]將芬蘭割讓給[[russian-empire|俄羅斯帝國]]後設立的自治大公國，由沙皇兼任大公，保有自己的議會與法律；1917年宣布獨立為[[finland|芬蘭]]。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-sweden"], "successors": ["finland"], "tint": "#8fa8c0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

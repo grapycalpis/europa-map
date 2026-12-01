@@ -1,0 +1,41 @@
+{
+  "id": "kingdom-of-georgia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "喬治亞王國",
+    "en": "Kingdom of Georgia"
+  },
+  "aliases": {
+    "zh": [
+      "格魯吉亞王國"
+    ],
+    "en": [
+      "Georgia",
+      "Sakartvelo"
+    ]
+  },
+  "wikidata": "Q154667",
+  "time": {
+    "start": 1008,
+    "end": 1490,
+    "approx": true
+  },
+  "summary": {
+    "zh": "1008年巴格拉特三世統一西部與東部諸國而成。大衛四世與塔瑪爾女王時期國勢鼎盛，13世紀遭蒙古征服而衰，15世紀末分裂為數個王國與公國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-abkhazia"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8b6f9a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

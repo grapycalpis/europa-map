@@ -1,0 +1,15 @@
+{
+  "id": "western-roman-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西羅馬帝國", "en": "Western Roman Empire", "orig": [{ "lang": "la", "text": "Imperium Romanum" }] },
+  "aliases": { "zh": ["西羅馬"], "en": ["Western Empire"] },
+  "wikidata": "Q42834",
+  "time": { "start": 395, "end": 476 },
+  "summary": {
+    "zh": "395年帝國分治後的西半部，首都先在米蘭，402年遷往拉韋納。5世紀日耳曼諸族相繼入境建國，領土日蹙；476年末代皇帝羅慕路斯・奧古斯都盧斯被奧多亞塞廢黜，一般視為滅亡。",
+    "en": "Western half of the Roman Empire after 395; usually considered to end when Odoacer deposed Romulus Augustulus in 476."
+  },
+  "detail": { "predecessors": ["roman-empire"], "successors": [], "parent": null, "members": [], "tint": "#9b5b48" },
+  "provenance": { "authored_by": "historian-classical" }
+}

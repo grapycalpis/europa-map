@@ -1,0 +1,38 @@
+{
+  "id": "republic-of-pisa",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "比薩共和國",
+    "en": "Republic of Pisa"
+  },
+  "aliases": {
+    "zh": [
+      "比薩"
+    ],
+    "en": [
+      "Pisa"
+    ]
+  },
+  "wikidata": "Q1365493",
+  "time": {
+    "start": 1085,
+    "end": 1406,
+    "approx": true
+  },
+  "summary": {
+    "zh": "托斯卡納的海上共和國，11世紀參與打擊西地中海的穆斯林勢力，在科西嘉與薩丁尼亞取得影響力。1284年梅洛里亞海戰敗於[[republic-of-genoa|熱那亞]]後衰落，1406年被佛羅倫斯征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9a7d9a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

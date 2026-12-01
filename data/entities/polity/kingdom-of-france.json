@@ -1,0 +1,40 @@
+{
+  "id": "kingdom-of-france",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "法蘭西王國",
+    "en": "Kingdom of France"
+  },
+  "aliases": {
+    "zh": [
+      "法國",
+      "法蘭西"
+    ],
+    "en": [
+      "France"
+    ]
+  },
+  "wikidata": "Q70972",
+  "time": {
+    "start": 987,
+    "end": 1792
+  },
+  "summary": {
+    "zh": "一般以987年雨果·卡佩即位為起點，承續[[west-francia|西法蘭克]]。卡佩王朝初期直轄地僅限巴黎一帶，經腓力二世等君主擴張王權，中世紀後期成為西歐強國；1792年廢除君主制。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "west-francia"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6a80b0"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "turkey",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "土耳其", "en": "Turkey", "orig": [{ "lang": "tr", "text": "Türkiye Cumhuriyeti" }] },
+  "aliases": { "zh": ["土耳其共和國"], "en": ["Republic of Türkiye", "Türkiye"] },
+  "wikidata": "Q43",
+  "time": { "start": 1923 },
+  "summary": { "zh": "1923年《洛桑條約》後取代[[ottoman-empire|鄂圖曼帝國]]成立的共和國，以安卡拉為首都，推行世俗化與西化改革；1952年加入北約，1974年出兵[[cyprus|賽普勒斯]]。", "en": "" },
+  "detail": { "predecessors": ["ottoman-empire"], "successors": [], "tint": "#b58c63" },
+  "provenance": { "authored_by": "historian-modern" }
+}

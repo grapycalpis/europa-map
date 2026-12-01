@@ -1,0 +1,11 @@
+{
+  "entity": "israel",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "fulltext", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://documents.un.org/api/symbol/access?s=S/RES/497(1981)&l=en&t=pdf",
+      "note": "重新開啟聯合國原文 S/RES/497 (1981)（1981年12月17日第2319次會議一致通過）：執行段第1段決定以色列對被占領敘利亞戈蘭高地施行其法律、管轄與行政的決定無效且不具國際法律效力，修正後的 loc 正確、摘錄逐字相符，支持主張。" },
+    { "source": "s2", "status": "verified", "method": "preview", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://www.icj-cij.org/case/131",
+      "note": "重新開啟國際法院官方案件頁：大會以2003年12月8日決議 ES-10/14 提出的諮詢問題逐字含摘錄，稱以色列為「the occupying Power」、該地區為「Occupied Palestinian Territory」，修正後的主張已正確歸於大會的提問，支持主張；諮詢意見全文 PDF 回應 403，以 loc 所指的案件頁確認。" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "duchy-of-mantua",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "曼托瓦公國", "en": "Duchy of Mantua", "orig": [{ "lang": "it", "text": "Ducato di Mantova" }] },
+  "aliases": { "zh": ["曼圖亞公國"], "en": ["Mantua"] },
+  "wikidata": "Q766501",
+  "time": { "start": 1530, "end": 1708 },
+  "summary": {
+    "zh": "1530年[[holy-roman-empire|神聖羅馬]]皇帝查理五世把貢扎加家族的曼托瓦侯國升為公國；1627年主系絕嗣引發曼托瓦繼承戰爭，由內韋爾支系繼承，1708年遭[[habsburg-monarchy|奧地利哈布斯堡]]吞併。",
+    "en": "Gonzaga duchy created in 1530; its succession crisis caused the War of the Mantuan Succession, and it was annexed by Austria in 1708."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": ["habsburg-monarchy"],
+    "parent": null,
+    "tint": "#a6b4c8"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

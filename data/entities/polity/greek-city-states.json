@@ -1,0 +1,15 @@
+{
+  "id": "greek-city-states",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "希臘諸城邦", "en": "Greek city-states", "orig": [{ "lang": "grc", "text": "πόλεις" }] },
+  "aliases": { "zh": ["希臘城邦", "古希臘城邦", "希臘殖民城邦"], "en": ["Greek poleis", "Greek colonies", "Ancient Greek city-states"] },
+  "wikidata": null,
+  "time": { "start": -800, "end": -49, "approx": true },
+  "summary": {
+    "zh": "古希臘本土、愛琴海諸島與地中海、黑海沿岸殖民地上互相獨立的城邦的集合稱呼，並非單一國家。雅典、斯巴達、敘拉古、馬薩利亞等城邦各自為政；前146年後希臘本土受[[roman-republic|羅馬]]支配，前49年馬薩利亞也被凱撒攻下。",
+    "en": "Collective term for the independent Greek poleis of the Aegean and their colonies; not a single state. Absorbed by Rome from the 2nd century BC."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#7fa6b8" },
+  "provenance": { "authored_by": "historian-classical" }
+}

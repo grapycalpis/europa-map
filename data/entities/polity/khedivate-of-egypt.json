@@ -1,0 +1,12 @@
+{
+  "id": "khedivate-of-egypt",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "埃及赫迪夫國", "en": "Khedivate of Egypt", "orig": [{ "lang": "ar", "text": "الخديوية المصرية" }] },
+  "aliases": { "zh": ["赫迪夫時期的埃及"], "en": ["Egypt"] },
+  "wikidata": "Q127861",
+  "time": { "start": 1867, "end": 1914 },
+  "summary": { "zh": "1867年[[ottoman-empire|鄂圖曼帝國]]授予埃及統治者「赫迪夫」稱號，名義上仍為屬國；1869年蘇伊士運河通航，財政困窘導致1882年英軍占領，1914年英國宣布為保護國。", "en": "" },
+  "detail": { "predecessors": ["egypt-eyalet"], "successors": ["sultanate-of-egypt"], "tint": "#c4a070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

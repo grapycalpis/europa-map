@@ -1,0 +1,15 @@
+{
+  "id": "sasanian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩珊帝國", "en": "Sasanian Empire" },
+  "aliases": { "zh": ["薩珊王朝", "薩珊波斯", "波斯第二帝國"], "en": ["Sassanid Empire", "Sasanian Persia", "Eranshahr"] },
+  "wikidata": "Q83891",
+  "time": { "start": 224, "end": 651 },
+  "summary": {
+    "zh": "阿爾達希爾一世於224年推翻[[parthian-empire|帕提亞]]後建立的伊朗帝國，首都泰西封，尊奉瑣羅亞斯德教。與[[roman-empire|羅馬]]及[[byzantine-empire|拜占庭]]爭戰約四百年；7世紀被阿拉伯穆斯林征服，651年末代君主伊嗣俟三世被殺。",
+    "en": "Iranian empire founded by Ardashir I in 224, capital Ctesiphon; long rival of Rome and Byzantium, conquered by the Arabs by 651."
+  },
+  "detail": { "predecessors": ["parthian-empire"], "successors": [], "parent": null, "members": [], "tint": "#4f7f7a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

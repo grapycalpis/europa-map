@@ -1,0 +1,15 @@
+{
+  "id": "astrakhan-khanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿斯特拉罕汗國", "en": "Astrakhan Khanate" },
+  "aliases": { "zh": [], "en": ["Khanate of Astrakhan"] },
+  "wikidata": "Q210163",
+  "time": { "start": 1466, "end": 1556, "approx": true },
+  "summary": {
+    "zh": "[[golden-horde|金帳汗國]]解體過程中在伏爾加河口建立的韃靼汗國，以阿斯特拉罕為都，扼守裏海北岸的商路。國力有限，常受諾蓋與克里米亞左右，1556年被伊凡四世的俄軍兼併。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["golden-horde"], "successors": [], "parent": null, "members": [], "tint": "#b39f72" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

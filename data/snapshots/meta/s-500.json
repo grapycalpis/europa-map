@@ -1,0 +1,15 @@
+{
+  "id": "s-500",
+  "year": -500,
+  "from": -509,
+  "to": -479,
+  "source": "hb:world_bc500@4b5039e5",
+  "caption": {
+    "zh": "前500年：[[achaemenid-empire|阿契美尼德帝國]]如日中天，[[greek-city-states|希臘諸城邦]]即將迎來波希戰爭，[[roman-republic|羅馬共和國]]初創。",
+    "en": "500 BC: the Achaemenid Empire at its height, the Greek city-states on the eve of the Persian Wars, and the young Roman Republic."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從羅馬共和建立（前509年）到波斯第二次入侵希臘失敗（前479年）。已知限制：上游未標示伊比利半島、高盧、中歐與東歐草原的族群（伊比利人、哈爾施塔特文化的凱爾特人、斯基泰人等），這些地方只顯示為陸地；羅馬只畫出城市一帶，拉丁姆與義大利中南部的諸族多半未標示；馬其頓與色雷斯此時已臣服波斯，上游未區分；希臘諸城邦與伊特拉斯坎諸城邦以集合體呈現，未細分個別城邦。",
+    "en": "Schematic approximation, not surveyed boundaries. Upstream leaves Iberia, Gaul, central Europe and the steppe unlabelled; individual Greek and Etruscan city-states are not distinguished."
+  }
+}

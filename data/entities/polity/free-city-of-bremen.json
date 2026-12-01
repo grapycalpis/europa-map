@@ -1,0 +1,15 @@
+{
+  "id": "free-city-of-bremen",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "不來梅自由市", "en": "Free City of Bremen" },
+  "aliases": { "zh": ["不來梅"], "en": ["Bremen", "Free Hanseatic City of Bremen"] },
+  "wikidata": null,
+  "time": { "start": 1646 },
+  "summary": {
+    "zh": "威悉河下游的商業城市，13世紀起參與漢薩同盟，長期與不來梅大主教爭奪治權，1646年獲皇帝承認為帝國自由市。1815年加入[[german-confederation|日耳曼邦聯]]，至今仍是德國的一個邦。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#8f7a8f" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

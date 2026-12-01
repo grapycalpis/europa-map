@@ -1,0 +1,21 @@
+{
+  "id": "duchy-of-massa-and-carrara",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "馬薩與卡拉拉公國", "en": "Duchy of Massa and Carrara", "orig": [{ "lang": "it", "text": "Ducato di Massa e Carrara" }] },
+  "aliases": { "zh": ["馬薩公國", "馬薩侯國"], "en": ["Massa and Carrara", "Principality of Massa"] },
+  "wikidata": "Q933592",
+  "time": { "start": 1473, "end": 1829 },
+  "summary": {
+    "zh": "托斯卡尼西北海岸的小邦，以卡拉拉大理石聞名；先由馬拉斯皮納家族、後由奇博－馬拉斯皮納家族統治，1568年升為侯國、1664年升為公國，1829年併入[[duchy-of-modena-and-reggio|摩德納公國]]。",
+    "en": "Small state on the north Tuscan coast, famous for Carrara marble; a principality from 1568 and duchy from 1664, merged into Modena in 1829."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["duchy-of-modena-and-reggio"],
+    "parent": null,
+    "tint": "#b0a0b8"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

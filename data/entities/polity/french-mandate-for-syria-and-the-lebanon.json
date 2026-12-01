@@ -1,0 +1,12 @@
+{
+  "id": "french-mandate-for-syria-and-the-lebanon",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法國敘利亞及黎巴嫩託管地", "en": "Mandate for Syria and the Lebanon", "orig": [{ "lang": "fr", "text": "Mandat français pour la Syrie et le Liban" }] },
+  "aliases": { "zh": ["法屬敘利亞"], "en": ["French Mandate for Syria and the Lebanon"] },
+  "wikidata": null,
+  "time": { "start": 1920, "end": 1946 },
+  "summary": { "zh": "第一次世界大戰後交付法國託管的黎凡特地區，1920年法軍推翻大馬士革的阿拉伯王國後實施統治，並劃分為多個行政國家；[[lebanon|黎巴嫩]]於1943年、[[syria|敘利亞]]於1946年相繼獨立。", "en": "" },
+  "detail": { "predecessors": ["ottoman-empire"], "successors": ["syria", "lebanon"], "tint": "#8aa0c0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

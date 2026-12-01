@@ -8,6 +8,7 @@ import { panelOf, KNOWN_LAYERS } from './core/url.js';
 import { createMap } from './ui/map.js';
 import { createTimeline } from './ui/timeline.js';
 import { createRouter } from './ui/router.js';
+import { formatYear } from './core/years.js';
 
 const DEFAULTS = {
   siteName: { zh: '歐陸時序', en: 'Chronicles of Europa' },
@@ -72,7 +73,7 @@ const app = {
   applying: false,            // 套用 URL 狀態中：不觸發寫回
   oneShot: { q: null, quiz: null },
 };
-let map, timeline, router, panel = null, panelLoading = null;
+let map, timeline, router, panel = null, panelLoading = null, snapCtl = null;
 
 function getState() {
   const cam = map.camera.get();
@@ -105,6 +106,7 @@ async function setLang(lang) {
   // 標示「另一種語言」的元素（英文副標、語言切換鈕）
   for (const el of document.querySelectorAll('[data-lang-other]')) el.lang = l === 'en' ? 'zh-Hant-TW' : 'en';
   timeline?.refreshText();
+  showSnapshotInfo();
   map?.refresh();
   if (panel) { panel.refreshText(); rerenderPanel?.(); }
 }
@@ -149,12 +151,22 @@ async function ensurePanel() {
   return panelLoading;
 }
 
-/** 開啟實體面板。階段 3 會依實體類型填入內容；目前為通用骨架。 */
+/**
+ * 開啟實體面板。階段 3 會依實體類型填入內容；目前為通用骨架。
+ * 政權（?entity=<polity-id>）若在目前快照中，先顯示快照裡的資料（polity-card.js）。
+ */
 async function openEntity(p, { stop = null, push = false } = {}) {
   const pn = await ensurePanel();
   app.panel = { kind: p.kind, id: p.id };
   app.stop = p.kind === 'person' && Number.isInteger(stop) ? stop : null;
-  const render = () => pn.open({
+  // 政權卡片模組先載好：快照可能晚於面板到齊，到齊時 rerenderPanel 會換成政權卡片
+  const card = p.kind === 'entity' ? await import('./ui/polity-card.js') : null;
+  const render = () => {
+    const info = p.kind === 'entity' ? map.getPolity(p.id) : null;
+    if (info && card) return openPolityPanel(pn, card, info, `${p.kind}:${p.id}`);
+    return renderPlaceholder();
+  };
+  const renderPlaceholder = () => pn.open({
     key: `${p.kind}:${p.id}`,
     kicker: t(`panel.kind.${p.kind}`),
     title: p.id,
@@ -171,6 +183,52 @@ async function openEntity(p, { stop = null, push = false } = {}) {
   rerenderPanel = render;
   render();
   if (push) router.push();
+}
+
+function openPolityPanel(pn, card, info, key) {
+  const head = card.polityHeading(info);
+  pn.open({ key, kicker: head.kicker, title: head.title, subtitle: head.subtitle, content: (body) => card.renderPolityCard(body, info) });
+}
+
+/** 點地圖上的政權：政權開 ?entity=<id>（pushState）；文化區不是實體，只開卡片、不改網址 */
+async function onPolityClick({ id, info }) {
+  if (!info) return;
+  if (info.polity.kind === 'culture') {
+    const [pn, card] = await Promise.all([ensurePanel(), import('./ui/polity-card.js')]);
+    if (app.panel) { app.panel = null; app.stop = null; router.push(); }
+    const render = () => { const i = map.getPolity(id); if (i) openPolityPanel(pn, card, i, `culture:${id}`); else pn.close('api'); };
+    rerenderPanel = render;
+    render();
+    return;
+  }
+  if (app.panel?.kind === 'entity' && app.panel.id === id && panel?.isOpen()) return;
+  await openEntity({ kind: 'entity', id }, { push: true });
+}
+
+// ── 疆域快照 ──
+let snapSel = null;
+function showSnapshotInfo() {
+  if (!timeline) return;
+  if (!snapSel) { timeline.setSnapshotInfo(null); return; }
+  const year = formatYear(snapSel.snapshot.year, app.lang);
+  timeline.setSnapshotInfo(t(snapSel.exact ? 'timeline.snapshot' : 'timeline.snapshotNearest', { year }), { nearest: !snapSel.exact });
+}
+
+async function initSnapshots(indexP) {
+  // 快照控制器延後載入（不計入首屏同步 JS）；與 index.json 平行下載
+  const [index, { createSnapshotController }] = await Promise.all([indexP, import('./ui/snapshots.js')]);
+  if (!index?.snapshots?.length) return;
+  snapCtl = createSnapshotController({
+    index,
+    fetchJSON: getJSON,
+    onSelect: (sel) => { snapSel = sel; showSnapshotInfo(); },
+    onLoad: async (data) => {
+      // 播放或拖動時不做 ghost diff
+      await map.setSnapshot(data, { ghost: !timeline.isBusy() });
+      if (panel?.isOpen()) rerenderPanel?.();
+    },
+  });
+  snapCtl.update(timeline.getYear());
 }
 
 async function openAbout() {
@@ -282,24 +340,35 @@ async function boot() {
 
   const stage = document.getElementById('map');
   const [hx, hy] = project(...HOME_LONLAT);
-  map = createMap(stage, { frame: FRAME, home: { cx: hx, cy: hy }, scaleEl: stage.querySelector('.map-scale') });
+  const snapIndexP = getJSON('data/snapshots/index.json');
+  map = createMap(stage, {
+    frame: FRAME, home: { cx: hx, cy: hy }, t,
+    scaleEl: stage.querySelector('.map-scale'), tipEl: document.getElementById('map-tip'),
+  });
   map.svg.setAttribute('data-i18n-attr', 'aria-label:map.aria');
   map.svg.setAttribute('aria-label', t('map.aria'));
 
   timeline = createTimeline(document.getElementById('timeline'), { start, end, year: init.year ?? DEFAULT_YEAR });
-  timeline.on('input', () => { if (!app.applying) router.scheduleReplace(); });
+  timeline.on('input', ({ year }) => {
+    map.setYear(year);
+    snapCtl?.update(year);
+    if (!app.applying) router.scheduleReplace();
+  });
   timeline.on('change', () => { if (!app.applying) router.scheduleReplace(); });
   map.camera.on('settle', ({ user }) => {
     if (!user) return;
     app.cameraTouched = true;
     router.scheduleReplace();
   });
-  map.on('polityclick', ({ id }) => openEntity({ kind: 'entity', id }, { push: true }));
+  map.on('polityclick', onPolityClick);
 
   wireHeader();
   wireMapControls();
   await applyState(init, { source: 'initial' });
   document.documentElement.classList.add('is-ready');
+
+  map.setYear(timeline.getYear());
+  const snapsReady = initSnapshots(snapIndexP);
 
   const bm = await basemapP;
   if (bm) map.setBasemap(bm);
@@ -307,6 +376,7 @@ async function boot() {
 
   const terrain = await getJSON('assets/terrain/index.json');
   if (terrain) map.setTerrain(terrain, './assets/terrain/');
+  await snapsReady;
 
   // 給除錯與 e2e 測試用的唯讀掛勾
   window.europa = Object.freeze({ map, timeline, router, getState, lang: getLang });

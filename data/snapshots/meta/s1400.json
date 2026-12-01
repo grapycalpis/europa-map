@@ -1,0 +1,14 @@
+{
+  "id": "s1400",
+  "year": 1400,
+  "from": 1397,
+  "to": 1402,
+  "source": "hb:world_1400@4b5039e5",
+  "caption": {
+    "zh": "1400年：[[ottoman-empire|鄂圖曼]]席捲巴爾幹，[[timurid-empire|帖木兒]]大軍逼近安那托利亞",
+    "en": "1400: the Ottomans sweep the Balkans as Timur's armies near Anatolia"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游把莫斯科等向汗國納貢的羅斯公國畫入[[golden-horde|金帳汗國]]，也把整個格陵蘭畫入[[kalmar-union|卡爾馬聯合]]；波蘭與立陶宛合為一塊。神聖羅馬帝國內部諸邦未細分。本快照代表1397年卡爾馬聯合成立至1402年安卡拉戰役之間。"
+  }
+}

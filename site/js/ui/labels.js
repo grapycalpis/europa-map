@@ -22,9 +22,9 @@ export function textWidth(text, size, spacing = 0) {
 /**
  * 依優先順序放置標籤，回傳被接受的候選（附上螢幕位置）。
  * @param {object[]} cands
- * @param {{vb:{x,y,w,h}, k:number, vp:{w,h}, pad?:number, edge?:number}} view
+ * @param {{vb:{x,y,w,h}, k:number, vp:{w,h}, pad?:number, edge?:number, edgeBottom?:number}} view
  */
-export function placeLabels(cands, { vb, k, vp, pad = 3, edge = 4 }) {
+export function placeLabels(cands, { vb, k, vp, pad = 3, edge = 4, edgeBottom = edge }) {
   const sorted = cands.slice().sort((a, b) => a.priority - b.priority || (a.id < b.id ? -1 : 1));
   const boxes = [];
   const out = [];
@@ -38,7 +38,7 @@ export function placeLabels(cands, { vb, k, vp, pad = 3, edge = 4 }) {
     const hw = (Math.abs(w * Math.cos(a)) + Math.abs(h * Math.sin(a))) / 2 + pad;
     const hh = (Math.abs(w * Math.sin(a)) + Math.abs(h * Math.cos(a))) / 2 + pad;
     const box = [sx - hw, sy - hh, sx + hw, sy + hh];
-    if (box[0] < edge || box[1] < edge || box[2] > vp.w - edge || box[3] > vp.h - edge) continue;
+    if (box[0] < edge || box[1] < edge || box[2] > vp.w - edge || box[3] > vp.h - edgeBottom) continue;
     if (boxes.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) continue;
     boxes.push(box);
     out.push({ ...c, sx, sy });

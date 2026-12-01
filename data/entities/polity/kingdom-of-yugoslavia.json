@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-yugoslavia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "南斯拉夫王國", "en": "Kingdom of Yugoslavia", "orig": [{ "lang": "sh", "text": "Kraljevina Jugoslavija" }] },
+  "aliases": { "zh": ["塞爾維亞人、克羅埃西亞人及斯洛維尼亞人王國", "塞克斯王國"], "en": ["Kingdom of Serbs, Croats and Slovenes"] },
+  "wikidata": "Q191077",
+  "time": { "start": 1918, "end": 1945 },
+  "summary": { "zh": "1918年成立時稱塞爾維亞人、克羅埃西亞人及斯洛維尼亞人王國，由[[serbia|塞爾維亞]]王室統治，1929年改稱南斯拉夫王國；1941年遭軸心國入侵瓜分，1945年廢除君主制。", "en": "" },
+  "detail": { "predecessors": ["serbia", "montenegro", "condominium-of-bosnia-and-herzegovina"], "successors": ["socialist-federal-republic-of-yugoslavia"], "tint": "#7a7aa8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

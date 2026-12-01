@@ -1,0 +1,14 @@
+{
+  "id": "s1200",
+  "year": 1200,
+  "from": 1190,
+  "to": 1204,
+  "source": "hb:world_1200@4b5039e5",
+  "caption": {
+    "zh": "1200年：[[angevin-empire|安茹帝國]]橫跨英法，[[ayyubid-sultanate|艾尤布王朝]]主宰埃及與敘利亞",
+    "en": "1200: the Angevin Empire spans England and France; the Ayyubids hold Egypt and Syria"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游未畫出阿卡、的黎波里、安條克等十字軍國家，也把冰島畫入挪威；伊拉克一帶以[[abbasid-caliphate|阿拔斯哈里發國]]近似標示。神聖羅馬帝國內部諸邦未細分。本快照代表第三次十字軍時期至1204年君士坦丁堡陷落之間。"
+  }
+}

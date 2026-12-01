@@ -1,0 +1,15 @@
+{
+  "id": "free-city-of-hamburg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "漢堡自由市", "en": "Free City of Hamburg" },
+  "aliases": { "zh": ["漢堡"], "en": ["Hamburg", "Free and Hanseatic City of Hamburg"] },
+  "wikidata": null,
+  "time": { "start": 1189, "approx": true },
+  "summary": {
+    "zh": "易北河下游的港市，傳統上以1189年獲腓特烈一世授予貿易特權為起點，13世紀與[[free-city-of-lubeck|呂貝克]]結盟，成為漢薩同盟要角。1510年獲承認為帝國城市，1815年加入[[german-confederation|日耳曼邦聯]]，至今仍是德國的一個邦。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#a3736a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

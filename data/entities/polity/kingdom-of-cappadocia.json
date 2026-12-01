@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-cappadocia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "卡帕多細亞王國", "en": "Kingdom of Cappadocia" },
+  "aliases": { "zh": ["卡帕多奇亞王國", "卡帕多西亞"], "en": ["Cappadocia"] },
+  "wikidata": "Q29654286",
+  "time": { "start": -331, "end": 17, "approx": true },
+  "summary": {
+    "zh": "安那托利亞中東部的王國，由波斯貴族出身的阿里阿拉特王朝開創。前322年曾被佩爾狄卡斯征服，其後復國，周旋於[[seleucid-empire|塞琉古]]、本都與羅馬之間；17年末代國王死後被提庇留併為[[roman-empire|羅馬]]行省。",
+    "en": "Kingdom in central-eastern Anatolia under the Ariarathid and later dynasties; annexed by Rome under Tiberius in AD 17."
+  },
+  "detail": { "predecessors": ["achaemenid-empire"], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#a07a5a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

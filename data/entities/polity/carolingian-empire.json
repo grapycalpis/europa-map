@@ -1,0 +1,43 @@
+{
+  "id": "carolingian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "卡洛林帝國",
+    "en": "Carolingian Empire"
+  },
+  "aliases": {
+    "zh": [
+      "查理曼帝國"
+    ],
+    "en": [
+      "Frankish Empire"
+    ]
+  },
+  "wikidata": "Q31929",
+  "time": {
+    "start": 800,
+    "end": 888
+  },
+  "summary": {
+    "zh": "800年查理曼在羅馬由教宗加冕為皇帝，[[kingdom-of-the-franks|法蘭克王國]]自此稱帝國。843年三分，888年胖子查理遭廢後徹底解體，由[[west-francia|西法蘭克]]、[[east-francia|東法蘭克]]等王國承續。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-the-franks"
+    ],
+    "successors": [
+      "west-francia",
+      "east-francia",
+      "kingdom-of-italy-medieval"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#5d7fa8"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "kingdom-of-norway",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "挪威王國",
+    "en": "Kingdom of Norway"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Norway"
+    ]
+  },
+  "wikidata": "Q2196956",
+  "time": {
+    "start": 872,
+    "approx": true
+  },
+  "summary": {
+    "zh": "傳統上以哈拉爾一世約872年統一挪威西部為開端。13世紀國力最盛，格陵蘭與冰島先後歸附；1380年起與[[kingdom-of-denmark|丹麥]]同一君主，1397年加入[[kalmar-union|卡爾馬聯合]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7c8ea8"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

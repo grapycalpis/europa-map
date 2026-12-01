@@ -1,0 +1,15 @@
+{
+  "id": "ernestine-duchies",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "恩斯特系薩克森諸公國", "en": "Ernestine duchies" },
+  "aliases": { "zh": ["恩斯特系諸公國", "圖林根諸邦"], "en": ["Saxon duchies", "Thuringian states"] },
+  "wikidata": "Q672502",
+  "time": { "start": 1485, "end": 1918 },
+  "summary": {
+    "zh": "1485年《萊比錫分治》後韋廷家族恩斯特系所領的圖林根諸邦。1547年失去[[electorate-of-saxony|薩克森選侯]]之位後，因繼承一再分割，形成薩克森－魏瑪、哥達、科堡等小公國，1918年隨德意志各邦君主制終結而廢除。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#a2a874" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

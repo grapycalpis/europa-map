@@ -1,0 +1,43 @@
+{
+  "id": "ayyubid-sultanate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "艾尤布王朝",
+    "en": "Ayyubid Sultanate"
+  },
+  "aliases": {
+    "zh": [
+      "阿尤布王朝",
+      "阿育布王朝"
+    ],
+    "en": [
+      "Ayyubids",
+      "Ayyubid dynasty"
+    ]
+  },
+  "wikidata": "Q63135869",
+  "time": {
+    "start": 1171,
+    "end": 1260
+  },
+  "summary": {
+    "zh": "庫德族將領薩拉丁1171年廢除[[fatimid-caliphate|法蒂瑪王朝]]後建立，1187年自十字軍手中奪回耶路撒冷。家族分治埃及與敘利亞，1250年在埃及被[[mamluk-sultanate|馬木路克]]取代。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "fatimid-caliphate"
+    ],
+    "successors": [
+      "mamluk-sultanate"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#b39a6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

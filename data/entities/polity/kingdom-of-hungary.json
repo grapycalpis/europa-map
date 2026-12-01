@@ -1,0 +1,39 @@
+{
+  "id": "kingdom-of-hungary",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "匈牙利王國",
+    "en": "Kingdom of Hungary"
+  },
+  "aliases": {
+    "zh": [
+      "匈牙利"
+    ],
+    "en": [
+      "Hungary"
+    ]
+  },
+  "wikidata": "Q171150",
+  "time": {
+    "start": 1000,
+    "end": 1918
+  },
+  "summary": {
+    "zh": "1000年伊什特萬一世加冕而建立，以基督教王國之姿立足喀爾巴阡盆地，1102年起兼領[[kingdom-of-croatia|克羅埃西亞]]。1526年莫哈赤戰役後大半為[[ottoman-empire|鄂圖曼]]占領，其後王位由哈布斯堡家族繼承。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "principality-of-hungary"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6f9a86"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

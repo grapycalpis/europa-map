@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-the-thuringians",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "圖林根王國", "en": "Kingdom of the Thuringians" },
+  "aliases": { "zh": ["圖林根人", "古圖林根王國"], "en": ["Thuringians", "Thuringii"] },
+  "wikidata": null,
+  "time": { "start": 450, "end": 531, "approx": true },
+  "summary": {
+    "zh": "圖林根人在今德國中部建立的王國，族名約在400年前後已見於羅馬文獻，王國則成形於5世紀。6世紀初國王赫爾曼弗里德與東哥德聯姻結盟；531年被[[kingdom-of-the-franks|法蘭克王國]]擊敗吞併。",
+    "en": "Kingdom of the Thuringians in central Germany, formed in the 5th century; conquered by the Franks in 531."
+  },
+  "detail": { "predecessors": [], "successors": ["kingdom-of-the-franks"], "parent": null, "members": [], "tint": "#9a8a6a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

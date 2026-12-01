@@ -1,0 +1,39 @@
+{
+  "id": "alania",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿蘭尼亞",
+    "en": "Alania"
+  },
+  "aliases": {
+    "zh": [
+      "阿蘭王國"
+    ],
+    "en": [
+      "Kingdom of Alania",
+      "Alans"
+    ]
+  },
+  "wikidata": "Q1771706",
+  "time": {
+    "start": 800,
+    "end": 1239,
+    "approx": true
+  },
+  "summary": {
+    "zh": "伊朗語族的阿蘭人在北高加索建立的王國，扼守高加索山口，10世紀接受[[byzantine-empire|拜占庭]]傳入的基督教。1238至1239年遭蒙古征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9a9070"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

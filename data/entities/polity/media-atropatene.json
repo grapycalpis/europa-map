@@ -1,0 +1,15 @@
+{
+  "id": "media-atropatene",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿特羅帕特尼", "en": "Media Atropatene" },
+  "aliases": { "zh": ["米底亞・阿特羅帕特尼", "阿特羅帕特尼王國"], "en": ["Atropatene", "Kingdom of Atropatene"] },
+  "wikidata": "Q260437",
+  "time": { "start": -323, "end": 226, "approx": true },
+  "summary": {
+    "zh": "米底亞北部（今伊朗西北部）的王國，名稱來自亞歷山大死後在此自立的波斯總督阿特羅帕特斯。長期維持半獨立，後來成為[[parthian-empire|帕提亞]]的附庸，3世紀併入[[sasanian-empire|薩珊帝國]]。",
+    "en": "Kingdom in northern Media named after the satrap Atropates; later a Parthian vassal and absorbed by the Sasanians in the 3rd century."
+  },
+  "detail": { "predecessors": ["achaemenid-empire"], "successors": ["sasanian-empire"], "parent": null, "members": [], "tint": "#7f9a8a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

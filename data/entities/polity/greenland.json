@@ -1,0 +1,21 @@
+{
+  "id": "greenland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "格陵蘭", "en": "Greenland", "orig": [{ "lang": "kl", "text": "Kalaallit Nunaat" }] },
+  "aliases": { "zh": ["格陵蘭島"], "en": ["Kalaallit Nunaat"] },
+  "wikidata": "Q223",
+  "time": { "start": 1721 },
+  "summary": {
+    "zh": "1721年挪威傳教士漢斯·埃格德在格陵蘭西岸建立據點，島嶼自此成為[[denmark-norway|丹麥－挪威]]的殖民地；1814年後歸丹麥，1953年成為丹麥本土的一部分，1979年實行自治。",
+    "en": "Danish-Norwegian colony from Hans Egede's mission of 1721; Danish after 1814, integrated into Denmark in 1953 and self-governing from 1979."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#b8c4cc"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

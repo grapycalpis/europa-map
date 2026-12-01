@@ -1,0 +1,15 @@
+{
+  "id": "s1492",
+  "year": 1492,
+  "from": 1492,
+  "to": 1501,
+  "source": "hb:world_1492@4b5039e5",
+  "caption": {
+    "zh": "1492年：格拉納達陷落，[[crown-of-castile|卡斯提爾]]與[[crown-of-aragon|亞拉岡]]的雙王資助哥倫布西航",
+    "en": "1492: Granada falls; the Catholic Monarchs of Castile and Aragon sponsor Columbus"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照適用到1501年白羊王朝被薩法維取代、1502年金帳汗國殘部滅亡為止。已知限制：[[holy-roman-empire|神聖羅馬帝國]]內部諸邦未細分，米蘭、佛羅倫斯等北義大利諸邦與科西嘉都併在帝國範圍內；拿坡里王國被併入亞拉岡；波蘭王國與立陶宛大公國合為一塊；喀山、阿斯特拉罕兩汗國未從金帳汗國分出；摩爾達維亞畫入波蘭－立陶宛；整個愛爾蘭畫入英格蘭。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: HRE members (incl. northern Italian states) not subdivided; Naples merged into Aragon; Poland and Lithuania merged; Kazan and Astrakhan not separated from the Golden Horde."
+  }
+}

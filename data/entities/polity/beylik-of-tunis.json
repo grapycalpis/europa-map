@@ -1,0 +1,20 @@
+{
+  "id": "beylik-of-tunis",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "突尼斯貝伊國", "en": "Beylik of Tunis", "orig": [{ "lang": "ar", "text": "البايليك التونسي" }] },
+  "aliases": { "zh": ["突尼斯", "侯賽因王朝"], "en": ["Husainid Tunisia", "Regency of Tunis"] },
+  "wikidata": "Q4899891",
+  "time": { "start": 1705, "end": 1881 },
+  "summary": {
+    "zh": "1705年侯賽因·本·阿里在突尼斯建立世襲的侯賽因王朝，名義上奉[[ottoman-empire|鄂圖曼]]蘇丹為宗主，實際自主；1881年成為法國保護國。",
+    "en": "Tunisia under the hereditary Husainid beys from 1705, nominally Ottoman but effectively autonomous, until the French protectorate of 1881."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#a6b07a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

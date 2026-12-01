@@ -1,0 +1,14 @@
+{
+  "id": "s600",
+  "year": 600,
+  "from": 591,
+  "to": 602,
+  "source": "hb:world_600@4b5039e5",
+  "caption": {
+    "zh": "600年：[[byzantine-empire|拜占庭]]與[[sasanian-empire|薩珊]]短暫和平，[[avar-khaganate|阿瓦爾人]]雄踞多瑙河",
+    "en": "600: a brief Byzantine–Sasanian peace; the Avars dominate the Danube"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。[[kingdom-of-the-franks|法蘭克王國]]當時分為紐斯特里亞、奧斯特拉西亞與勃艮第三個分國，本快照未細分；倫巴底王國內半自主的公國亦未拆出。本快照代表591年拜占庭與薩珊議和至602年福卡斯篡位、兩國再啟戰端之間。"
+  }
+}

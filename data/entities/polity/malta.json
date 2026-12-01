@@ -1,0 +1,12 @@
+{
+  "id": "malta",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "馬爾他", "en": "Malta", "orig": [{ "lang": "mt", "text": "Malta" }] },
+  "aliases": { "zh": ["馬爾他共和國"], "en": ["Republic of Malta"] },
+  "wikidata": "Q233",
+  "time": { "start": 1964 },
+  "summary": { "zh": "1964年脫離英國統治獨立，1974年改為共和國，2004年加入歐盟。", "en": "" },
+  "detail": { "predecessors": ["crown-colony-of-malta"], "successors": [], "tint": "#b07070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,222 @@
+{
+  "snapshot": "s500",
+  "source": "hb:world_500@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Eastern Roman Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Sasanian Empire": {
+      "polity": "sasanian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Visigoths": {
+      "polity": "visigothic-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Ostrogoths": {
+      "polity": "ostrogothic-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Vandals": {
+      "polity": "vandal-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游把西西里畫入汪達爾王國；汪達爾人約476年已將西西里大部讓給奧多亞塞，500年時屬東哥德王國。同一 feature 無法拆分，需 geodata-engineer 以 override 修正。"
+    },
+    "Franks": {
+      "polity": "kingdom-of-the-franks",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游 PARTOF 寫 Western Roman Empire；西羅馬帝國已於476年滅亡，克洛維的法蘭克王國是獨立政權。"
+    },
+    "Burgundians": {
+      "polity": "kingdom-of-the-burgundians",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Saxons": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒克遜人",
+        "en": "Saxons"
+      }
+    },
+    "Suebi": {
+      "polity": "kingdom-of-the-suebi",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Makkura": {
+      "polity": "nobatia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "時代錯置與位置錯誤：此塊位於下努比亞（北緯22度附近），500年時屬諾巴提亞；馬庫里亞王國約6世紀才見於史料，且中心在更南方的棟古拉。"
+    },
+    "#21": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛爾蘭諸小王國",
+        "en": "Irish petty kingdoms"
+      },
+      "fix_note": "上游未命名的愛爾蘭島，補上文化區標籤。"
+    },
+    "Anglo-Saxons": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "盎格魯－撒克遜人",
+        "en": "Anglo-Saxons"
+      }
+    },
+    "Turingians": {
+      "polity": "kingdom-of-the-thuringians",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游錯拼：Turingians 應為 Thuringians（圖林根人）。"
+    },
+    "#24": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "皮克特人",
+        "en": "Picts"
+      },
+      "fix_note": "上游未命名的蘇格蘭北部，補上文化區標籤。"
+    },
+    "Western Roman Empire": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "不列顛人諸王國",
+        "en": "Brittonic kingdoms"
+      },
+      "fix_note": "時代錯置：西羅馬帝國已於476年滅亡，且羅馬早在410年前後撤離不列顛。此塊位於威爾斯一帶，應為羅馬撤出後的不列顛人諸小王國。"
+    },
+    "Basques": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "巴斯克人",
+        "en": "Basques"
+      }
+    },
+    "Himyarite Kingdom": {
+      "polity": "himyarite-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Swedes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯維阿人",
+        "en": "Swedes (Svear)"
+      }
+    },
+    "Armorica": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布列塔尼人",
+        "en": "Bretons (Armorica)"
+      }
+    },
+    "#31": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "丹人",
+        "en": "Danes"
+      },
+      "fix_note": "上游未命名的西蘭島，補上文化區標籤。"
+    },
+    "#32": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未命名的埃維亞島，屬東羅馬（拜占庭）帝國。"
+    },
+    "#35": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未命名的基克拉澤斯群島，屬東羅馬（拜占庭）帝國。"
+    }
+  }
+}

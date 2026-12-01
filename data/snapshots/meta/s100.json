@@ -1,0 +1,15 @@
+{
+  "id": "s100",
+  "year": 100,
+  "from": 85,
+  "to": 106,
+  "source": "hb:world_100@4b5039e5",
+  "caption": {
+    "zh": "100年：圖拉真即位不久，[[roman-empire|羅馬帝國]]即將征服[[kingdom-of-dacia|達契亞]]與[[nabataean-kingdom|納巴泰]]。",
+    "en": "AD 100: early in Trajan's reign, just before Rome annexes Dacia and Nabataea."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從羅馬撤出蘇格蘭北部、邊界退回不列顛北部（85年前後）到達契亞與納巴泰被併吞（106年）。已知限制：東歐平原的區塊上游屬性錯亂，已捨棄；日耳曼尼亞只標文化區，未細分部族；上游把杜姆諾尼人畫在羅馬之外，已併回羅馬帝國。",
+    "en": "Schematic approximation, not surveyed boundaries. Upstream's garbled eastern European block is dropped; Germanic tribes are not subdivided."
+  }
+}

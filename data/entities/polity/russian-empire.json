@@ -1,0 +1,21 @@
+{
+  "id": "russian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "俄羅斯帝國", "en": "Russian Empire", "orig": [{ "lang": "ru", "text": "Российская империя" }] },
+  "aliases": { "zh": ["帝俄", "沙俄"], "en": ["Imperial Russia"] },
+  "wikidata": "Q34266",
+  "time": { "start": 1721, "end": 1917 },
+  "summary": {
+    "zh": "大北方戰爭勝利後，彼得一世於1721年稱皇帝，[[tsardom-of-russia|俄羅斯沙皇國]]改稱帝國；18世紀取得波羅的海沿岸、黑海北岸與克里米亞，並參與瓜分[[polish-lithuanian-commonwealth|波蘭]]。",
+    "en": "Empire proclaimed by Peter I in 1721 after the Great Northern War; expanded to the Baltic and Black Sea coasts and took part in the partitions of Poland."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["tsardom-of-russia"],
+    "successors": [],
+    "parent": null,
+    "tint": "#6f9160"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

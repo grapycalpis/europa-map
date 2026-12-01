@@ -1,0 +1,12 @@
+{
+  "id": "north-macedonia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "北馬其頓", "en": "North Macedonia", "orig": [{ "lang": "mk", "text": "Северна Македонија" }] },
+  "aliases": { "zh": ["馬其頓共和國", "前南斯拉夫的馬其頓共和國"], "en": ["Republic of Macedonia", "Macedonia", "FYROM"] },
+  "wikidata": "Q221",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年脫離[[socialist-federal-republic-of-yugoslavia|南斯拉夫]]獨立，國名長期與[[greece|希臘]]有爭議，以暫用名稱加入聯合國；2019年依《普雷斯帕協定》改名北馬其頓，2020年加入北約。", "en": "" },
+  "detail": { "predecessors": ["socialist-federal-republic-of-yugoslavia"], "successors": [], "tint": "#a07a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "french-protectorate-of-tunisia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法屬突尼西亞", "en": "French protectorate of Tunisia", "orig": [{ "lang": "fr", "text": "Protectorat français de Tunisie" }] },
+  "aliases": { "zh": [], "en": ["French Tunisia"] },
+  "wikidata": "Q2017684",
+  "time": { "start": 1881, "end": 1956 },
+  "summary": { "zh": "1881年《巴爾杜條約》使[[beylik-of-tunis|突尼斯貝伊國]]成為法國保護國，貝伊名義上保留；1956年獨立，翌年廢除君主制，成立[[tunisia|突尼西亞]]共和國。", "en": "" },
+  "detail": { "predecessors": ["beylik-of-tunis"], "successors": ["tunisia"], "tint": "#7d97b8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

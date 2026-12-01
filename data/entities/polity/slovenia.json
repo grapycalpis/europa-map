@@ -1,0 +1,12 @@
+{
+  "id": "slovenia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "斯洛維尼亞", "en": "Slovenia", "orig": [{ "lang": "sl", "text": "Slovenija" }] },
+  "aliases": { "zh": ["斯洛維尼亞共和國"], "en": ["Republic of Slovenia"] },
+  "wikidata": "Q215",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年宣布脫離[[socialist-federal-republic-of-yugoslavia|南斯拉夫]]獨立，僅經十日戰爭；2004年加入歐盟與北約，2007年採用歐元。", "en": "" },
+  "detail": { "predecessors": ["socialist-federal-republic-of-yugoslavia"], "successors": [], "tint": "#6a9a8a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

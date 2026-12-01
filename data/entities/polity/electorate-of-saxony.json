@@ -1,0 +1,15 @@
+{
+  "id": "electorate-of-saxony",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩克森選侯國", "en": "Electorate of Saxony" },
+  "aliases": { "zh": ["薩克森選帝侯國"], "en": ["Electoral Saxony", "Kursachsen"] },
+  "wikidata": "Q156199",
+  "time": { "start": 1356, "end": 1806 },
+  "summary": {
+    "zh": "1356年《金璽詔書》確認薩克森－維滕貝格公爵為選帝侯，1423年選侯位轉入韋廷家族。1485年韋廷家族分為恩斯特系與阿爾貝特系，1547年選侯位轉歸阿爾貝特系；1806年升為[[kingdom-of-saxony|薩克森王國]]。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["duchy-of-saxony"], "successors": ["kingdom-of-saxony"], "parent": "holy-roman-empire", "members": [], "tint": "#93a06e" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

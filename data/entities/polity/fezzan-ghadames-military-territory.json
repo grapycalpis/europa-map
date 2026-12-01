@@ -1,0 +1,12 @@
+{
+  "id": "fezzan-ghadames-military-territory",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "費贊－古達米斯軍事領地", "en": "Fezzan-Ghadames Military Territory", "orig": [{ "lang": "fr", "text": "Territoire militaire du Fezzan-Ghadamès" }] },
+  "aliases": { "zh": ["法管費贊"], "en": ["French Fezzan"] },
+  "wikidata": null,
+  "time": { "start": 1943, "end": 1951 },
+  "summary": { "zh": "北非戰役後由自由法國軍隊占領並管理的利比亞西南部費贊地區；1951年與英管的兩區合組[[kingdom-of-libya|利比亞王國]]。", "en": "" },
+  "detail": { "predecessors": ["italian-libya"], "successors": ["kingdom-of-libya"], "tint": "#7d97b8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

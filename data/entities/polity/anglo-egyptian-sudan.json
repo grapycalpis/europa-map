@@ -1,0 +1,12 @@
+{
+  "id": "anglo-egyptian-sudan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英埃蘇丹", "en": "Anglo-Egyptian Sudan" },
+  "aliases": { "zh": ["英埃共管蘇丹"], "en": ["Sudan"] },
+  "wikidata": "Q541455",
+  "time": { "start": 1899, "end": 1956 },
+  "summary": { "zh": "1899年英國與埃及簽訂協定共管蘇丹，實權在英國任命的總督；1956年獨立為[[sudan|蘇丹]]共和國。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["sudan"], "tint": "#b08a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

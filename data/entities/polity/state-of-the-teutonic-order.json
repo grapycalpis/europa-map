@@ -1,0 +1,39 @@
+{
+  "id": "state-of-the-teutonic-order",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "條頓騎士團國",
+    "en": "State of the Teutonic Order"
+  },
+  "aliases": {
+    "zh": [
+      "條頓騎士團"
+    ],
+    "en": [
+      "Teutonic Knights",
+      "Teutonic Order",
+      "Ordensstaat"
+    ]
+  },
+  "wikidata": "Q156020",
+  "time": {
+    "start": 1230,
+    "end": 1525
+  },
+  "summary": {
+    "zh": "條頓騎士團應波蘭馬佐夫舍公爵之邀征服普魯士人而建立的修會國家，1237年吸收利沃尼亞的寶劍騎士團。1410年格倫瓦德戰敗後衰落，1525年普魯士部分世俗化為普魯士公國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8c8f94"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

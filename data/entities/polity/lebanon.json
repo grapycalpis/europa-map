@@ -1,0 +1,12 @@
+{
+  "id": "lebanon",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "黎巴嫩", "en": "Lebanon", "orig": [{ "lang": "ar", "text": "لبنان" }] },
+  "aliases": { "zh": ["黎巴嫩共和國"], "en": ["Lebanese Republic"] },
+  "wikidata": "Q822",
+  "time": { "start": 1943 },
+  "summary": { "zh": "1943年脫離[[french-mandate-for-syria-and-the-lebanon|法國託管]]獨立，採行依宗教社群分配權力的政治體制；1975至1990年內戰，此後仍屢受區域衝突波及。", "en": "" },
+  "detail": { "predecessors": ["french-mandate-for-syria-and-the-lebanon"], "successors": [], "tint": "#6a9a8a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

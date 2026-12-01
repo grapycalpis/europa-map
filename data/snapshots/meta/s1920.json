@@ -1,0 +1,15 @@
+{
+  "id": "s1920",
+  "year": 1920,
+  "from": 1920,
+  "to": 1923,
+  "source": "hb:world_1920@4b5039e5",
+  "caption": {
+    "zh": "1920年：凡爾賽體系與《色佛爾條約》下的新國界，[[russian-sfsr|蘇俄]]內戰進入尾聲",
+    "en": "1920: new borders after Versailles and Sèvres; the Russian Civil War nears its end"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1920年各和約生效為始，適用到1923年《洛桑條約》為止。本快照呈現《色佛爾條約》的安排（士麥那區、海峽區、亞美尼亞擴大疆界），這些安排大多未實施，1922年後隨土耳其獨立戰爭結束而改變。已知限制：上游的「USSR」為時代錯置（蘇聯1922年底才成立），且其主體大塊在清理時消失，東部俄羅斯可能缺漏；埃里溫一帶被誤畫入亞塞拜然；外約旦被併入美索不達米亞；奇里乞亞被畫入義大利占領區；1922年的愛爾蘭自由邦未分出。",
+    "en": "Approximate, not surveyed boundaries. Shows the Treaty of Sèvres arrangements, most of which were never implemented. Upstream 'USSR' is anachronistic and its main polygon was lost in cleaning."
+  }
+}

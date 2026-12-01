@@ -1,0 +1,15 @@
+{
+  "id": "s-400",
+  "year": -400,
+  "from": -450,
+  "to": -387,
+  "source": "hb:world_bc400@4b5039e5",
+  "caption": {
+    "zh": "前400年：伯羅奔尼撒戰爭剛結束，[[achaemenid-empire|阿契美尼德帝國]]仍控制小亞細亞以東，凱爾特人的拉坦諾文化遍布中西歐。",
+    "en": "400 BC: just after the Peloponnesian War; Persia still dominant in the east and La Tène Celts across central and western Europe."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從拉坦諾文化興起（約前450年）到高盧人攻陷羅馬與波斯主導的「大王和約」（前387年前後）。已知限制：上游的「哈爾施塔特文化」已改標為拉坦諾文化，但該區塊仍把凱爾特人、伊比利人與日耳曼人南緣畫成一片；雅典、斯巴達等城邦與其同盟未細分；[[roman-republic|羅馬共和國]]只畫出拉丁姆一帶。",
+    "en": "Schematic approximation, not surveyed boundaries. Upstream 'Hallstatt culture' relabelled as La Tène; Greek alliances are not shown."
+  }
+}

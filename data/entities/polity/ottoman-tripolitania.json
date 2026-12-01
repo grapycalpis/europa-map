@@ -1,0 +1,20 @@
+{
+  "id": "ottoman-tripolitania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "的黎波里塔尼亞（鄂圖曼屬地）", "en": "Ottoman Tripolitania", "orig": [{ "lang": "ar", "text": "إيالة طرابلس الغرب" }] },
+  "aliases": { "zh": ["的黎波里攝政國", "卡拉曼利王朝"], "en": ["Regency of Tripoli", "Eyalet of Tripolitania", "Karamanli Tripoli"] },
+  "wikidata": "Q1529261",
+  "time": { "start": 1551, "end": 1912 },
+  "summary": {
+    "zh": "1551年鄂圖曼從醫院騎士團手中奪取的黎波里後設立的行省；1711年起由卡拉曼利家族世襲自治，名義上仍奉[[ottoman-empire|鄂圖曼]]為宗主，1835年恢復直轄，1912年割讓給義大利。",
+    "en": "Ottoman province around Tripoli from 1551, ruled autonomously by the Karamanli family 1711–1835, ceded to Italy in 1912."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": ["italian-libya"],
+    "parent": null,
+    "tint": "#b8b07a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

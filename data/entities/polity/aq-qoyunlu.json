@@ -1,0 +1,15 @@
+{
+  "id": "aq-qoyunlu",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "白羊王朝", "en": "Aq Qoyunlu" },
+  "aliases": { "zh": ["白羊土庫曼"], "en": ["White Sheep Turkomans", "Ak Koyunlu"] },
+  "wikidata": "Q555994",
+  "time": { "start": 1378, "end": 1503, "approx": true },
+  "summary": {
+    "zh": "以迪亞巴克爾為根據地的突厥蠻部落聯盟，1467年擊敗黑羊王朝後稱霸伊朗西部與兩河流域。1473年在奧特魯克貝利敗於[[ottoman-empire|鄂圖曼]]，16世紀初被薩法維王朝取代。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#9b8f74" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

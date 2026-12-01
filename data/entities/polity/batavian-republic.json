@@ -1,0 +1,12 @@
+{
+  "id": "batavian-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴達維亞共和國", "en": "Batavian Republic", "orig": [{ "lang": "nl", "text": "Bataafse Republiek" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q188553",
+  "time": { "start": 1795, "end": 1806 },
+  "summary": { "zh": "1795年法軍進入荷蘭後取代[[dutch-republic|尼德蘭聯省共和國]]的共和國，為[[french-first-republic|法蘭西共和國]]的附庸「姊妹共和國」；1806年改為荷蘭王國。", "en": "" },
+  "detail": { "predecessors": ["dutch-republic"], "successors": ["kingdom-of-the-netherlands"], "tint": "#c98a4b" },
+  "provenance": { "authored_by": "historian-modern" }
+}

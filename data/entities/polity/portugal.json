@@ -1,0 +1,12 @@
+{
+  "id": "portugal",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "葡萄牙", "en": "Portugal", "orig": [{ "lang": "pt", "text": "República Portuguesa" }] },
+  "aliases": { "zh": ["葡萄牙共和國", "新國家"], "en": ["Portuguese Republic", "Estado Novo"] },
+  "wikidata": "Q45",
+  "time": { "start": 1910 },
+  "summary": { "zh": "1910年革命推翻[[kingdom-of-portugal|葡萄牙王國]]建立共和國；1926年軍事政變後於1933年形成「新國家」獨裁體制，1974年康乃馨革命後轉型為民主國家並放棄非洲殖民地。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-portugal"], "successors": [], "tint": "#6a9a7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

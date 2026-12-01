@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-mauretania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "茅利塔尼亞王國", "en": "Kingdom of Mauretania" },
+  "aliases": { "zh": ["茅利塔尼亞", "毛里塔尼亞王國"], "en": ["Mauretania", "Kingdom of the Mauri"] },
+  "wikidata": "Q31723",
+  "time": { "start": -225, "end": 40, "approx": true },
+  "summary": {
+    "zh": "北非西部摩爾人的王國，大致在今摩洛哥北部與阿爾及利亞西部，與[[kingdom-of-numidia|努米底亞]]為鄰。前25年奧古斯都立朱巴二世為王；40年卡利古拉處死國王托勒密，王國隨後被[[roman-empire|羅馬]]分為兩個行省。",
+    "en": "Moorish kingdom of north-west Africa; a Roman client under Juba II, annexed after Caligula executed King Ptolemy in AD 40."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#8a7a5a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

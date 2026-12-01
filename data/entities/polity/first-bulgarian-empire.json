@@ -1,0 +1,37 @@
+{
+  "id": "first-bulgarian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "第一保加利亞帝國",
+    "en": "First Bulgarian Empire"
+  },
+  "aliases": {
+    "zh": [
+      "保加利亞第一帝國"
+    ],
+    "en": [
+      "Danube Bulgaria"
+    ]
+  },
+  "wikidata": "Q203817",
+  "time": {
+    "start": 681,
+    "end": 1018
+  },
+  "summary": {
+    "zh": "保加爾人在阿斯帕魯赫率領下渡過多瑙河，681年迫使[[byzantine-empire|拜占庭]]承認其國家。9世紀改宗基督教並推廣斯拉夫文字，1018年為拜占庭皇帝巴西爾二世所滅。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9c6b7d"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

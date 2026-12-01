@@ -1,0 +1,40 @@
+{
+  "id": "wallachia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "瓦拉幾亞公國",
+    "en": "Wallachia"
+  },
+  "aliases": {
+    "zh": [
+      "瓦拉幾亞",
+      "瓦拉齊亞"
+    ],
+    "en": [
+      "Principality of Wallachia",
+      "Țara Românească"
+    ]
+  },
+  "wikidata": "Q171393",
+  "time": {
+    "start": 1330,
+    "end": 1859,
+    "approx": true
+  },
+  "summary": {
+    "zh": "喀爾巴阡山與多瑙河之間的羅馬尼亞人公國，巴薩拉布一世1330年在波薩達擊敗匈牙利，取得獨立。15世紀起成為[[ottoman-empire|鄂圖曼帝國]]的附庸，1859年與[[principality-of-moldavia|摩爾達維亞]]合併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a27f5f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

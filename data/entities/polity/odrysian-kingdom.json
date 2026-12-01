@@ -1,0 +1,15 @@
+{
+  "id": "odrysian-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧德里西亞王國", "en": "Odrysian Kingdom" },
+  "aliases": { "zh": ["奧德里西亞", "色雷斯王國"], "en": ["Odrysian kingdom of Thrace", "Odrysae"] },
+  "wikidata": "Q870517",
+  "time": { "start": -480, "end": 46, "approx": true },
+  "summary": {
+    "zh": "色雷斯人的部落王國，前5世紀由泰雷斯一世建立，一度稱霸巴爾幹東部。其後先受[[kingdom-of-macedonia|馬其頓]]支配，再成為[[roman-empire|羅馬]]的附庸王國；46年被克勞狄烏斯併為色雷斯行省。",
+    "en": "Thracian tribal kingdom founded by Teres I in the 5th century BC; later a Roman client, annexed as the province of Thrace in AD 46."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#8f7a9a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

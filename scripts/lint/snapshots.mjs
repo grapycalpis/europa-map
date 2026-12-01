@@ -46,6 +46,7 @@ export async function lint({ root, data, strict }) {
     for (const [nm, v] of Object.entries(entries)) {
       const P = `「${nm}」`;
       if (v?.drop === true) continue;
+      if (nm.startsWith('#') && !/^#\d+$/.test(nm)) { E(`${P} 索引鍵必須是 #<數字>`); continue; }
       if (v?.merge_into !== undefined) { if (!entries[v.merge_into]) E(`${P} merge_into「${v.merge_into}」不存在`); continue; }
       if (!KIND.has(v?.kind)) { E(`${P} kind 必須是 state|culture|unclaimed`); continue; }
       if (v.kind === 'state') {
@@ -56,6 +57,10 @@ export async function lint({ root, data, strict }) {
         if (![0, 1].includes(v.level)) E(`${P} level 必須是 0 或 1`);
         if (v.level === 1 && !ID_RE.test(v.parent ?? '')) E(`${P} level 1 必須指定 parent`);
         if (!RELATION.has(v.relation)) E(`${P} relation 不合法`);
+        const suz = v.suzerain ?? v.suz;
+        if (['vassal', 'tributary', 'personal-union'].includes(v.relation) && !suz) warnings.push(`${rec.rel}: ${P} 是 ${v.relation}，建議填 suzerain`);
+        if (suz) { const s2 = exists(suz); if (s2 === 'missing') E(`${P} suzerain「${suz}」不存在`); if (s2 === 'stub') E(`${P} suzerain「${suz}」仍是 stub（嚴格模式）`); }
+        if (v.level === 1 && v.parent) { const s3 = exists(v.parent); if (s3 === 'missing') E(`${P} parent「${v.parent}」不存在`); }
         if (!(Number.isInteger(v.label_rank) && v.label_rank >= 1 && v.label_rank <= 4)) E(`${P} label_rank 必須是 1–4`);
         // 生命週期：政權在快照適用期間內已滅亡或尚未成立
         const ent = data.entities.get(v.polity)?.json;
@@ -68,7 +73,7 @@ export async function lint({ root, data, strict }) {
     // 涵蓋：names 清單中的每個 NAME 都要有對應
     try {
       const names = JSON.parse(await readFile(join(root, 'data/snapshots/names', `${id}.json`), 'utf8'));
-      const missing = [...new Set((names.features ?? []).map((f) => f.name))].filter((n) => !(n in entries));
+      const missing = [...new Set((names.features ?? []).map((f, i) => (`#${i}` in entries || (f.name ?? '') in entries ? null : (f.name ?? '（無名）'))).filter((n) => n !== null))];
       if (missing.length) (strict ? errors : warnings).push(`${rec.rel}: 有 ${missing.length} 個上游名稱沒有對應：${missing.slice(0, 8).join('、')}${missing.length > 8 ? '…' : ''}`);
     } catch { /* 尚無 names 清單 */ }
   }

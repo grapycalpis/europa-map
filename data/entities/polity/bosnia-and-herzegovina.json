@@ -1,0 +1,12 @@
+{
+  "id": "bosnia-and-herzegovina",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "波士尼亞與赫塞哥維納", "en": "Bosnia and Herzegovina", "orig": [{ "lang": "bs", "text": "Bosna i Hercegovina" }] },
+  "aliases": { "zh": ["波赫"], "en": ["Bosnia"] },
+  "wikidata": "Q225",
+  "time": { "start": 1992 },
+  "summary": { "zh": "1992年宣布脫離[[socialist-federal-republic-of-yugoslavia|南斯拉夫]]獨立後爆發波士尼亞戰爭，1995年《岱頓協定》結束戰事，國家分為波赫聯邦與塞族共和國兩個實體。", "en": "" },
+  "detail": { "predecessors": ["socialist-federal-republic-of-yugoslavia"], "successors": [], "tint": "#c4a86a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

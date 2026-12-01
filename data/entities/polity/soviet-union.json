@@ -1,0 +1,12 @@
+{
+  "id": "soviet-union",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "蘇聯", "en": "Soviet Union", "orig": [{ "lang": "ru", "text": "Союз Советских Социалистических Республик" }] },
+  "aliases": { "zh": ["蘇維埃社會主義共和國聯盟"], "en": ["USSR", "Union of Soviet Socialist Republics"] },
+  "wikidata": "Q15180",
+  "time": { "start": 1922, "end": 1991 },
+  "summary": { "zh": "1922年由[[russian-sfsr|蘇俄]]、烏克蘭、白俄羅斯與外高加索共組的社會主義聯邦國家，共產黨一黨專政；二戰後成為超級強權並主導東歐，1991年解體為15個獨立國家。", "en": "" },
+  "detail": { "predecessors": ["russian-sfsr", "ukrainian-ssr", "byelorussian-ssr"], "successors": ["russia", "ukraine", "belarus"], "tint": "#b0625a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

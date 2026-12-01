@@ -1,0 +1,15 @@
+{
+  "id": "caucasian-albania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "高加索阿爾巴尼亞", "en": "Caucasian Albania" },
+  "aliases": { "zh": ["阿爾巴尼亞（高加索）", "阿爾瓦尼亞"], "en": ["Albania (Caucasus)", "Aghvank", "Arran"] },
+  "wikidata": "Q177076",
+  "time": { "start": -200, "end": 822, "approx": true },
+  "summary": {
+    "zh": "東高加索（今亞塞拜然一帶）的古國，前1世紀龐培東征時已有國王與羅馬交戰。4世紀接受基督教，長期周旋於[[roman-empire|羅馬]]與[[sasanian-empire|薩珊]]之間；7世紀後由米赫蘭王朝統治並臣服阿拉伯人，9世紀初王統斷絕。",
+    "en": "Ancient kingdom of the eastern Caucasus; Christianised in the 4th century, later a vassal of Sasanians and Arabs until its dynasty ended in the early 9th century."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#6f9a9a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

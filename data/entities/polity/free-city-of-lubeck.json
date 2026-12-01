@@ -1,0 +1,15 @@
+{
+  "id": "free-city-of-lubeck",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "呂貝克自由市", "en": "Free City of Lübeck" },
+  "aliases": { "zh": ["呂貝克"], "en": ["Lübeck", "Lubeck"] },
+  "wikidata": "Q950240",
+  "time": { "start": 1226, "end": 1937 },
+  "summary": {
+    "zh": "波羅的海西南岸的港市，1226年獲皇帝腓特烈二世授予帝國自由市地位，此後長期是漢薩同盟的盟主。1815年加入[[german-confederation|日耳曼邦聯]]，1937年被併入普魯士。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#b07a74" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

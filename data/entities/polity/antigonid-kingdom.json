@@ -1,0 +1,15 @@
+{
+  "id": "antigonid-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "安提柯王國", "en": "Antigonid Kingdom" },
+  "aliases": { "zh": ["安提柯王朝", "獨眼安提柯王國"], "en": ["Kingdom of Antigonus", "Antigonid realm"] },
+  "wikidata": null,
+  "time": { "start": -306, "end": -301 },
+  "summary": {
+    "zh": "亞歷山大部將獨眼安提柯一世與其子德米特里於前306年稱王後的王國，據有小亞細亞與敘利亞，是最有希望重建帝國的繼業者政權。前301年伊普蘇斯會戰安提柯戰死，領土遭瓜分；其後代後來統治[[kingdom-of-macedonia|馬其頓]]。",
+    "en": "Realm of Antigonus I Monophthalmus and Demetrius in Asia Minor and Syria (306–301 BC); broken up after Ipsus. The dynasty later ruled Macedon."
+  },
+  "detail": { "predecessors": ["kingdom-of-macedonia"], "successors": ["kingdom-of-lysimachus", "seleucid-empire"], "parent": null, "members": [], "tint": "#a3738e" },
+  "provenance": { "authored_by": "historian-classical" }
+}

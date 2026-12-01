@@ -1,0 +1,12 @@
+{
+  "id": "czechoslovakia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "捷克斯洛伐克", "en": "Czechoslovakia", "orig": [{ "lang": "cs", "text": "Československo" }] },
+  "aliases": { "zh": ["捷克斯洛伐克社會主義共和國"], "en": ["Czechoslovak Socialist Republic"] },
+  "wikidata": "Q33946",
+  "time": { "start": 1918, "end": 1992 },
+  "summary": { "zh": "1918年從[[austria-hungary|奧匈帝國]]獨立，兩次大戰間為中歐的議會民主國家；1938年割讓蘇台德區，1939年遭德國肢解，戰後由共產黨執政，1993年和平分裂為[[czech-republic|捷克]]與[[slovakia|斯洛伐克]]。", "en": "" },
+  "detail": { "predecessors": ["austria-hungary"], "successors": ["czech-republic", "slovakia"], "tint": "#7f8fa0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

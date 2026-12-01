@@ -1,0 +1,12 @@
+{
+  "id": "sweden-norway",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "瑞典－挪威聯合王國", "en": "Sweden–Norway", "orig": [{ "lang": "sv", "text": "Förenade konungarikena Sverige och Norge" }] },
+  "aliases": { "zh": ["瑞挪聯盟"], "en": ["Union between Sweden and Norway"] },
+  "wikidata": null,
+  "time": { "start": 1814, "end": 1905 },
+  "summary": { "zh": "1814年挪威被迫與[[kingdom-of-sweden|瑞典]]結成的共主聯盟，兩國各有憲法、議會與政府，共奉瑞典國王；1905年挪威議會宣布解除聯盟，[[norway|挪威]]完全獨立。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-sweden", "denmark-norway"], "successors": ["kingdom-of-sweden", "norway"], "tint": "#6f8fae" },
+  "provenance": { "authored_by": "historian-modern" }
+}

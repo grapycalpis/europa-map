@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-wurttemberg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "符騰堡王國", "en": "Kingdom of Württemberg", "orig": [{ "lang": "de", "text": "Königreich Württemberg" }] },
+  "aliases": { "zh": ["符騰堡"], "en": ["Württemberg"] },
+  "wikidata": "Q159631",
+  "time": { "start": 1806, "end": 1918 },
+  "summary": { "zh": "1806年在法國支持下由選侯國升格為王國，領土大增，首都斯圖加特；為[[german-confederation|日耳曼邦聯]]成員，1871年加入[[german-empire|德意志帝國]]，1918年廢除君主制。", "en": "" },
+  "detail": { "predecessors": ["duchy-of-wurttemberg"], "successors": [], "parent": "german-confederation", "tint": "#a07a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,8 @@
+{
+  "entity": "ukraine",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "fulltext", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf",
+      "note": "聯合國原文 A/RES/68/262（2014年3月27日通過）執行段第1段確認大會重申烏克蘭在國際承認邊界內的主權、政治獨立、統一與領土完整，摘錄逐字相符（證據頁 Wikisource 轉載亦逐字相符），支持主張。" }
+  ]
+}

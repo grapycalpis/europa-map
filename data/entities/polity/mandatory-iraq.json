@@ -1,0 +1,12 @@
+{
+  "id": "mandatory-iraq",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英屬美索不達米亞託管地", "en": "Mandatory Iraq", "orig": [{ "lang": "ar", "text": "الانتداب البريطاني على العراق" }] },
+  "aliases": { "zh": ["英國託管伊拉克"], "en": ["British Mandate for Mesopotamia"] },
+  "wikidata": "Q146720",
+  "time": { "start": 1920, "end": 1932 },
+  "summary": { "zh": "第一次世界大戰後，原屬[[ottoman-empire|鄂圖曼帝國]]的美索不達米亞交由英國託管；1921年擁立費瑟為國王，1932年結束託管，獨立為[[kingdom-of-iraq|伊拉克王國]]。", "en": "" },
+  "detail": { "predecessors": ["ottoman-empire"], "successors": ["kingdom-of-iraq"], "tint": "#b08a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

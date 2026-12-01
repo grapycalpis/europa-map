@@ -1,0 +1,372 @@
+{
+  "snapshot": "s800",
+  "source": "hb:world_800@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Abbasid Caliphate": {
+      "polity": "abbasid-caliphate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Slavonic tribes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯拉夫諸部落",
+        "en": "Slavic tribes"
+      }
+    },
+    "Khazars": {
+      "polity": "khazar-khaganate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Carolingian Empire": {
+      "polity": "carolingian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Permians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "彼爾姆人",
+        "en": "Permians"
+      }
+    },
+    "Byzantine Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Sámi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Aghlabid Emirate": {
+      "polity": "aghlabid-emirate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Idrisid Caliphate": {
+      "polity": "idrisid-dynasty",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱錯誤：伊德里斯王朝的統治者稱伊瑪目或埃米爾，未曾建立哈里發國。"
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Emirate of Córdoba": {
+      "polity": "emirate-of-cordoba",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Avars": {
+      "polity": "avar-khaganate",
+      "level": 0,
+      "relation": "tributary",
+      "suzerain": "carolingian-empire",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游畫成獨立大國；阿瓦爾汗國在791至796年間被法蘭克軍隊擊潰，800年時殘部已向法蘭克稱臣納貢，改為朝貢關係。疆域範圍也明顯過大。"
+    },
+    "Bashkirs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "巴什基爾人",
+        "en": "Bashkirs"
+      }
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Volga Bulgars": {
+      "polity": "volga-bulgaria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Makkura": {
+      "polity": "makuria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Finns": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭人",
+        "en": "Finns"
+      }
+    },
+    "#20": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "諾斯人",
+        "en": "Norsemen"
+      }
+    },
+    "#31": {
+      "drop": true,
+      "fix_note": "時代錯置：上游把冰島標為 Northmen，但諾斯人約870年代才開始移居冰島，800年時島上沒有常住人口。"
+    },
+    "Magyars": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "馬札爾人",
+        "en": "Magyars"
+      }
+    },
+    "Mordvinians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "莫爾多維亞人",
+        "en": "Mordvins"
+      }
+    },
+    "Veps": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "維普斯人",
+        "en": "Veps"
+      }
+    },
+    "Baltic tribes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波羅的諸部落",
+        "en": "Baltic tribes"
+      }
+    },
+    "Bulgars": {
+      "polity": "first-bulgarian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Karelians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "卡累利阿人",
+        "en": "Karelians"
+      }
+    },
+    "Rus' Khaganate": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "羅斯人（瓦良格人）",
+        "en": "Rus' (Varangians)"
+      },
+      "fix_note": "「羅斯汗國」最早見於839年的史料，其存在與位置都有爭議；800年時不宜畫成國家，改為文化區。"
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Danes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "丹人",
+        "en": "Danes"
+      }
+    },
+    "Swedes and Goths": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯維阿人與耶阿特人",
+        "en": "Swedes and Geats"
+      }
+    },
+    "Irlanda": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛爾蘭諸小王國",
+        "en": "Irish petty kingdoms"
+      },
+      "fix_note": "上游錯拼：Irlanda 應為 Ireland。"
+    },
+    "Mercia": {
+      "polity": "kingdom-of-mercia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Asturias": {
+      "polity": "kingdom-of-asturias",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Mari": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "馬里人",
+        "en": "Mari"
+      }
+    },
+    "Czechs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "捷克人",
+        "en": "Czechs"
+      }
+    },
+    "Lombard duchies": {
+      "polity": "duchy-of-benevento",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "倫巴底王國774年已亡；此塊為義大利南部仍保持獨立的貝內文托親王國。"
+    },
+    "Ests": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛沙尼亞人",
+        "en": "Estonians"
+      }
+    },
+    "Picts": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "皮克特人",
+        "en": "Picts"
+      }
+    },
+    "Papal States": {
+      "polity": "papal-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Celtic kingdoms": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "不列顛人諸王國",
+        "en": "Brittonic kingdoms"
+      }
+    },
+    "Britany": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布列塔尼人",
+        "en": "Bretons"
+      },
+      "fix_note": "上游錯拼：Britany 應為 Brittany。"
+    },
+    "Welsh": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "威爾斯諸王國",
+        "en": "Welsh kingdoms"
+      }
+    },
+    "Scots": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "蘇格蘭人（達爾里阿達）",
+        "en": "Scots (Dál Riata)"
+      }
+    },
+    "Wessex": {
+      "polity": "kingdom-of-wessex",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Northumbria": {
+      "polity": "kingdom-of-northumbria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Cyprus": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "contested",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "688至965年間賽普勒斯由拜占庭與阿拉伯人共管，上游畫成獨立區塊，改為拜占庭並標為爭議。"
+    },
+    "Essex": {
+      "merge_into": "Mercia",
+      "fix_note": "800年時艾塞克斯雖有本地國王，但臣服於麥西亞，併入麥西亞。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      },
+      "fix_note": "上游有兩個 Guanches feature 幾何重複，清理時已去除重複的一塊（見 names 的 dropped）。"
+    },
+    "Kent": {
+      "merge_into": "Mercia",
+      "fix_note": "798年麥西亞國王廢黜肯特國王，改立其弟統治，800年時肯特由麥西亞直接控制，併入麥西亞。"
+    }
+  }
+}

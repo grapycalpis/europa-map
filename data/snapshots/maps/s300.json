@@ -1,0 +1,207 @@
+{
+  "snapshot": "s300",
+  "source": "hb:world_300@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#1": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的撒哈拉；s-200 以前的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#5": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯諸部落",
+        "en": "Arab tribes"
+      },
+      "fix_note": "上游未命名的阿拉伯半島北部；s-200 的同一區塊上游標為 Arabs，此處沿用。"
+    },
+    "#11": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的斯堪地那維亞；s-400 的同一區塊上游標為 Germanic tribes，此處沿用。"
+    },
+    "#17": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      },
+      "fix_note": "上游未命名的愛爾蘭；先前快照的同一地區上游標為 Celts，此處沿用。"
+    },
+    "#19": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      },
+      "fix_note": "上游未命名的蘇格蘭北部，羅馬勢力之外（此時的居民在羅馬文獻中開始被稱為皮克特人）；沿用先前快照的 Celts。"
+    },
+    "#21": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的紅海西岸丘陵；s-323、s-300 的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#25": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的西蘭島，與北歐同列為日耳曼諸部落。"
+    },
+    "#26": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的日德蘭半島北端，與北歐同列為日耳曼諸部落。"
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Rome (Diocletianus)": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游依四帝共治的分區把羅馬帝國切成四塊。四帝共治是一個帝國內的分工治理，並非分國，四塊都併為羅馬帝國。此塊是東部正帝戴克里先的轄區。"
+    },
+    "Rome (Maximian)": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "四帝共治中西部正帝馬克西米安的轄區（義大利、阿非利加、西班牙），併為羅馬帝國。"
+    },
+    "Rome (Constantinus)": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "四帝共治中西部副帝的轄區（高盧、不列顛），併為羅馬帝國。300年時的西部副帝是君士坦提烏斯一世（Constantius I），上游拼作 Constantinus，易與其子君士坦丁（306年才繼位）混淆。"
+    },
+    "Parthian Empire": {
+      "polity": "sasanian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "時代錯置：帕提亞帝國已於224年被阿爾達希爾一世推翻，300年的伊朗與美索不達米亞屬於薩珊帝國。"
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Rome (Galerius)": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "四帝共治中東部副帝伽列里烏斯的轄區（巴爾幹），併為羅馬帝國。"
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Armenia": {
+      "polity": "kingdom-of-armenia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Himyarite Kingdom": {
+      "polity": "himyarite-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Meroe": {
+      "polity": "kingdom-of-kush",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游以都城麥羅埃為名；政權是庫施王國，統一對應。"
+    },
+    "Dumonii": {
+      "polity": "roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "錯拼且歸屬錯誤：Dumonii 應為 Dumnonii，其領地此時是羅馬不列顛行省內的部族自治區（首府今艾希特），併入羅馬帝國。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Heruli": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "赫魯利人",
+        "en": "Heruli"
+      }
+    }
+  }
+}

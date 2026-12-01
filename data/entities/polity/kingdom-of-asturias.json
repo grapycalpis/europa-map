@@ -1,0 +1,40 @@
+{
+  "id": "kingdom-of-asturias",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿斯圖里亞斯王國",
+    "en": "Kingdom of Asturias"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Asturias"
+    ]
+  },
+  "wikidata": "Q231392",
+  "time": {
+    "start": 718,
+    "end": 924,
+    "approx": true
+  },
+  "summary": {
+    "zh": "西哥德貴族佩拉約約718年在伊比利半島北部山區建立的基督教王國，常被視為收復失地運動的起點。10世紀初王廷遷往雷昂，演變為[[kingdom-of-leon|雷昂王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "visigothic-kingdom"
+    ],
+    "successors": [
+      "kingdom-of-leon"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#8a7fa8"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

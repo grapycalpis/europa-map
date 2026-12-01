@@ -1,0 +1,12 @@
+{
+  "id": "azerbaijan-ssr",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "亞塞拜然蘇維埃社會主義共和國", "en": "Azerbaijan Soviet Socialist Republic", "orig": [{ "lang": "az", "text": "Azərbaycan Sovet Sosialist Respublikası" }] },
+  "aliases": { "zh": ["蘇維埃亞塞拜然"], "en": ["Azerbaijan SSR"] },
+  "wikidata": "Q131337",
+  "time": { "start": 1920, "end": 1991 },
+  "summary": { "zh": "1920年4月紅軍進入巴庫，推翻亞塞拜然民主共和國後建立；1922年經外高加索聯邦加入[[soviet-union|蘇聯]]，1936年成為單獨的加盟共和國，1991年獨立為[[azerbaijan|亞塞拜然]]。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["azerbaijan"], "tint": "#6a9a9a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

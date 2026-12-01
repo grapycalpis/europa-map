@@ -1,0 +1,12 @@
+{
+  "id": "lithuania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "立陶宛", "en": "Lithuania", "orig": [{ "lang": "lt", "text": "Lietuva" }] },
+  "aliases": { "zh": ["立陶宛共和國"], "en": ["Republic of Lithuania"] },
+  "wikidata": "Q37",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年宣布獨立，兩次大戰間以考那斯為臨時首都；1940年遭[[soviet-union|蘇聯]]占領併入，1990年率先宣布恢復獨立，2004年加入歐盟與北約。", "en": "" },
+  "detail": { "predecessors": ["russian-empire"], "successors": [], "tint": "#9a9a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

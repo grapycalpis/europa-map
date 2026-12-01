@@ -1,0 +1,15 @@
+{
+  "id": "free-county-of-burgundy",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "勃艮第自由伯國", "en": "Free County of Burgundy" },
+  "aliases": { "zh": ["弗朗什－孔泰"], "en": ["Franche-Comté", "County of Burgundy"] },
+  "wikidata": null,
+  "time": { "start": 982, "end": 1678, "approx": true },
+  "summary": {
+    "zh": "以貝桑松一帶為中心的伯國，原屬[[kingdom-of-burgundy|勃艮第王國]]，因而在[[holy-roman-empire|神聖羅馬帝國]]之內，有別於法國的勃艮第公國。1477年後歸哈布斯堡家族，1678年《奈梅亨條約》割讓給法國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#a6976e" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

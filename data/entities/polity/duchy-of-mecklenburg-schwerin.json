@@ -1,0 +1,20 @@
+{
+  "id": "duchy-of-mecklenburg-schwerin",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "梅克倫堡－什未林公國", "en": "Duchy of Mecklenburg-Schwerin", "orig": [{ "lang": "de", "text": "Herzogtum Mecklenburg-Schwerin" }] },
+  "aliases": { "zh": ["梅克倫堡－什未林"], "en": ["Mecklenburg-Schwerin"] },
+  "wikidata": "Q11024667",
+  "time": { "start": 1701, "end": 1815 },
+  "summary": {
+    "zh": "1701年的漢堡協議把梅克倫堡分為什未林與施特雷利茨兩公國，什未林一支領有大部分土地；位於波羅的海南岸，為[[holy-roman-empire|神聖羅馬帝國]]成員，1815年升為[[grand-duchy-of-mecklenburg-schwerin|大公國]]。",
+    "en": "Larger of the two Mecklenburg duchies created by the Hamburg agreement of 1701; raised to a grand duchy in 1815."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": ["grand-duchy-of-mecklenburg-schwerin"],
+    "parent": "holy-roman-empire",
+    "tint": "#8a9a6a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

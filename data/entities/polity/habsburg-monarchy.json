@@ -1,0 +1,21 @@
+{
+  "id": "habsburg-monarchy",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "哈布斯堡君主國", "en": "Habsburg Monarchy", "orig": [{ "lang": "de", "text": "Habsburgermonarchie" }] },
+  "aliases": { "zh": ["奧地利哈布斯堡", "多瑙河君主國"], "en": ["Austrian Habsburg Monarchy", "Danubian Monarchy"] },
+  "wikidata": "Q153136",
+  "time": { "start": 1526, "end": 1804 },
+  "summary": {
+    "zh": "1526年匈牙利國王在莫哈赤戰死後，哈布斯堡家族的斐迪南一世取得[[kingdom-of-hungary|匈牙利]]與波希米亞王位，與奧地利諸邦合成以維也納為中心的複合君主國；1804年改稱[[austrian-empire|奧地利帝國]]。",
+    "en": "Composite monarchy of the Austrian Habsburgs formed in 1526 when Ferdinand I gained the crowns of Bohemia and Hungary; proclaimed the Austrian Empire in 1804."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["austrian-empire"],
+    "parent": null,
+    "tint": "#c8a64b"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

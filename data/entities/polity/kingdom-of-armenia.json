@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-armenia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "亞美尼亞王國", "en": "Kingdom of Armenia" },
+  "aliases": { "zh": ["古亞美尼亞", "大亞美尼亞"], "en": ["Armenia", "Greater Armenia", "Kingdom of Armenia (antiquity)"] },
+  "wikidata": "Q208404",
+  "time": { "start": -331, "end": 428, "approx": true },
+  "summary": {
+    "zh": "亞美尼亞高原上的王國，先後由奧龍特斯、阿爾塔克西亞斯與阿薩息斯三個王朝統治。前1世紀提格蘭二世時盛極一時，其後長期夾在[[roman-empire|羅馬]]與[[parthian-empire|帕提亞]]、[[sasanian-empire|薩珊]]之間；傳統上說301年奉基督教為國教，428年王政被薩珊廢除。",
+    "en": "Kingdom on the Armenian Highlands under the Orontid, Artaxiad and Arsacid dynasties; a buffer between Rome and Iran until abolished in 428."
+  },
+  "detail": { "predecessors": ["achaemenid-empire"], "successors": ["sasanian-empire", "byzantine-empire"], "parent": null, "members": [], "tint": "#b0655a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "spanish-sahara",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西屬撒哈拉", "en": "Spanish Sahara", "orig": [{ "lang": "es", "text": "Sahara Español" }] },
+  "aliases": { "zh": ["里奧德奧羅"], "en": ["Río de Oro"] },
+  "wikidata": "Q689837",
+  "time": { "start": 1884, "end": 1976 },
+  "summary": { "zh": "西班牙自1884年在西非沿岸建立據點，後組成里奧德奧羅與薩基亞阿姆拉等區；1975年西班牙決定撤出，翌年完成，此地主權歸屬至今未決，見[[western-sahara|西撒哈拉]]。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["western-sahara"], "tint": "#c8a46a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

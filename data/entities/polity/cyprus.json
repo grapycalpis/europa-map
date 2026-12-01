@@ -1,0 +1,12 @@
+{
+  "id": "cyprus",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "賽普勒斯", "en": "Cyprus", "orig": [{ "lang": "el", "text": "Κύπρος" }, { "lang": "tr", "text": "Kıbrıs" }] },
+  "aliases": { "zh": ["賽普勒斯共和國"], "en": ["Republic of Cyprus"] },
+  "wikidata": "Q229",
+  "time": { "start": 1960 },
+  "summary": { "zh": "1960年脫離英國統治獨立，英國保留兩處主權基地區；1974年政變與土耳其出兵後，島嶼北部至今由[[turkish-republic-of-northern-cyprus|北賽普勒斯]]當局控制，2004年加入歐盟。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#c8a05a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

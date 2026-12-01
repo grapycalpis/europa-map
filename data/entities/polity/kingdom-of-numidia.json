@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-numidia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "努米底亞王國", "en": "Kingdom of Numidia" },
+  "aliases": { "zh": ["努米底亞"], "en": ["Numidia"] },
+  "wikidata": "Q102679",
+  "time": { "start": -202, "end": -46 },
+  "summary": {
+    "zh": "北非柏柏爾人的王國，馬西尼薩在第二次布匿戰爭中助[[roman-republic|羅馬]]擊敗[[carthage|迦太基]]後據有並擴大。前112–105年朱古達與羅馬交戰；前46年國王朱巴一世支持龐培派失敗，王國東部被併為羅馬行省。",
+    "en": "Berber kingdom of North Africa built by Masinissa as Rome's ally against Carthage; largely annexed by Rome after Juba I's defeat in 46 BC."
+  },
+  "detail": { "predecessors": ["carthage"], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#a09060" },
+  "provenance": { "authored_by": "historian-classical" }
+}

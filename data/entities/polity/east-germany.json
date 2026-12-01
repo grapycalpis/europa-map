@@ -1,0 +1,12 @@
+{
+  "id": "east-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "東德", "en": "East Germany", "orig": [{ "lang": "de", "text": "Deutsche Demokratische Republik" }] },
+  "aliases": { "zh": ["德意志民主共和國", "民主德國"], "en": ["German Democratic Republic", "GDR"] },
+  "wikidata": "Q16957",
+  "time": { "start": 1949, "end": 1990 },
+  "summary": { "zh": "1949年在蘇聯占領區成立的德意志民主共和國，由統一社會黨一黨執政；1961年興建柏林圍牆，1989年和平革命後圍牆開放，1990年加入[[west-germany|聯邦德國]]。", "en": "" },
+  "detail": { "predecessors": ["allied-occupied-germany"], "successors": ["germany"], "tint": "#a08a70" },
+  "provenance": { "authored_by": "historian-modern" }
+}

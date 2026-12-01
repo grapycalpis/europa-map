@@ -1,0 +1,15 @@
+{
+  "id": "seleucid-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "塞琉古帝國", "en": "Seleucid Empire" },
+  "aliases": { "zh": ["塞琉古王國", "塞琉古王朝", "塞琉西王朝"], "en": ["Seleucid Kingdom", "Seleucid dynasty"] },
+  "wikidata": "Q93180",
+  "time": { "start": -312, "end": -63 },
+  "summary": {
+    "zh": "繼業者塞琉古一世於前312年取得巴比倫後建立，極盛時從愛琴海延伸到中亞，首都安條克。前2世紀先敗於[[roman-republic|羅馬]]，東方又被[[parthian-empire|帕提亞]]奪去米底亞與美索不達米亞，前63年被龐培併為敘利亞行省。",
+    "en": "Hellenistic empire founded by Seleucus I (312 BC), ruled from Antioch; lost the east to Parthia and was annexed by Pompey in 63 BC."
+  },
+  "detail": { "predecessors": ["kingdom-of-macedonia"], "successors": ["parthian-empire", "roman-republic"], "parent": null, "members": [], "tint": "#9a8a4f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

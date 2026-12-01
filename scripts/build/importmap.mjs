@@ -6,6 +6,7 @@
 // 3. 從 js/main.js 靜態分析 import 圖，對整張圖產生 <link rel="modulepreload">。
 // 4. CSS 連結與入口 module script 加上 ?v=。
 // 5. 注入 #build-info（存在的資料檔與雜湊），前端據此只抓存在的檔案、並讓資料檔也能快取失效。
+//    範圍：data/*.json、data/**/index.json、data/snapshots/*.json、i18n/*.json、assets/terrain/index.json。
 // 寫回 out/index.html 的 <!-- build:importmap --> 與 <!-- build:modulepreload --> 兩個標記。
 // import map 必須在第一個 module script 之前。
 //
@@ -117,6 +118,8 @@ export async function injectImportMap(ctx) {
   const dataFiles = [
     ...(await walk(join(out, 'data'), (n) => n.endsWith('.json'), false)),
     ...(await walk(join(out, 'data'), (n, p) => n === 'index.json' && toPosix(relative(join(out, 'data'), p)).includes('/'))),
+    // 疆域快照檔（數十個）：列入清單才能延遲載入時帶雜湊、且不去抓不存在的檔案
+    ...(await walk(join(out, 'data/snapshots'), (n) => n.endsWith('.json') && n !== 'index.json', false)),
     ...(await walk(join(out, 'i18n'), (n) => n.endsWith('.json'), false)),
     ...((await exists(join(out, 'assets/terrain/index.json'))) ? [join(out, 'assets/terrain/index.json')] : []),
   ];

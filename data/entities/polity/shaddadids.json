@@ -1,0 +1,37 @@
+{
+  "id": "shaddadids",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "沙達德王朝",
+    "en": "Shaddadids"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Shaddadid dynasty",
+      "Arran"
+    ]
+  },
+  "wikidata": "Q960395",
+  "time": {
+    "start": 951,
+    "end": 1199,
+    "approx": true
+  },
+  "summary": {
+    "zh": "庫德族沙達德家族在南高加索建立的王朝，以甘札為中心統治阿蘭地區，後亦領有阿尼。11世紀後期臣屬[[seljuk-empire|塞爾柱]]，甘札支系約1075年結束，阿尼支系延續至12世紀末。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a09272"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

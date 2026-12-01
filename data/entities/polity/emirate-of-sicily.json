@@ -1,0 +1,35 @@
+{
+  "id": "emirate-of-sicily",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "西西里埃米爾國",
+    "en": "Emirate of Sicily"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Islamic Sicily"
+    ]
+  },
+  "wikidata": "Q118780154",
+  "time": {
+    "start": 831,
+    "end": 1091
+  },
+  "summary": {
+    "zh": "[[aghlabid-emirate|阿格拉布王朝]]827年起進攻西西里，831年攻下巴勒摩，逐步建立穆斯林統治，10世紀中葉起由卡爾布家族世襲。11世紀分裂，1061至1091年間被諾曼人征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8fa070"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "s1300",
+  "year": 1300,
+  "from": 1291,
+  "to": 1308,
+  "source": "hb:world_1300@4b5039e5",
+  "caption": {
+    "zh": "1300年：蒙古諸汗國雄踞東方，[[golden-horde|金帳汗國]]向羅斯諸公國徵收貢賦",
+    "en": "1300: Mongol khanates dominate the east; the Golden Horde levies tribute on the Rus'"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游把羅斯諸公國誤標為一個巨大的「梁贊」，本快照暫以文化區標示；希臘本土的拉丁諸國未從[[byzantine-empire|拜占庭]]拆出；新興的鄂圖曼侯國尚未畫出。神聖羅馬帝國內部諸邦未細分。本快照代表1291年阿卡陷落至1308年前後羅姆蘇丹國終結之間。"
+  }
+}

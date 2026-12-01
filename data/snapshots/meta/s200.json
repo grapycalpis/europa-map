@@ -1,0 +1,15 @@
+{
+  "id": "s200",
+  "year": 200,
+  "from": 198,
+  "to": 224,
+  "source": "hb:world_200@4b5039e5",
+  "caption": {
+    "zh": "200年：塞維魯王朝的[[roman-empire|羅馬帝國]]剛從[[parthian-empire|帕提亞]]手中奪下北美索不達米亞。",
+    "en": "AD 200: Severan Rome has just taken northern Mesopotamia from Parthia."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從塞維魯攻陷泰西封、設美索不達米亞行省（198年）到帕提亞滅亡（224年）。已知限制：上游把日耳曼尼亞、斯堪地那維亞與東歐草原合成一大塊無名區，無法標示，只顯示為陸地。",
+    "en": "Schematic approximation, not surveyed boundaries. Germania, Scandinavia and the steppe form one unnamed upstream block and are left blank."
+  }
+}

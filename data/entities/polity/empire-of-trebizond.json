@@ -1,0 +1,38 @@
+{
+  "id": "empire-of-trebizond",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "特拉布宗帝國",
+    "en": "Empire of Trebizond"
+  },
+  "aliases": {
+    "zh": [
+      "特拉比松帝國"
+    ],
+    "en": [
+      "Trebizond",
+      "Trapezuntine Empire"
+    ]
+  },
+  "wikidata": "Q178913",
+  "time": {
+    "start": 1204,
+    "end": 1461
+  },
+  "summary": {
+    "zh": "1204年科穆寧家族後裔趁[[byzantine-empire|拜占庭]]危局在黑海南岸建立的希臘國家，憑藉東西貿易延續兩個半世紀，1461年被[[ottoman-empire|鄂圖曼帝國]]征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a08a6f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

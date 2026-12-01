@@ -1,0 +1,12 @@
+{
+  "id": "bourbon-restoration",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "波旁復辟王朝", "en": "Bourbon Restoration", "orig": [{ "lang": "fr", "text": "Royaume de France (Restauration)" }] },
+  "aliases": { "zh": ["法蘭西王國（復辟）", "復辟王朝"], "en": ["Kingdom of France (1814–1830)"] },
+  "wikidata": "Q207162",
+  "time": { "start": 1814, "end": 1830 },
+  "summary": { "zh": "拿破崙帝國崩潰後，波旁家族於1814年重返法國王位，1815年百日王朝一度中斷；以憲章實行有限的君主立憲，1830年七月革命後由七月王朝取代。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#6a88b2" },
+  "provenance": { "authored_by": "historian-modern" }
+}

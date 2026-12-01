@@ -1,0 +1,14 @@
+{
+  "id": "s500",
+  "year": 500,
+  "from": 493,
+  "to": 507,
+  "source": "hb:world_500@4b5039e5",
+  "caption": {
+    "zh": "500年：[[ostrogothic-kingdom|東哥德王國]]統治義大利，西方由日耳曼諸王國瓜分",
+    "en": "500: the Ostrogoths rule Italy; the West is divided among Germanic kingdoms"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游把西西里畫入[[vandal-kingdom|汪達爾王國]]，實際上當時屬[[ostrogothic-kingdom|東哥德王國]]；不列顛、愛爾蘭與北歐僅以族群文化區標示。本快照代表493年東哥德王國建立至507年武耶戰役法蘭克人奪取亞奎丹之間。"
+  }
+}

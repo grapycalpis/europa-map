@@ -1,0 +1,40 @@
+{
+  "id": "kingdom-of-naples",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "拿坡里王國",
+    "en": "Kingdom of Naples"
+  },
+  "aliases": {
+    "zh": [
+      "那不勒斯王國"
+    ],
+    "en": [
+      "Naples",
+      "Regno di Napoli"
+    ]
+  },
+  "wikidata": "Q173065",
+  "time": {
+    "start": 1282,
+    "end": 1816
+  },
+  "summary": {
+    "zh": "西西里晚禱事件後，安茹王室保有的義大利南部大陸領土，正式國號仍為西西里王國，以拿坡里為都。1442年被[[crown-of-aragon|亞拉岡]]國王阿方索五世征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-sicily"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a48660"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

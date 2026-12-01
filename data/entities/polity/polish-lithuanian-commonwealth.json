@@ -1,0 +1,21 @@
+{
+  "id": "polish-lithuanian-commonwealth",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "波蘭立陶宛聯邦", "en": "Polish–Lithuanian Commonwealth", "orig": [{ "lang": "pl", "text": "Rzeczpospolita Obojga Narodów" }] },
+  "aliases": { "zh": ["兩國聯邦", "波蘭立陶宛共和國"], "en": ["Commonwealth of the Two Nations", "Rzeczpospolita"] },
+  "wikidata": "Q172107",
+  "time": { "start": 1569, "end": 1795 },
+  "summary": {
+    "zh": "1569年[[kingdom-of-poland|波蘭王國]]與立陶宛大公國依盧布林聯合結為一國，由選舉產生的國王與貴族議會共治；18世紀後期遭[[kingdom-of-prussia|普魯士]]、[[russian-empire|俄國]]與奧地利三次瓜分，1795年亡國。",
+    "en": "Union of the Kingdom of Poland and the Grand Duchy of Lithuania created at Lublin in 1569, with an elective monarchy; partitioned out of existence by 1795."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["kingdom-of-poland"],
+    "successors": [],
+    "parent": null,
+    "tint": "#b47a8c"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

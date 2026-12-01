@@ -1,0 +1,12 @@
+{
+  "id": "helvetic-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "赫爾維蒂共和國", "en": "Helvetic Republic", "orig": [{ "lang": "de", "text": "Helvetische Republik" }, { "lang": "fr", "text": "République helvétique" }] },
+  "aliases": { "zh": ["海爾維第共和國"], "en": [] },
+  "wikidata": "Q206696",
+  "time": { "start": 1798, "end": 1803 },
+  "summary": { "zh": "1798年法國入侵瑞士後建立的中央集權共和國，取代[[old-swiss-confederacy|舊瑞士邦聯]]，為[[french-first-republic|法蘭西共和國]]的附庸；政局動盪，1803年依《調停法》恢復邦聯體制。", "en": "" },
+  "detail": { "predecessors": ["old-swiss-confederacy"], "successors": ["swiss-confederation-1815-1848"], "tint": "#b4615c" },
+  "provenance": { "authored_by": "historian-modern" }
+}

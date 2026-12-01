@@ -1,0 +1,12 @@
+{
+  "id": "principality-of-lippe",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "利珀侯國", "en": "Principality of Lippe", "orig": [{ "lang": "de", "text": "Fürstentum Lippe" }] },
+  "aliases": { "zh": ["利珀－德特莫爾德"], "en": ["Lippe-Detmold"] },
+  "wikidata": "Q14551680",
+  "time": { "start": 1789, "end": 1918 },
+  "summary": { "zh": "利珀伯國於1789年升格為侯國，位於條頓堡森林一帶，首都德特莫爾德；先後為萊茵邦聯、[[german-confederation|日耳曼邦聯]]與[[german-empire|德意志帝國]]成員。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "parent": "german-confederation", "tint": "#8a9a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-the-two-sicilies",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "兩西西里王國", "en": "Kingdom of the Two Sicilies", "orig": [{ "lang": "it", "text": "Regno delle Due Sicilie" }] },
+  "aliases": { "zh": [], "en": ["Two Sicilies"] },
+  "wikidata": "Q180393",
+  "time": { "start": 1816, "end": 1861 },
+  "summary": { "zh": "1816年波旁王室將[[kingdom-of-naples|拿坡里王國]]與西西里王國正式合併而成，為義大利半島最大的邦國，首都拿坡里；1860年千人遠征後瓦解，1861年併入[[kingdom-of-italy|義大利王國]]。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-naples"], "successors": ["kingdom-of-italy"], "tint": "#b5866a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

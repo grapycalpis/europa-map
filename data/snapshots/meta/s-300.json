@@ -1,0 +1,15 @@
+{
+  "id": "s-300",
+  "year": -300,
+  "from": -306,
+  "to": -301,
+  "source": "hb:world_bc300@4b5039e5",
+  "caption": {
+    "zh": "繼業者稱王：[[antigonid-kingdom|安提柯]]、[[seleucid-empire|塞琉古]]、[[ptolemaic-kingdom|托勒密]]、[[kingdom-of-lysimachus|利西馬科斯]]與卡山德的[[kingdom-of-macedonia|馬其頓]]瓜分亞歷山大的遺產。",
+    "en": "The Diadochi as kings: Antigonus, Seleucus, Ptolemy, Lysimachus and Cassander divide Alexander's legacy."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。上游雖標為前300年，但幾何呈現的是伊普蘇斯會戰（前301年）之前的局面：獨眼安提柯一世仍據有小亞細亞與敘利亞。因此適用期訂為繼業者紛紛稱王的前306年到伊普蘇斯會戰的前301年，快照年份本身落在適用期之外。已知限制：上游未標示伊比利半島、高盧、中歐與東歐草原的族群；迦太基在伊比利半島南部的範圍畫得偏大；[[kingdom-of-cappadocia|卡帕多細亞]]在此時是否已脫離安提柯控制仍有疑問。",
+    "en": "Schematic approximation, not surveyed boundaries. The upstream geometry reflects the situation before Ipsus (301 BC), so the snapshot applies to 306–302 BC."
+  }
+}

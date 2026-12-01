@@ -1,0 +1,20 @@
+{
+  "id": "principality-of-waldeck",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "瓦爾德克侯國", "en": "Principality of Waldeck", "orig": [{ "lang": "de", "text": "Fürstentum Waldeck" }] },
+  "aliases": { "zh": ["瓦爾德克－皮爾蒙特"], "en": ["Waldeck-Pyrmont", "Principality of Waldeck and Pyrmont"] },
+  "wikidata": "Q165763",
+  "time": { "start": 1712, "end": 1918 },
+  "summary": {
+    "zh": "黑森北部的瓦爾德克伯爵於1712年升為帝國侯爵，領地包括瓦爾德克本部與皮爾蒙特，以阿羅爾森為居城；為[[holy-roman-empire|神聖羅馬帝國]]成員，1918年廢除君主。",
+    "en": "North Hessian county raised to a principality in 1712, comprising Waldeck and Pyrmont, with its residence at Arolsen; monarchy abolished in 1918."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "tint": "#8aa08f"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

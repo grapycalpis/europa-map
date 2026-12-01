@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-iraq",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "伊拉克王國", "en": "Kingdom of Iraq", "orig": [{ "lang": "ar", "text": "المملكة العراقية" }] },
+  "aliases": { "zh": [], "en": ["Hashemite Kingdom of Iraq"] },
+  "wikidata": "Q149805",
+  "time": { "start": 1932, "end": 1958 },
+  "summary": { "zh": "1932年結束[[mandatory-iraq|英國託管]]而獨立，由哈希姆家族統治，英國仍保有軍事基地與影響力；1958年7月革命推翻君主制，成立[[iraq|伊拉克]]共和國。", "en": "" },
+  "detail": { "predecessors": ["mandatory-iraq"], "successors": ["iraq"], "tint": "#b08a5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "s1715",
+  "year": 1715,
+  "from": 1714,
+  "to": 1720,
+  "source": "hb:world_1715@4b5039e5",
+  "caption": {
+    "zh": "1715年：西班牙王位繼承戰爭結束，[[habsburg-monarchy|哈布斯堡]]取得尼德蘭南部與義大利領地，大北方戰爭仍在進行",
+    "en": "1715: after the War of the Spanish Succession; the Great Northern War continues"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1714年拉施塔特和約為始，適用到1720年薩伏依以西西里換取薩丁尼亞為止。已知限制：上游仍畫出大北方戰爭前的[[kingdom-of-sweden|瑞典]]帝國，實際上利沃尼亞、愛沙尼亞與芬蘭已被俄軍占領；[[holy-roman-empire|神聖羅馬帝國]]只分出少數成員，其餘未細分，且「Lübeck」塊錯標而改作帝國；克里米亞汗國未從鄂圖曼分出；巴納特被提前畫入哈布斯堡；科西嘉被提前畫給法國。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: Sweden shown with its pre-war Baltic provinces; most HRE members not subdivided; Crimea not separated from the Ottoman Empire."
+  }
+}

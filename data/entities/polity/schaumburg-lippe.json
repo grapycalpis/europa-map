@@ -1,0 +1,20 @@
+{
+  "id": "schaumburg-lippe",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "紹姆堡－利珀", "en": "Schaumburg-Lippe", "orig": [{ "lang": "de", "text": "Schaumburg-Lippe" }] },
+  "aliases": { "zh": ["紹姆堡－利珀伯國", "紹姆堡－利珀侯國"], "en": ["County of Schaumburg-Lippe", "Principality of Schaumburg-Lippe"] },
+  "wikidata": "Q310650",
+  "time": { "start": 1647, "end": 1918 },
+  "summary": {
+    "zh": "1640年紹姆堡伯爵家絕嗣，1647年領地遭瓜分，利珀家族一支分得其中一部，以比克堡為居城；為[[holy-roman-empire|神聖羅馬帝國]]的小伯國，1807年升為侯國，1918年廢除君主。",
+    "en": "Small county formed in 1647 from part of the partitioned County of Schaumburg, ruled by a Lippe line from Bückeburg; a principality from 1807."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "tint": "#a07a6a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

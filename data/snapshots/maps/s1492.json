@@ -1,0 +1,476 @@
+{
+  "snapshot": "s1492",
+  "source": "hb:world_1492@4b5039e5",
+  "groups": {
+    "italian-states": {
+      "zh": "義大利諸邦",
+      "en": "Italian states"
+    }
+  },
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#0": {
+      "polity": null,
+      "kind": "unclaimed",
+      "fix_note": "上游無名的撒哈拉大塊，延伸到摩洛哥南部（含馬拉喀什一帶，當時為欣塔塔家族割據）；以無主地呈現"
+    },
+    "#14": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "因紐特人（圖勒文化）",
+        "en": "Inuit (Thule culture)"
+      },
+      "fix_note": "上游無名的格陵蘭；挪威人聚落約於15世紀中葉消失，此時島上居民為因紐特人"
+    },
+    "#39": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "group": "italian-states",
+      "fix_note": "上游無名的克里特島；1211–1669年為威尼斯領地（干地亞）"
+    },
+    "#41": {
+      "polity": "kalmar-union",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游無名的哥得蘭島；1487年起由丹麥國王直接控制"
+    },
+    "#58": {
+      "polity": "kalmar-union",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游無名的法略島（Fårö，哥得蘭北端），同哥得蘭"
+    },
+    "#44": {
+      "polity": "kalmar-union",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游無名的法羅群島；屬挪威王室"
+    },
+    "#42": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的外赫布里底群島；當時屬群島領主（蘇格蘭封臣，1493年被沒收）"
+    },
+    "#51": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的外赫布里底群島（北尤伊斯特）；同上"
+    },
+    "#53": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的外赫布里底群島（南尤伊斯特）；同上"
+    },
+    "#57": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的外赫布里底群島（本貝丘拉）；同上"
+    },
+    "#48": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的阿倫島，屬蘇格蘭"
+    },
+    "#50": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的艾雷島；當時屬群島領主（蘇格蘭封臣）"
+    },
+    "#52": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的朱拉島；同上"
+    },
+    "#43": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的昔得蘭本島；1469年由挪威抵押給蘇格蘭，1472年併入"
+    },
+    "#54": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的昔得蘭群島（耶爾島）；同上"
+    },
+    "#56": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的昔得蘭群島（安斯特島）；同上"
+    },
+    "#47": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的奧克尼本島；1468年抵押給蘇格蘭，1472年併入"
+    },
+    "#55": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游無名的奧克尼群島（霍伊島）；同上"
+    },
+    "#45": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游無名的安格爾西島（威爾斯），屬英格蘭王室"
+    },
+    "#46": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游無名的曼島；由斯坦利家族自英格蘭國王受封，視為英格蘭王室屬地"
+    },
+    "#49": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游無名的懷特島，屬英格蘭"
+    },
+    "Grand Duchy of Moscow": {
+      "polity": "grand-duchy-of-moscow",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Mamluke Sultanate": {
+      "polity": "mamluk-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "拼寫修正：Mamluke → Mamluk"
+    },
+    "White Horde": {
+      "polity": "nogai-horde",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "時代錯置：白帳汗國在15世紀中葉已解體；此塊位於烏拉爾河一帶，1492年為諾蓋汗國的遊牧範圍（更東為哈薩克汗國，上游未分）"
+    },
+    "Golden Horde": {
+      "polity": "golden-horde",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "1492年金帳汗國僅存殘部「大帳汗國」（1502年滅亡）；上游未把喀山（1438）與阿斯特拉罕（1466）兩汗國分出，無法自行切割幾何"
+    },
+    "Poland-Lithuania": {
+      "polity": "kingdom-of-poland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "1569年盧布林聯合前，波蘭王國與立陶宛大公國是兩個政權，1492–1501年甚至分由揚·奧爾布拉赫特與亞歷山大兄弟統治；上游合為一塊，不捏造分界，暫以波蘭王國標示，需 geodata-engineer 以有出處的 override 分割。另：摩爾達維亞（雅西一帶）也被畫入，實為向波蘭與鄂圖曼雙重稱臣的公國"
+    },
+    "Ottoman Empire": {
+      "polity": "ottoman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Emirate of the White Sheep Turks": {
+      "polity": "aq-qoyunlu",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱修正：通稱白羊王朝（Aq Qoyunlu）。上游把提比里斯（喬治亞的卡特利）也畫入，有誤"
+    },
+    "Holy Roman Empire": {
+      "polity": "holy-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未細分帝國成員；並把米蘭、佛羅倫斯等帝國義大利諸邦、熱那亞的科西嘉、以及屬匈牙利的克羅埃西亞（札格雷布）也畫入帝國"
+    },
+    "Arabs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯半島諸部落",
+        "en": "Arab tribes"
+      },
+      "fix_note": "「Arabs」不是政權；阿拉伯半島中北部為各部落，以淡色文化區呈現"
+    },
+    "Khanate of Sibir": {
+      "polity": "khanate-of-sibir",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Denmark-Norway": {
+      "polity": "kalmar-union",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "時代錯置：「丹麥－挪威」指1523年卡爾馬聯合瓦解後的聯合王國；1492年丹麥、挪威仍在卡爾馬聯合之下（瑞典名義上亦屬聯合，但由攝政斯圖雷實際自主，上游另立一塊，保留）"
+    },
+    "France": {
+      "polity": "kingdom-of-france",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游把尼斯畫入法國；尼斯1388年起屬薩伏依，有誤（幾何未修）"
+    },
+    "Sweden": {
+      "polity": "kingdom-of-sweden",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Imperial Hungary": {
+      "polity": "kingdom-of-hungary",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "時代錯置：「Imperial Hungary」（王室匈牙利）指1526年莫哈赤戰役後由哈布斯堡統治的匈牙利西北部；1492年為雅蓋隆王朝瓦迪斯瓦夫二世統治的完整匈牙利王國"
+    },
+    "Castille": {
+      "polity": "crown-of-castile",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "拼寫修正：Castille → Castile。1492年1月已併入格拉納達，上游正確"
+    },
+    "Crimean Khanate": {
+      "polity": "crimean-khanate",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "ottoman-empire",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Zayyanid Caliphate": {
+      "polity": "kingdom-of-tlemcen",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "名稱修正：齊亞尼德王朝（特萊姆森王國）的君主並未稱哈里發"
+    },
+    "Sámi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Aragón": {
+      "polity": "crown-of-aragon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游把拿坡里王國（巴里、雷焦一帶）併入亞拉岡；1492年拿坡里由亞拉岡王室旁支斐迪南一世（費蘭特）統治，是獨立王國，不屬亞拉岡王冠。西西里與薩丁尼亞屬亞拉岡，正確。需 geodata-engineer 以 override 分出拿坡里"
+    },
+    "Hafsid Caliphate": {
+      "polity": "hafsid-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱修正：哈夫斯王朝君主雖曾自稱哈里發，通稱哈夫斯蘇丹國"
+    },
+    "England": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游把整個愛爾蘭畫入英格蘭；當時為英格蘭國王的「愛爾蘭領主」，實際控制只及都柏林周邊（Pale），其餘為蓋爾諸領主"
+    },
+    "Siberians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西伯利亞諸民族",
+        "en": "Siberian peoples"
+      }
+    },
+    "Ryazan": {
+      "polity": "grand-duchy-of-ryazan",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Wattasid Caliphate": {
+      "polity": "wattasid-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱修正：瓦塔斯王朝君主稱蘇丹，非哈里發"
+    },
+    "Teutonic Knights": {
+      "polity": "state-of-the-teutonic-order",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "此塊同時涵蓋普魯士（1466年第二次托倫和約後為波蘭封臣）與利沃尼亞（利沃尼亞騎士團與諸主教領組成的利沃尼亞邦聯）；上游未分，暫以條頓騎士團國標示"
+    },
+    "Portugal": {
+      "polity": "kingdom-of-portugal",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Scotland": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Georgia": {
+      "polity": "kingdom-of-georgia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "喬治亞王國約於1490年分裂為卡特利、卡赫季、伊梅列季等國；上游仍畫成一塊，執行期會依政權終年畫暗"
+    },
+    "Thule": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "因紐特人（圖勒文化）",
+        "en": "Inuit (Thule culture)"
+      }
+    },
+    "Venice": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "group": "italian-states"
+    },
+    "Papal States": {
+      "polity": "papal-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "group": "italian-states"
+    },
+    "Swiss Confederation": {
+      "polity": "old-swiss-confederacy",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "1499年施瓦本戰爭前名義上仍屬神聖羅馬帝國；上游畫為獨立一塊，保留"
+    },
+    "Oirat Confederation": {
+      "drop": true,
+      "fix_note": "位於畫框東北角邊緣（約東經77度、北緯59度），衛拉特實際在準噶爾一帶，上游位置可疑；裁切後只剩小塊，捨棄"
+    },
+    "Britany": {
+      "polity": "duchy-of-brittany",
+      "level": 0,
+      "relation": "personal-union",
+      "suzerain": "kingdom-of-france",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "拼寫修正：Britany → Brittany。1491年安妮女公爵嫁給查理八世，布列塔尼與法國共主，1532年正式併入"
+    },
+    "Navarre": {
+      "polity": "kingdom-of-navarre",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Pskov": {
+      "polity": "pskov-republic",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Cyprus": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "group": "italian-states",
+      "fix_note": "賽普勒斯王國的最後一位女王凱瑟琳·科納羅於1489年讓位，島嶼歸威尼斯直轄"
+    },
+    "Guanches": {
+      "polity": "crown-of-castile",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "加那利群島1492年大部分已屬卡斯提爾（大加那利島1483年征服），只剩拉帕爾馬（1493）與特內里費（1496）仍由關切人據守；上游整群標為 Guanches，改歸卡斯提爾"
+    }
+  }
+}

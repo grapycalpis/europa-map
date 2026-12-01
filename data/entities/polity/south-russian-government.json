@@ -1,0 +1,12 @@
+{
+  "id": "south-russian-government",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "南俄政府", "en": "South Russian Government", "orig": [{ "lang": "ru", "text": "Правительство Юга России" }] },
+  "aliases": { "zh": ["弗蘭格爾政府", "南俄羅斯"], "en": ["South Russia", "Government of South Russia"] },
+  "wikidata": "Q2802175",
+  "time": { "start": 1920, "end": 1920 },
+  "summary": { "zh": "俄國內戰末期，白軍將領弗蘭格爾於1920年在克里米亞主持的反布爾什維克政府；同年11月紅軍突破彼列科普地峽，白軍撤離克里米亞，政府隨之瓦解。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["russian-sfsr"], "tint": "#8a8a8a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

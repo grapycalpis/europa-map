@@ -1,0 +1,12 @@
+{
+  "id": "german-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德意志帝國", "en": "German Empire", "orig": [{ "lang": "de", "text": "Deutsches Reich" }] },
+  "aliases": { "zh": ["德國", "第二帝國"], "en": ["Imperial Germany", "Second Reich"] },
+  "wikidata": "Q43287",
+  "time": { "start": 1871, "end": 1918 },
+  "summary": { "zh": "1871年普法戰爭勝利後，以[[kingdom-of-prussia|普魯士]]國王為皇帝統一德意志諸邦（奧地利除外）的聯邦帝國；迅速工業化並擴張海軍，第一次世界大戰戰敗後於1918年革命中終結。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-prussia"], "successors": ["weimar-republic"], "tint": "#8a8070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

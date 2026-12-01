@@ -1,0 +1,12 @@
+{
+  "id": "electorate-of-hesse",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "黑森選侯國", "en": "Electorate of Hesse", "orig": [{ "lang": "de", "text": "Kurfürstentum Hessen" }] },
+  "aliases": { "zh": ["黑森－卡塞爾"], "en": ["Hesse-Kassel", "Electoral Hesse"] },
+  "wikidata": "Q529605",
+  "time": { "start": 1803, "end": 1866 },
+  "summary": { "zh": "黑森－卡塞爾方伯國於1803年獲選侯頭銜而成，1807至1813年被併入西發里亞王國，戰後復國並保留此頭銜；為[[german-confederation|日耳曼邦聯]]成員，1866年被[[kingdom-of-prussia|普魯士]]吞併。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["kingdom-of-prussia"], "parent": "german-confederation", "tint": "#9a6a7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

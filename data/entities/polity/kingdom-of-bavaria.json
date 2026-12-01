@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-bavaria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴伐利亞王國", "en": "Kingdom of Bavaria", "orig": [{ "lang": "de", "text": "Königreich Bayern" }] },
+  "aliases": { "zh": ["巴伐利亞"], "en": ["Bavaria"] },
+  "wikidata": "Q154195",
+  "time": { "start": 1806, "end": 1918 },
+  "summary": { "zh": "1806年由選侯國升格為王國，獲得法蘭克尼亞與施瓦本等地；1816年起兼領萊茵河西岸的普法茲，為南德最大的邦，1871年加入[[german-empire|德意志帝國]]，1918年改為共和。", "en": "" },
+  "detail": { "predecessors": ["electorate-of-bavaria"], "successors": [], "parent": "german-confederation", "tint": "#7a95b5" },
+  "provenance": { "authored_by": "historian-modern" }
+}

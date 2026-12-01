@@ -1,0 +1,37 @@
+{
+  "id": "margraviate-of-brandenburg",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "布蘭登堡邊區伯國",
+    "en": "Margraviate of Brandenburg"
+  },
+  "aliases": {
+    "zh": [
+      "布蘭登堡選侯國"
+    ],
+    "en": [
+      "Brandenburg"
+    ]
+  },
+  "wikidata": "Q148499",
+  "time": {
+    "start": 1157,
+    "end": 1806
+  },
+  "summary": {
+    "zh": "1157年大熊阿爾布雷希特取得布蘭登堡，以此為基地向易北河以東的斯拉夫地區擴張。1356年《金璽詔書》確認其選侯地位，1415年起由霍亨索倫家族統治。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#7f8b8f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

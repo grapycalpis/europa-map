@@ -1,0 +1,21 @@
+{
+  "id": "spanish-netherlands",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西屬尼德蘭", "en": "Spanish Netherlands", "orig": [{ "lang": "nl", "text": "Spaanse Nederlanden" }] },
+  "aliases": { "zh": ["西班牙屬尼德蘭", "南尼德蘭"], "en": ["Southern Netherlands"] },
+  "wikidata": "Q622783",
+  "time": { "start": 1556, "end": 1714 },
+  "summary": {
+    "zh": "1556年腓力二世繼承尼德蘭後，由[[kingdom-of-spain|西班牙]]哈布斯堡家族統治的低地諸省；北方七省獨立後範圍約當今比利時與盧森堡，西班牙王位繼承戰爭後轉歸[[austrian-netherlands|奧地利]]。",
+    "en": "The Low Countries provinces ruled by the Spanish Habsburgs from 1556; after the Dutch revolt roughly modern Belgium and Luxembourg, passing to Austria in 1714."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["habsburg-netherlands"],
+    "successors": ["austrian-netherlands"],
+    "parent": null,
+    "tint": "#c98d6b"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

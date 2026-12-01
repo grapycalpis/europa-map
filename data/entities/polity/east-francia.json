@@ -1,0 +1,41 @@
+{
+  "id": "east-francia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "東法蘭克王國",
+    "en": "East Francia"
+  },
+  "aliases": {
+    "zh": [
+      "東法蘭克"
+    ],
+    "en": [
+      "Kingdom of the East Franks"
+    ]
+  },
+  "wikidata": "Q153080",
+  "time": {
+    "start": 843,
+    "end": 962
+  },
+  "summary": {
+    "zh": "843年《凡爾登條約》分給日耳曼人路易的王國，大致為萊茵河以東的德意志地區。911年卡洛林支系絕嗣後改由諸侯推舉國王，962年奧托一世稱帝，成為[[holy-roman-empire|神聖羅馬帝國]]的核心。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "carolingian-empire"
+    ],
+    "successors": [
+      "holy-roman-empire"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#7d93b4"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kingdom-of-england",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "英格蘭王國",
+    "en": "Kingdom of England"
+  },
+  "aliases": {
+    "zh": [
+      "英格蘭"
+    ],
+    "en": [
+      "England"
+    ]
+  },
+  "wikidata": "Q179876",
+  "time": {
+    "start": 927,
+    "end": 1707
+  },
+  "summary": {
+    "zh": "927年[[kingdom-of-wessex|威塞克斯]]的艾塞爾斯坦統一英格蘭而成立。1066年諾曼征服後，王室兼領法國西部領地，與[[kingdom-of-france|法蘭西]]長期爭戰；1707年與蘇格蘭合併為大不列顛王國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-wessex"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b0625e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

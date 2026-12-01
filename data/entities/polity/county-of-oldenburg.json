@@ -1,0 +1,15 @@
+{
+  "id": "county-of-oldenburg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧爾登堡伯國", "en": "County of Oldenburg" },
+  "aliases": { "zh": ["奧爾登堡"], "en": ["Oldenburg"] },
+  "wikidata": "Q170390",
+  "time": { "start": 1101, "end": 1774, "approx": true },
+  "summary": {
+    "zh": "下薩克森西北部的伯國，伯爵家族的克里斯蒂安於1448年繼承丹麥王位，開創奧爾登堡王朝。1667年本地支系絕嗣後由丹麥國王兼領，1773年轉讓給霍爾斯坦－戈托普家族，翌年升為公國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": "holy-roman-empire", "members": [], "tint": "#7c90a0" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

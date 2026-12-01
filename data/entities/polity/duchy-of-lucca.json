@@ -1,0 +1,12 @@
+{
+  "id": "duchy-of-lucca",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "盧卡公國", "en": "Duchy of Lucca", "orig": [{ "lang": "it", "text": "Ducato di Lucca" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q158290",
+  "time": { "start": 1815, "end": 1847 },
+  "summary": { "zh": "維也納會議為補償帕爾馬的波旁家族而設立的小公國；1847年依約併入[[grand-duchy-of-tuscany|托斯卡尼大公國]]，波旁家族則轉回[[duchy-of-parma|帕爾馬]]。", "en": "" },
+  "detail": { "predecessors": ["republic-of-lucca"], "successors": ["grand-duchy-of-tuscany"], "tint": "#9a8a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

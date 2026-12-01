@@ -1,0 +1,12 @@
+{
+  "id": "hungary",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "匈牙利", "en": "Hungary", "orig": [{ "lang": "hu", "text": "Magyarország" }] },
+  "aliases": { "zh": ["匈牙利王國（1920–1946）", "匈牙利人民共和國"], "en": ["Kingdom of Hungary (1920–1946)", "Hungarian People's Republic"] },
+  "wikidata": "Q28",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年[[austria-hungary|奧匈帝國]]瓦解後獨立，1920年《特里亞農條約》喪失超過三分之二領土，兩次大戰間為攝政統治的王國；二戰後成為人民共和國，1956年革命遭蘇軍鎮壓，1989年轉型為民主共和國。", "en": "" },
+  "detail": { "predecessors": ["austria-hungary"], "successors": [], "tint": "#a08a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

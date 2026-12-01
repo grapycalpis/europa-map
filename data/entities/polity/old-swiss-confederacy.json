@@ -1,0 +1,15 @@
+{
+  "id": "old-swiss-confederacy",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "舊瑞士邦聯", "en": "Old Swiss Confederacy" },
+  "aliases": { "zh": ["瑞士邦聯", "舊邦聯"], "en": ["Swiss Confederation", "Eidgenossenschaft"] },
+  "wikidata": "Q435583",
+  "time": { "start": 1291, "end": 1798 },
+  "summary": {
+    "zh": "傳統上以1291年烏里、施維茨與下瓦爾登三邦的盟約為起點，逐步擴大為十三邦的鬆散聯盟，屢次擊敗哈布斯堡與勃艮第的軍隊。1648年正式脫離[[holy-roman-empire|神聖羅馬帝國]]，1798年被[[helvetic-republic|海爾維第共和國]]取代。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["helvetic-republic"], "parent": null, "members": [], "tint": "#b06e6e" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

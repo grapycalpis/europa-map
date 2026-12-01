@@ -1,0 +1,37 @@
+{
+  "id": "icelandic-commonwealth",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "冰島自由邦",
+    "en": "Icelandic Commonwealth"
+  },
+  "aliases": {
+    "zh": [
+      "冰島共和國"
+    ],
+    "en": [
+      "Icelandic Free State"
+    ]
+  },
+  "wikidata": "Q62389",
+  "time": {
+    "start": 930,
+    "end": 1262
+  },
+  "summary": {
+    "zh": "挪威移民定居冰島後，於930年設立全島議會「阿爾庭」，由各地酋長共治而無國王。13世紀內鬥不休，1262年起歸附[[kingdom-of-norway|挪威王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8aa0a8"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

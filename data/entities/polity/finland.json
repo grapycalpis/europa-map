@@ -1,0 +1,12 @@
+{
+  "id": "finland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "芬蘭", "en": "Finland", "orig": [{ "lang": "fi", "text": "Suomi" }, { "lang": "sv", "text": "Finland" }] },
+  "aliases": { "zh": ["芬蘭共和國"], "en": ["Republic of Finland"] },
+  "wikidata": "Q33",
+  "time": { "start": 1917 },
+  "summary": { "zh": "1917年從[[russian-empire|俄羅斯帝國]]獨立，翌年經歷內戰；在冬季戰爭與繼續戰爭中割讓卡累利阿等地予[[soviet-union|蘇聯]]但保住獨立，1995年加入歐盟，2023年加入北約。", "en": "" },
+  "detail": { "predecessors": ["grand-duchy-of-finland"], "successors": [], "tint": "#8fa8c0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

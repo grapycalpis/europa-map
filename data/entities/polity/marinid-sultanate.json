@@ -1,0 +1,39 @@
+{
+  "id": "marinid-sultanate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "馬林王朝",
+    "en": "Marinid Sultanate"
+  },
+  "aliases": {
+    "zh": [
+      "馬林尼德王朝"
+    ],
+    "en": [
+      "Marinids",
+      "Morocco"
+    ]
+  },
+  "wikidata": "Q582861",
+  "time": {
+    "start": 1244,
+    "end": 1465,
+    "approx": true
+  },
+  "summary": {
+    "zh": "扎納塔柏柏人建立的王朝，逐步取代[[almohad-caliphate|穆瓦希德王朝]]，1269年攻下馬拉喀什，以非斯為都。14世紀一度東征至突尼斯，1465年滅亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a58560"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

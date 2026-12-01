@@ -1,0 +1,17 @@
+{
+  "id": "german-confederation",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "日耳曼邦聯", "en": "German Confederation", "orig": [{ "lang": "de", "text": "Deutscher Bund" }] },
+  "aliases": { "zh": ["德意志邦聯"], "en": [] },
+  "wikidata": "Q151624",
+  "time": { "start": 1815, "end": 1866 },
+  "summary": { "zh": "1815年維也納會議為取代[[holy-roman-empire|神聖羅馬帝國]]而設立的德意志諸邦鬆散聯盟，以法蘭克福的邦聯議會為共同機構，由[[austrian-empire|奧地利]]主持；1866年普奧戰爭後解散。", "en": "" },
+  "detail": {
+    "predecessors": ["holy-roman-empire"],
+    "successors": [],
+    "members": ["austrian-empire", "kingdom-of-prussia", "kingdom-of-bavaria", "kingdom-of-saxony", "kingdom-of-hanover", "kingdom-of-wurttemberg", "grand-duchy-of-baden", "electorate-of-hesse", "grand-duchy-of-hesse", "duchy-of-holstein", "grand-duchy-of-luxembourg", "duchy-of-brunswick", "grand-duchy-of-mecklenburg-schwerin", "grand-duchy-of-mecklenburg-strelitz", "duchy-of-nassau", "grand-duchy-of-oldenburg", "ernestine-duchies", "principalities-of-anhalt", "principalities-of-hohenzollern", "principality-of-lippe", "schaumburg-lippe", "principality-of-waldeck", "free-city-of-hamburg", "free-city-of-lubeck", "free-city-of-bremen"],
+    "tint": "#9a8a6a"
+  },
+  "provenance": { "authored_by": "historian-modern" }
+}

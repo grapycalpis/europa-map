@@ -1,0 +1,15 @@
+{
+  "id": "roman-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "羅馬帝國", "en": "Roman Empire", "orig": [{ "lang": "la", "text": "Imperium Romanum" }] },
+  "aliases": { "zh": ["古羅馬帝國"], "en": ["Imperium Romanum"] },
+  "wikidata": "Q2277",
+  "time": { "start": -27, "end": 395 },
+  "summary": {
+    "zh": "前27年奧古斯都建立元首制後的羅馬國家，極盛時環抱整個地中海，北抵不列顛與多瑙河。3世紀經歷危機後由戴克里先改革；395年狄奧多西一世死後由兩子分治，分為[[western-roman-empire|西羅馬帝國]]與[[byzantine-empire|東羅馬帝國]]。",
+    "en": "The Roman state from Augustus (27 BC); divided between the sons of Theodosius I in 395 into western and eastern halves."
+  },
+  "detail": { "predecessors": ["roman-republic"], "successors": ["western-roman-empire", "byzantine-empire"], "parent": null, "members": [], "tint": "#8e3f3a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

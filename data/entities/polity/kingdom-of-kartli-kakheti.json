@@ -1,0 +1,20 @@
+{
+  "id": "kingdom-of-kartli-kakheti",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "卡特利－卡赫季王國", "en": "Kingdom of Kartli-Kakheti", "orig": [{ "lang": "ka", "text": "ქართლ-კახეთის სამეფო" }] },
+  "aliases": { "zh": ["東喬治亞王國"], "en": ["Kartli-Kakheti"] },
+  "wikidata": "Q282475",
+  "time": { "start": 1762, "end": 1801 },
+  "summary": {
+    "zh": "1762年喬治亞東部的卡特利與卡赫季兩王國在埃雷克萊二世治下合而為一，以提比里斯為都；1783年簽訂格奧爾吉耶夫斯克條約成為[[russian-empire|俄羅斯]]保護國，1801年遭俄國吞併。",
+    "en": "Eastern Georgian kingdom united under Erekle II in 1762; a Russian protectorate under the 1783 Treaty of Georgievsk and annexed by Russia in 1801."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#9a7aa8"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

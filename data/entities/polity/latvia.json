@@ -1,0 +1,12 @@
+{
+  "id": "latvia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "拉脫維亞", "en": "Latvia", "orig": [{ "lang": "lv", "text": "Latvija" }] },
+  "aliases": { "zh": ["拉脫維亞共和國"], "en": ["Republic of Latvia"] },
+  "wikidata": "Q211",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年宣布獨立，經獨立戰爭後確立；1940年遭[[soviet-union|蘇聯]]占領併入，1991年恢復獨立，2004年加入歐盟與北約。", "en": "" },
+  "detail": { "predecessors": ["russian-empire"], "successors": [], "tint": "#9a6a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

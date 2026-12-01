@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-mecklenburg-strelitz",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "梅克倫堡－施特雷利茨大公國", "en": "Grand Duchy of Mecklenburg-Strelitz", "orig": [{ "lang": "de", "text": "Großherzogtum Mecklenburg-Strelitz" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q161215",
+  "time": { "start": 1815, "end": 1918 },
+  "summary": { "zh": "梅克倫堡的另一支系，1815年與什未林同時升格為大公國，領土較小且分為兩塊；為[[german-confederation|日耳曼邦聯]]成員，1918年君主制隨德國革命結束。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "parent": "german-confederation", "tint": "#7aa08f" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "duchy-of-brittany",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "布列塔尼公國",
+    "en": "Duchy of Brittany"
+  },
+  "aliases": {
+    "zh": [
+      "布列塔尼"
+    ],
+    "en": [
+      "Brittany"
+    ]
+  },
+  "wikidata": "Q71747",
+  "time": {
+    "start": 939,
+    "end": 1547
+  },
+  "summary": {
+    "zh": "939年驅逐維京人後重建的布列塔尼統治，歷代公爵在法、英兩國之間保持高度自主。1532年與[[kingdom-of-france|法蘭西王國]]合併，1547年後公爵頭銜併入王位。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7f8aa0"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

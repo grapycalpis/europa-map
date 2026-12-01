@@ -1,0 +1,20 @@
+{
+  "id": "principalities-of-anhalt",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "安哈爾特諸侯國", "en": "Principalities of Anhalt" },
+  "aliases": { "zh": ["安哈特諸侯國", "安哈爾特－德紹", "安哈爾特－伯恩堡"], "en": ["Anhalt-Dessau", "Anhalt-Bernburg", "Anhalt-Köthen", "Anhalt-Zerbst"] },
+  "wikidata": null,
+  "time": { "start": 1603, "end": 1863 },
+  "summary": {
+    "zh": "易北河中游的安哈爾特於1603年再度分割為德紹、伯恩堡、克滕、采爾布斯特等支系侯國，同屬阿斯坎尼家族，為[[holy-roman-empire|神聖羅馬帝國]]成員；各支陸續絕嗣合併，1863年重歸一統。",
+    "en": "The Ascanian principalities of Anhalt (Dessau, Bernburg, Köthen, Zerbst) created by the partition of 1603 and reunited in 1863."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "tint": "#9a8f6f"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

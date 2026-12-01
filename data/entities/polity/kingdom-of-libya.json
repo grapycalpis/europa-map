@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-libya",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "利比亞王國", "en": "Kingdom of Libya", "orig": [{ "lang": "ar", "text": "المملكة الليبية" }] },
+  "aliases": { "zh": ["利比亞聯合王國"], "en": ["United Kingdom of Libya"] },
+  "wikidata": "Q31454",
+  "time": { "start": 1951, "end": 1969 },
+  "summary": { "zh": "1951年在聯合國安排下，由的黎波里塔尼亞、昔蘭尼加與費贊組成的聯邦王國獨立；1959年發現石油，1969年軍官政變推翻君主制，改為[[libya|利比亞]]共和國。", "en": "" },
+  "detail": { "predecessors": ["british-military-administration-in-libya", "fezzan-ghadames-military-territory"], "successors": ["libya"], "tint": "#8a9a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

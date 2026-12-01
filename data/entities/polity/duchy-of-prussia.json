@@ -1,0 +1,21 @@
+{
+  "id": "duchy-of-prussia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "普魯士公國", "en": "Duchy of Prussia", "orig": [{ "lang": "de", "text": "Herzogtum Preußen" }] },
+  "aliases": { "zh": ["公爵普魯士"], "en": ["Ducal Prussia"] },
+  "wikidata": "Q153091",
+  "time": { "start": 1525, "end": 1701 },
+  "summary": {
+    "zh": "1525年條頓騎士團大團長阿爾布雷希特改信路德宗，把[[state-of-the-teutonic-order|騎士團國]]世俗化為公國，向[[kingdom-of-poland|波蘭]]國王稱臣；1618年起與布蘭登堡共主，1657年擺脫波蘭宗主權。",
+    "en": "Secularized Teutonic Order state under Polish suzerainty from 1525; ruled with Brandenburg from 1618 and sovereign from 1657."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["state-of-the-teutonic-order"],
+    "successors": ["kingdom-of-prussia"],
+    "parent": null,
+    "tint": "#6b84a0"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

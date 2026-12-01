@@ -1,0 +1,37 @@
+{
+  "id": "angevin-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "安茹帝國",
+    "en": "Angevin Empire"
+  },
+  "aliases": {
+    "zh": [
+      "金雀花帝國"
+    ],
+    "en": [
+      "Plantagenet Empire"
+    ]
+  },
+  "wikidata": "Q538677",
+  "time": {
+    "start": 1154,
+    "end": 1214
+  },
+  "summary": {
+    "zh": "史家對安茹伯爵出身的英王亨利二世及其子所領土地的統稱，涵蓋[[kingdom-of-england|英格蘭]]、諾曼第、安茹與亞奎丹。1204年約翰失去諾曼第，1214年布汶戰役後大部分法國領地歸[[kingdom-of-france|法蘭西]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b36a5a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

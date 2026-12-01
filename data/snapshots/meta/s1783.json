@@ -1,0 +1,15 @@
+{
+  "id": "s1783",
+  "year": 1783,
+  "from": 1783,
+  "to": 1789,
+  "source": "hb:world_1783@4b5039e5",
+  "caption": {
+    "zh": "1783年：[[russian-empire|俄羅斯]]吞併克里米亞，[[polish-lithuanian-commonwealth|波蘭]]已遭第一次瓜分",
+    "en": "1783: Russia annexes Crimea; Poland after the First Partition"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1783年俄國吞併克里米亞為始，適用到1789年法國大革命爆發為止。已知限制：上游對[[holy-roman-empire|神聖羅馬帝國]]的分割粗略且多處錯標（如漢諾威被標成梅克倫堡－施特雷利茨、法蘭克尼亞一帶被標成巴伐利亞、萊茵蘭被畫給普魯士），本快照已改標，但幾何未修；波蘭東界未反映1772年瓜分；缺少科西嘉、薩丁尼亞島與威尼斯的達爾馬提亞；南高加索諸汗國與喬治亞合為一塊。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: upstream HRE subdivision is coarse and mislabeled (relabeled here, geometry unchanged); Corsica, Sardinia and Venetian Dalmatia missing."
+  }
+}

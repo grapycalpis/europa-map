@@ -1,0 +1,36 @@
+{
+  "id": "principality-of-kyiv",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "基輔公國",
+    "en": "Principality of Kyiv"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Principality of Kiev"
+    ]
+  },
+  "wikidata": "Q1483430",
+  "time": {
+    "start": 1132,
+    "end": 1471,
+    "approx": true
+  },
+  "summary": {
+    "zh": "[[kievan-rus|基輔羅斯]]分裂後以基輔城為中心的公國，雖保有名義上的首席地位，卻成為各支王公爭奪的目標。1240年遭蒙古摧毀，14世紀後期歸[[grand-duchy-of-lithuania|立陶宛大公國]]，1471年改為行省。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a6805e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

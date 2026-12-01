@@ -1,0 +1,21 @@
+{
+  "id": "tsardom-of-russia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "俄羅斯沙皇國", "en": "Tsardom of Russia", "orig": [{ "lang": "ru", "text": "Русское царство" }] },
+  "aliases": { "zh": ["莫斯科沙皇國", "沙俄"], "en": ["Tsardom of Muscovy", "Muscovy"] },
+  "wikidata": "Q186096",
+  "time": { "start": 1547, "end": 1721 },
+  "summary": {
+    "zh": "1547年伊凡四世加冕為沙皇，[[grand-duchy-of-moscow|莫斯科大公國]]遂改稱沙皇國；其後併吞喀山與阿斯特拉罕、向西伯利亞擴張，1721年彼得一世改稱[[russian-empire|俄羅斯帝國]]。",
+    "en": "Russian state from Ivan IV's coronation as tsar in 1547 until Peter I proclaimed the Russian Empire in 1721."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["grand-duchy-of-moscow"],
+    "successors": ["russian-empire"],
+    "parent": null,
+    "tint": "#7a9a6a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

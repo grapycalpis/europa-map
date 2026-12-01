@@ -1,0 +1,8 @@
+{
+  "entity": "turkish-republic-of-northern-cyprus",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "fulltext", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://documents.un.org/api/symbol/access?s=S/RES/541(1983)&l=en&t=pdf",
+      "note": "聯合國原文（安理會1983年決議彙編掃描本）載明第541號決議於1983年11月18日第2500次會議通過，執行段第2段認定前段所述的土裔賽普勒斯當局宣告在法律上無效並要求撤回，摘錄與原文及證據頁 Wikisource 均相符，支持主張。" }
+  ]
+}

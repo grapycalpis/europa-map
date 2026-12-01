@@ -1,0 +1,40 @@
+{
+  "id": "almohad-caliphate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "穆瓦希德王朝",
+    "en": "Almohad Caliphate"
+  },
+  "aliases": {
+    "zh": [
+      "阿爾摩哈德王朝",
+      "穆瓦希德哈里發國"
+    ],
+    "en": [
+      "Almohads"
+    ]
+  },
+  "wikidata": "Q199688",
+  "time": {
+    "start": 1121,
+    "end": 1269
+  },
+  "summary": {
+    "zh": "伊本·圖馬特在亞特拉斯山區發起的宗教運動，其繼承人阿布杜勒穆敏自稱哈里發，1147年攻下馬拉喀什，取代[[almoravid-empire|穆拉比特王朝]]。1212年在納瓦斯德托洛薩慘敗，1269年滅亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "almoravid-empire"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8d9a66"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

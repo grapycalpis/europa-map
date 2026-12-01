@@ -1,0 +1,12 @@
+{
+  "id": "austrian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧地利帝國", "en": "Austrian Empire", "orig": [{ "lang": "de", "text": "Kaisertum Österreich" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q131964",
+  "time": { "start": 1804, "end": 1867 },
+  "summary": { "zh": "1804年哈布斯堡君主為因應拿破崙稱帝而建立的帝國，統轄奧地利、波希米亞、匈牙利與北義大利等地，主導[[german-confederation|日耳曼邦聯]]；1867年與匈牙利妥協，改組為[[austria-hungary|奧匈帝國]]。", "en": "" },
+  "detail": { "predecessors": ["habsburg-monarchy"], "successors": ["austria-hungary"], "tint": "#c2a14e" },
+  "provenance": { "authored_by": "historian-modern" }
+}

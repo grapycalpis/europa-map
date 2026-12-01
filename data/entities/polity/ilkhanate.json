@@ -1,0 +1,38 @@
+{
+  "id": "ilkhanate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "伊兒汗國",
+    "en": "Ilkhanate"
+  },
+  "aliases": {
+    "zh": [
+      "伊利汗國"
+    ],
+    "en": [
+      "Il-Khanate",
+      "Ilkhanids"
+    ]
+  },
+  "wikidata": "Q178084",
+  "time": {
+    "start": 1256,
+    "end": 1335
+  },
+  "summary": {
+    "zh": "成吉思汗之孫旭烈兀西征後在伊朗建立的蒙古汗國，1258年攻陷巴格達，終結[[abbasid-caliphate|阿拔斯哈里發國]]。1295年合贊汗改宗伊斯蘭，1335年阿布·賽義德死後分裂。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7d8f6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

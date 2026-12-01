@@ -1,0 +1,16 @@
+{
+  "id": "georgia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "喬治亞", "en": "Georgia", "orig": [{ "lang": "ka", "text": "საქართველო" }] },
+  "aliases": { "zh": ["格魯吉亞"], "en": ["Sakartvelo"] },
+  "wikidata": "Q230",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年獨立後，阿布哈茲與南奧塞提亞相繼脫離其實際控制；2008年俄喬戰爭後俄羅斯承認兩地「獨立」，聯合國大會決議則仍以「喬治亞阿布哈茲」等稱呼兩地。", "en": "" },
+  "detail": { "predecessors": ["democratic-republic-of-georgia"], "successors": [], "tint": "#9a6a5a" },
+  "sources": [
+    { "id": "s1", "work": "un-ga-res-78-283", "loc": "title (adopted 4 June 2024)", "claim": "聯合國大會決議以「喬治亞阿布哈茲」與「喬治亞茨欣瓦利地區／南奧塞提亞」稱呼兩地",
+      "evidence": { "url": "https://documents.un.org/api/symbol/access?s=A/RES/78/283&l=en&t=pdf", "quote": "Status of internally displaced persons and refugees from Abkhazia, Georgia, and the Tskhinvali region/South Ossetia, Georgia" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

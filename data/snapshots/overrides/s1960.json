@@ -1,0 +1,8 @@
+{
+  "snapshot": "s1960",
+  "note": "上游把約旦河西岸與加薩走廊畫進以色列。改依 Natural Earth ne_10m_admin_0_disputed_areas 的幾何，切出成獨立 feature；東耶路撒冷併入約旦河西岸。兩者由 historian 對應。",
+  "cut": [
+    { "source": "ne-disputed", "name": ["West Bank", "East Jerusalem"], "as": "West Bank", "from": ["Israel"] },
+    { "source": "ne-disputed", "name": "Gaza", "from": ["Israel"] }
+  ]
+}

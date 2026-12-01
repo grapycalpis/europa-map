@@ -1,0 +1,15 @@
+{
+  "id": "herodian-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "希律王國", "en": "Herodian Kingdom" },
+  "aliases": { "zh": ["希律王朝", "猶太王國", "猶地亞"], "en": ["Herodian Kingdom of Judea", "Judea", "Herodian tetrarchy"] },
+  "wikidata": "Q16000109",
+  "time": { "start": -37, "end": 44 },
+  "summary": {
+    "zh": "希律王在[[roman-republic|羅馬]]支持下於前37年攻取耶路撒冷後統治的猶太附庸王國。前4年希律死後，王國分給三個兒子分治，猶太本部於6年改由[[roman-empire|羅馬]]直轄；41–44年希律・亞基帕一世一度重新統一。",
+    "en": "Roman client kingdom of Herod the Great from 37 BC; divided among his sons after 4 BC and briefly reunited under Agrippa I (41–44)."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#a08f5f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

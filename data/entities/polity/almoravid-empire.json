@@ -1,0 +1,41 @@
+{
+  "id": "almoravid-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "穆拉比特王朝",
+    "en": "Almoravid dynasty"
+  },
+  "aliases": {
+    "zh": [
+      "阿爾摩拉維德王朝"
+    ],
+    "en": [
+      "Almoravids",
+      "Almoravid Empire"
+    ]
+  },
+  "wikidata": "Q75613",
+  "time": {
+    "start": 1040,
+    "end": 1147,
+    "approx": true
+  },
+  "summary": {
+    "zh": "撒哈拉桑哈賈柏柏人的宗教運動發展成的王朝，約1070年營建馬拉喀什。1086年應安達魯斯諸小國之請渡海，擊敗[[kingdom-of-castile|卡斯提爾]]，隨後統治安達魯斯；1147年被[[almohad-caliphate|穆瓦希德王朝]]所滅。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "almohad-caliphate"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#a38d64"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

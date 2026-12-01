@@ -1,0 +1,39 @@
+{
+  "id": "republic-of-genoa",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "熱那亞共和國",
+    "en": "Republic of Genoa"
+  },
+  "aliases": {
+    "zh": [
+      "熱那亞"
+    ],
+    "en": [
+      "Genoa",
+      "Repubblica di Genova"
+    ]
+  },
+  "wikidata": "Q174306",
+  "time": {
+    "start": 1099,
+    "end": 1797,
+    "approx": true
+  },
+  "summary": {
+    "zh": "11世紀末熱那亞市民組成公社，發展為與[[republic-of-venice|威尼斯]]、[[republic-of-pisa|比薩]]爭雄的海上共和國。1284年梅洛里亞海戰擊敗比薩後掌控科西嘉，並在黑海設立商站；1797年被法國改制。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6d87a3"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

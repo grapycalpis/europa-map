@@ -1,0 +1,12 @@
+{
+  "id": "french-fifth-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法蘭西第五共和國", "en": "French Fifth Republic", "orig": [{ "lang": "fr", "text": "Cinquième République" }] },
+  "aliases": { "zh": ["法國", "法蘭西共和國"], "en": ["France", "French Republic"] },
+  "wikidata": "Q200686",
+  "time": { "start": 1958 },
+  "summary": { "zh": "1958年阿爾及利亞危機中制定新憲法而成立，強化總統權力；1962年承認[[algeria|阿爾及利亞]]獨立，為歐洲聯盟的創始核心國家。", "en": "" },
+  "detail": { "predecessors": ["provisional-government-of-the-french-republic"], "successors": [], "tint": "#57789f" },
+  "provenance": { "authored_by": "historian-modern" }
+}

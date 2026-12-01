@@ -1,0 +1,12 @@
+{
+  "id": "free-city-of-krakow",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "克拉科夫自由市", "en": "Free City of Kraków", "orig": [{ "lang": "pl", "text": "Wolne Miasto Kraków" }] },
+  "aliases": { "zh": ["克拉科夫共和國"], "en": ["Republic of Kraków"] },
+  "wikidata": "Q501303",
+  "time": { "start": 1815, "end": 1846 },
+  "summary": { "zh": "維也納會議設立的城市共和國，由俄、普、奧三國共同保護；1846年克拉科夫起義失敗後被[[austrian-empire|奧地利帝國]]吞併。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["austrian-empire"], "tint": "#a06a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "emirate-of-jabal-shammar",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "沙馬爾山酋長國", "en": "Emirate of Jabal Shammar", "orig": [{ "lang": "ar", "text": "إمارة جبل شمر" }] },
+  "aliases": { "zh": ["拉希德酋長國", "傑貝勒舍麥爾酋長國"], "en": ["Rashidi Emirate", "Emirate of Ha'il"] },
+  "wikidata": "Q5362837",
+  "time": { "start": 1836, "end": 1921 },
+  "summary": { "zh": "拉希德家族以哈伊勒為中心建立的阿拉伯半島北部酋長國，19世紀末一度壓倒沙烏地家族、控制內志；1921年被[[emirate-of-nejd-and-hasa|內志的沙烏地政權]]征服。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["emirate-of-nejd-and-hasa"], "tint": "#b89a70" },
+  "provenance": { "authored_by": "historian-modern" }
+}

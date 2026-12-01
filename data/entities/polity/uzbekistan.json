@@ -1,0 +1,12 @@
+{
+  "id": "uzbekistan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "烏茲別克", "en": "Uzbekistan", "orig": [{ "lang": "uz", "text": "Oʻzbekiston" }] },
+  "aliases": { "zh": ["烏茲別克共和國", "烏茲別克斯坦"], "en": ["Republic of Uzbekistan"] },
+  "wikidata": "Q265",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體時獨立的中亞國家；本地圖畫框內只含其西部的卡拉卡爾帕克斯坦一帶。", "en": "" },
+  "detail": { "predecessors": ["soviet-union"], "successors": [], "tint": "#6aa08a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

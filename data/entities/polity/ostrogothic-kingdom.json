@@ -1,0 +1,37 @@
+{
+  "id": "ostrogothic-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "東哥德王國",
+    "en": "Ostrogothic Kingdom"
+  },
+  "aliases": {
+    "zh": [
+      "東哥德"
+    ],
+    "en": [
+      "Kingdom of the Ostrogoths"
+    ]
+  },
+  "wikidata": "Q583038",
+  "time": {
+    "start": 493,
+    "end": 553
+  },
+  "summary": {
+    "zh": "東哥德人在狄奧多里克率領下取代奧多亞塞，以拉溫納為中心統治義大利，名義上尊奉[[byzantine-empire|東羅馬皇帝]]。查士丁尼發動哥德戰爭後，王國於553年前後滅亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b08d57"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

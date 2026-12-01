@@ -1,0 +1,15 @@
+{
+  "id": "prince-bishopric-of-sion",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "錫永主教領", "en": "Prince-Bishopric of Sion" },
+  "aliases": { "zh": ["錫永采邑主教國"], "en": ["Bishopric of Sion", "Valais"] },
+  "wikidata": "Q2498804",
+  "time": { "start": 999, "end": 1628, "approx": true },
+  "summary": {
+    "zh": "999年勃艮第國王魯道夫三世把瓦萊的伯爵權授予錫永主教，形成隆河上游的教會領地。15世紀起當地各區逐步奪取主教的世俗權力，17世紀前期主教放棄世俗統治，瓦萊成為七區共和國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#8c9a8c" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

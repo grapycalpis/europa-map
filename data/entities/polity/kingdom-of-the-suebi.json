@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-the-suebi",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "蘇維匯王國", "en": "Kingdom of the Suebi" },
+  "aliases": { "zh": ["蘇維匯人", "加利西亞王國（蘇維匯）"], "en": ["Suebic Kingdom", "Kingdom of Galicia", "Suebi"] },
+  "wikidata": "Q1048918",
+  "time": { "start": 409, "end": 585 },
+  "summary": {
+    "zh": "蘇維匯人於409年隨汪達爾人、阿蘭人進入伊比利半島，在西北部的加利西亞建國，以布拉卡拉（今布拉加）為中心。5世紀中葉一度向南擴張，後被西哥德人擊退；585年被[[visigothic-kingdom|西哥德王國]]併吞。",
+    "en": "Kingdom of the Suebi in Gallaecia (north-west Iberia) from 409, centred on Bracara; annexed by the Visigoths in 585."
+  },
+  "detail": { "predecessors": ["western-roman-empire"], "successors": ["visigothic-kingdom"], "parent": null, "members": [], "tint": "#7a9a7f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

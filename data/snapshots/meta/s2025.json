@@ -1,0 +1,15 @@
+{
+  "id": "s2025",
+  "year": 2025,
+  "from": 2008,
+  "to": 2027,
+  "source": "naturalearth:ne_10m_admin_0_countries@5.1.1",
+  "caption": {
+    "zh": "現今：[[kosovo|科索沃]]宣布獨立後的歐洲與地中海世界",
+    "en": "Today: Europe and the Mediterranean world since Kosovo's declaration of independence"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以Natural Earth行政區界為底，代表2008年[[kosovo|科索沃]]宣布獨立以來的國界。爭議地區依國際普遍承認的邊界處理並以中性措辭標示：科索沃、[[turkish-republic-of-northern-cyprus|北賽普勒斯]]、[[western-sahara|西撒哈拉]]標為爭議地區；[[state-of-palestine|巴勒斯坦]]（約旦河西岸與加薩走廊）、克里米亞（屬[[ukraine|烏克蘭]]，2014年被[[russia|俄羅斯]]兼併）、戈蘭高地（屬[[syria|敘利亞]]，以色列占領）標為被占領地區，均不以占領國色相呈現；外涅斯特里亞、阿布哈茲、南奧塞提亞不受所屬國政府實際控制，但併在[[moldova|摩爾多瓦]]與[[georgia|喬治亞]]境內。已知限制：克里米亞、戈蘭高地、加薩走廊與摩洛哥控制的西撒哈拉係依Natural Earth爭議地區圖層另行切出；2022年起俄軍占領的烏克蘭東南部地區未另行標示。",
+    "en": "Approximate, not surveyed boundaries. Based on Natural Earth; disputed areas are cut from its breakaway/disputed areas layer and labeled neutrally following internationally recognized borders (Crimea, the Golan Heights and Palestine as occupied)."
+  }
+}

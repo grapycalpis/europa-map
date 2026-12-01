@@ -1,0 +1,20 @@
+{
+  "id": "emirate-of-diriyah",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德拉伊耶酋長國", "en": "Emirate of Diriyah", "orig": [{ "lang": "ar", "text": "إمارة الدرعية" }] },
+  "aliases": { "zh": ["第一沙烏地國", "迪里耶酋長國"], "en": ["First Saudi State"] },
+  "wikidata": "Q146871",
+  "time": { "start": 1727, "end": 1818 },
+  "summary": {
+    "zh": "紹德家族在內志的德拉伊耶建立的政權，1744年與宗教改革者穆罕默德·伊本·阿布杜·瓦哈布結盟後擴張到阿拉伯半島大部；1818年為鄂圖曼的埃及軍所滅。",
+    "en": "The first Saudi state, centred on Diriyah in Nejd; allied with Muhammad ibn Abd al-Wahhab from 1744 and destroyed by Ottoman-Egyptian forces in 1818."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#c4ae8a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

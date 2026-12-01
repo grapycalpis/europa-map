@@ -1,0 +1,12 @@
+{
+  "id": "qajar-iran",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "卡加王朝", "en": "Qajar Iran", "orig": [{ "lang": "fa", "text": "دولت علیه ایران" }] },
+  "aliases": { "zh": ["卡扎爾王朝", "波斯"], "en": ["Persia", "Sublime State of Iran"] },
+  "wikidata": "Q63158027",
+  "time": { "start": 1789, "end": 1925 },
+  "summary": { "zh": "突厥裔卡加部族建立的伊朗王朝，以德黑蘭為首都；19世紀兩次對俄戰爭失利，將南高加索領土割讓給[[russian-empire|俄羅斯帝國]]，1906年起實行憲政，1925年被[[pahlavi-iran|巴勒維王朝]]取代。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["pahlavi-iran"], "tint": "#4f8a85" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sudan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "蘇丹", "en": "Sudan", "orig": [{ "lang": "ar", "text": "السودان" }] },
+  "aliases": { "zh": ["蘇丹共和國"], "en": ["Republic of the Sudan"] },
+  "wikidata": "Q1049",
+  "time": { "start": 1956 },
+  "summary": { "zh": "1956年結束[[anglo-egyptian-sudan|英埃共管]]而獨立，長期陷於南北內戰，2011年南部獨立為南蘇丹；2023年起爆發軍方與快速支援部隊間的內戰。", "en": "" },
+  "detail": { "predecessors": ["anglo-egyptian-sudan"], "successors": [], "tint": "#b08a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

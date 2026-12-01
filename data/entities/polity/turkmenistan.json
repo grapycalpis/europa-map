@@ -1,0 +1,12 @@
+{
+  "id": "turkmenistan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "土庫曼", "en": "Turkmenistan", "orig": [{ "lang": "tk", "text": "Türkmenistan" }] },
+  "aliases": { "zh": ["土庫曼斯坦"], "en": [] },
+  "wikidata": "Q874",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體時獨立，1995年聯合國大會承認其永久中立地位；本地圖畫框內只含其濱裏海的西北部。", "en": "" },
+  "detail": { "predecessors": ["soviet-union"], "successors": [], "tint": "#7aa07a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

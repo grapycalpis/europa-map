@@ -1,0 +1,265 @@
+{
+  "snapshot": "s400",
+  "source": "hb:world_400@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#1": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的撒哈拉；s-200 以前的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#7": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯諸部落",
+        "en": "Arab tribes"
+      },
+      "fix_note": "上游未命名的阿拉伯半島北部；s-200 的同一區塊上游標為 Arabs，此處沿用。"
+    },
+    "#12": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的挪威與瑞典中部，與先前快照一致標為日耳曼諸部落。"
+    },
+    "#14": {
+      "drop": true,
+      "fix_note": "上游幾何疑誤（未修改幾何，待 geodata-engineer 處理）：這塊無名區涵蓋威爾斯、英格蘭北部與蘇格蘭，但400年時哈德良長城以南（含威爾斯）仍屬西羅馬帝國，只有長城以北在羅馬之外。無法拆分，暫時捨棄。"
+    },
+    "#18": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      },
+      "fix_note": "上游未命名的愛爾蘭；先前快照的同一地區上游標為 Celts，此處沿用。"
+    },
+    "#21": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的瑞典南部，與相鄰的耶阿特人、斯維阿人同屬北歐日耳曼諸部落。"
+    },
+    "#27": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的紅海西岸丘陵；s-323、s-300 的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#35": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的西蘭島，與北歐同列為日耳曼諸部落。"
+    },
+    "Western Roman Empire": {
+      "polity": "western-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Eastern Roman Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Persia": {
+      "polity": "sasanian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游標為 Persia（SUBJECTO 誤作 Persi）；400年的波斯是薩珊帝國。"
+    },
+    "Hunnic Empire": {
+      "polity": "hunnic-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Caucasian Alans": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿蘭人",
+        "en": "Alans"
+      }
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Himyarite Kingdom": {
+      "polity": "himyarite-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Visigoths": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西哥德人",
+        "en": "Visigoths"
+      }
+    },
+    "Meroe": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "諾巴德人（巴拉納文化）",
+        "en": "Nobatae (Ballana culture)"
+      },
+      "fix_note": "時代錯置：麥羅埃與庫施王國約在4世紀中葉衰亡，400年時這片下努比亞由諾巴德人（考古上的巴拉納文化，舊稱 X 群文化）佔據，改為族群標籤。"
+    },
+    "Ostrogoths": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "東哥德人",
+        "en": "Ostrogoths"
+      }
+    },
+    "Geats": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "耶阿特人",
+        "en": "Geats"
+      }
+    },
+    "Gepids": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "格皮德人",
+        "en": "Gepids"
+      }
+    },
+    "Swedes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯維阿人",
+        "en": "Swedes (Svear)"
+      }
+    },
+    "Akatziri": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿卡提里人",
+        "en": "Akatziri"
+      }
+    },
+    "Alamans": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿勒曼尼人",
+        "en": "Alamanni"
+      }
+    },
+    "Dumonii": {
+      "polity": "western-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "錯拼且歸屬錯誤：Dumonii 應為 Dumnonii，其領地此時仍是羅馬不列顛行省內的部族自治區（首府今艾希特），併入西羅馬帝國。"
+    },
+    "Skirii": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯基里人",
+        "en": "Sciri"
+      }
+    },
+    "Burgundians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "勃艮第人",
+        "en": "Burgundians"
+      }
+    },
+    "Franks": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "法蘭克人",
+        "en": "Franks"
+      }
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    }
+  }
+}

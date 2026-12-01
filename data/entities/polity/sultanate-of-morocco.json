@@ -1,0 +1,21 @@
+{
+  "id": "sultanate-of-morocco",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "摩洛哥蘇丹國", "en": "Sultanate of Morocco", "orig": [{ "lang": "ar", "text": "السلطنة المغربية" }] },
+  "aliases": { "zh": ["阿拉維王朝", "阿拉維蘇丹國"], "en": ["Alaouite Sultanate", "Alaouite Morocco", "Sharifian Empire"] },
+  "wikidata": "Q86613415",
+  "time": { "start": 1666, "end": 1912 },
+  "summary": {
+    "zh": "源自塔菲拉勒特的阿拉維謝里夫家族於1666年攻取非斯、統一摩洛哥，結束[[saadi-sultanate|薩阿德王朝]]瓦解後的割據；穆萊·伊斯瑪儀在位時以梅克內斯為都，1912年淪為法國保護國。",
+    "en": "Morocco under the Alaouite dynasty, which took Fez in 1666 and reunified the country; a French protectorate from 1912."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["saadi-sultanate"],
+    "successors": [],
+    "parent": null,
+    "tint": "#a8865a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

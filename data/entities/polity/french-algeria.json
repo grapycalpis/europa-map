@@ -1,0 +1,12 @@
+{
+  "id": "french-algeria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法屬阿爾及利亞", "en": "French Algeria", "orig": [{ "lang": "fr", "text": "Algérie française" }] },
+  "aliases": { "zh": [], "en": ["Algeria"] },
+  "wikidata": "Q218272",
+  "time": { "start": 1830, "end": 1962 },
+  "summary": { "zh": "法國自1830年攻占[[regency-of-algiers|阿爾及爾]]起統治此地，1848年北部劃為法國本土省份，吸引大量歐洲移民；1954年爆發獨立戰爭，1962年獨立為[[algeria|阿爾及利亞]]。", "en": "" },
+  "detail": { "predecessors": ["regency-of-algiers"], "successors": ["algeria"], "tint": "#7d97b8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

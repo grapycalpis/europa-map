@@ -13,6 +13,7 @@ import { createEmitter } from '../core/emitter.js';
 import { getLang } from '../core/i18n.js';
 import { createCamera } from './camera.js';
 import { placeLabels, renderLabels } from './labels.js';
+import { formatYear } from '../core/years.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 export const LAYER_IDS = Object.freeze([
@@ -82,9 +83,9 @@ function lineAnchors(flat, step) {
 
 /**
  * @param {HTMLElement} container 地圖區（.map）
- * @param {{frame:{x,y,width,height}, home?:{cx,cy}, scaleEl?:HTMLElement, label?:string}} opts
+ * @param {{frame:{x,y,width,height}, home?:{cx,cy}, scaleEl?:HTMLElement, tipEl?:HTMLElement, t?:(key:string,vars?:object)=>string}} opts
  */
-export function createMap(container, { frame, home, scaleEl = null }) {
+export function createMap(container, { frame, home, scaleEl = null, tipEl = null, t = (k) => k }) {
   const em = createEmitter();
   const svg = svgEl('svg', {
     id: 'atlas', class: 'atlas', tabindex: '0', role: 'application',
@@ -118,11 +119,16 @@ export function createMap(container, { frame, home, scaleEl = null }) {
 
   container.prepend(svg);
   const camera = createCamera(svg, { frame, home });
+  // 疆域圖層（polities.js 與 core/snapshots.js）延後載入：快照本來就在首屏之後才到
+  let polities = null, politiesLoading = null, currentYear = null;
+  const ensurePolities = () => (politiesLoading ??= import('./polities.js').then((m) => {
+    polities = m.createPolityLayer({ defs, gPolities: L['grp-polities'], gMembers: L['grp-members'] });
+    return polities;
+  }));
 
   // ── 狀態 ──
   let rivers = [];           // [{en, zh, r, anchors:[...]}]
   const labelSources = new Map(); // 名稱 → () => cands（階段 2 的政權標籤由此掛入）
-  let snapshot = null;
   let terrainIndex = null, terrainBase = './assets/terrain/', tileLayer = null, tileLoading = null;
   const layerState = { terrain: true, rivers: true, labels: true, members: false };
 
@@ -136,7 +142,9 @@ export function createMap(container, { frame, home, scaleEl = null }) {
     const zl = String(zoomLevel(cam.zoom));
     if (svg.dataset.zl !== zl) svg.dataset.zl = zl;
   });
+  camera.on('movestart', () => hideTip());
   camera.on('settle', () => {
+    polities?.updatePatterns(camera.kmPerPx());
     layout();
     updateScale();
     updateTiles();
@@ -179,11 +187,13 @@ export function createMap(container, { frame, home, scaleEl = null }) {
         }));
       }
     }
+    if (layerState.labels && polities) cands.push(...polities.labelCands({ k, zl, lang: getLang(), members: layerState.members }));
     for (const fn of labelSources.values()) {
       try { cands.push(...(fn({ k, vb, zl, lang: getLang() }) || [])); } catch (err) { console.error(err); }
     }
     // 同一條河最多保留一個標籤
-    const placed = placeLabels(cands, { vb, k, vp });
+    // 底部留給比例尺與署名列，標籤不放進去
+    const placed = placeLabels(cands, { vb, k, vp, edgeBottom: 28 });
     const seen = new Set();
     renderLabels(g, placed.filter((p) => !p.group || (!seen.has(p.group) && seen.add(p.group))), k);
   }
@@ -221,12 +231,58 @@ export function createMap(container, { frame, home, scaleEl = null }) {
   const overviewRes = () => (terrainIndex && overviewW ? terrainIndex.frame.width / overviewW : Infinity);
 
   // ── 點擊：政權與成員 ──
+  const polityHit = (target) => {
+    const hit = target instanceof Element ? target.closest('[data-polity]') : null;
+    return hit && (L['grp-polities'].contains(hit) || L['grp-members'].contains(hit)) ? hit : null;
+  };
   svg.addEventListener('click', (e) => {
-    const hit = e.target instanceof Element ? e.target.closest('[data-polity]') : null;
-    if (hit && (L['grp-polities'].contains(hit) || L['grp-members'].contains(hit))) {
-      em.emit('polityclick', { id: hit.dataset.polity, layer: L['grp-members'].contains(hit) ? 'members' : 'polities', year: snapshot?.year ?? null });
-    }
+    const hit = polityHit(e.target);
+    if (!hit) return;
+    const info = polities?.info(hit.dataset.polity) ?? null;
+    em.emit('polityclick', { id: hit.dataset.polity, layer: hit.dataset.member ? 'members' : 'polities', year: info?.snapshot?.year ?? null, info });
   });
+
+  // ── 懸停提示（只給滑鼠；觸控以點擊開卡片） ──
+  let tipRaf = 0, tipId = null, tipPos = [0, 0];
+  function hideTip() {
+    tipId = null;
+    if (tipEl) tipEl.hidden = true;
+  }
+  function renderTip() {
+    tipRaf = 0;
+    if (!tipEl || !tipId) return;
+    const info = polities?.info(tipId);
+    if (!info) { hideTip(); return; }
+    const p = info.polity;
+    const en = getLang() === 'en';
+    const lines = [en ? p.en || p.zh : p.zh || p.en];
+    if (p.kind === 'culture') lines.push(t('polity.kind.culture'));
+    else if (Number.isFinite(p.start) || Number.isFinite(p.end)) {
+      lines.push(t('polity.span', { start: Number.isFinite(p.start) ? formatYear(p.start, getLang()) : '?', end: Number.isFinite(p.end) ? formatYear(p.end, getLang()) : '' }));
+    }
+    if (info.suzerain && info.polity.rel !== 'sovereign') lines.push(t('polity.suzerainOf', { name: en ? info.suzerain.en : info.suzerain.zh, rel: t(`rel.${p.rel}`) }));
+    if (info.lifecycle.ended) lines.push(t('polity.ended', { year: formatYear(info.lifecycle.endYear, getLang()) }));
+    tipEl.replaceChildren(...lines.map((s, i) => {
+      const el = document.createElement(i === 0 ? 'strong' : 'span');
+      el.textContent = s;
+      if (i > 0 && info.lifecycle.ended && i === lines.length - 1) el.className = 'tip-ended';
+      return el;
+    }));
+    tipEl.hidden = false;
+    const r = svg.getBoundingClientRect();
+    const x = Math.min(tipPos[0] - r.left + 14, r.width - tipEl.offsetWidth - 8);
+    const y = tipPos[1] - r.top + 16 + tipEl.offsetHeight > r.height ? tipPos[1] - r.top - tipEl.offsetHeight - 10 : tipPos[1] - r.top + 16;
+    tipEl.style.transform = `translate(${Math.max(4, x)}px, ${Math.max(4, y)}px)`;
+  }
+  svg.addEventListener('pointermove', (e) => {
+    if (!tipEl || e.pointerType !== 'mouse' || e.buttons || camera.isMoving()) { if (tipId) hideTip(); return; }
+    const hit = polityHit(e.target);
+    if (!hit) { if (tipId) hideTip(); return; }
+    tipId = hit.dataset.polity;
+    tipPos = [e.clientX, e.clientY];
+    if (!tipRaf) tipRaf = requestAnimationFrame(renderTip);
+  });
+  svg.addEventListener('pointerleave', hideTip);
 
   const api = {
     svg, camera, layers: L,
@@ -294,35 +350,36 @@ export function createMap(container, { frame, home, scaleEl = null }) {
       layerState[name] = !!on;
       svg.classList.toggle(`no-${name}`, !on);
       if (name === 'members') svg.classList.toggle('show-members', !!on);
-      if (name === 'labels' || name === 'rivers') layout();
+      if (name === 'labels' || name === 'rivers' || name === 'members') layout();
       if (name === 'terrain') updateTiles();
     },
     getLayers: () => ({ ...layerState }),
 
     /**
-     * 階段 2 疆域快照掛勾。
-     * snap = { year, polities:[{ id, zh, en, rings:[[外環,洞...],...], color?, rank?, label?:[x,y], parent? }],
-     *          members?:[同上] } 或 null（清除）。
+     * 疆域快照（格式見 docs/snapshot-format.md）；傳 null 清除。
+     * ghost = true 時，舊快照中消失或改變的外框 2.8 s 淡出（播放或拖動時請傳 false）。
      */
-    setSnapshot(snap) {
-      snapshot = snap || null;
-      for (const key of ['polities', 'members']) {
-        const g = L[`grp-${key}`];
-        const frag = document.createDocumentFragment();
-        for (const p of snap?.[key] || []) {
-          const d = polygonsToPath(p.rings);
-          if (!d) continue;
-          const path = svgEl('path', { d, class: `polity${p.rank ? ` rank-${p.rank}` : ''}`, 'fill-rule': 'evenodd' });
-          path.dataset.polity = p.id;
-          if (p.color) path.style.setProperty('--polity-fill', p.color);
-          frag.append(path);
-        }
-        g.replaceChildren(frag);
-      }
-      em.emit('snapshot', snapshot);
+    async setSnapshot(snap, { ghost = false } = {}) {
+      if (!snap && !polities) return;
+      await ensurePolities();
+      hideTip();
+      polities.render(snap, { ghost });
+      if (currentYear !== null) polities.applyLifecycle(currentYear);
+      polities.updatePatterns(camera.kmPerPx());
+      svg.classList.toggle('has-snapshot', !!snap);
+      em.emit('snapshot', snap || null);
       layout();
     },
-    getSnapshot: () => snapshot,
+    getSnapshot: () => polities?.get() ?? null,
+    /** 目前快照中某政權（含成員）的資訊：{ polity, level, suzerain, parent, group, lifecycle, snapshot } */
+    getPolity: (id) => polities?.info(id) ?? null,
+    /** 時間軸年份：已滅亡（year > end）的政權畫暗 */
+    setYear(year) {
+      currentYear = year;
+      if (polities?.applyLifecycle(year)) layout();
+    },
+    /** 低成本模式：紋理改為透明度（給效能不足的裝置） */
+    setLitePatterns(on) { svg.classList.toggle('lite-patterns', !!on); },
 
     /** 註冊額外的標籤來源（例如階段 2 的政權名稱）；fn({k,vb,zl,lang}) → cands */
     addLabelSource(name, fn) { labelSources.set(name, fn); layout(); },

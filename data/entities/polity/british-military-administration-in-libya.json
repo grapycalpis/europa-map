@@ -1,0 +1,12 @@
+{
+  "id": "british-military-administration-in-libya",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英國軍政府治下的利比亞", "en": "British Military Administration (Libya)" },
+  "aliases": { "zh": ["英管的黎波里塔尼亞與昔蘭尼加"], "en": ["British-administered Tripolitania and Cyrenaica"] },
+  "wikidata": null,
+  "time": { "start": 1943, "end": 1951 },
+  "summary": { "zh": "北非戰役後，英國以軍政府管理原[[italian-libya|義屬利比亞]]的的黎波里塔尼亞與昔蘭尼加；1951年在聯合國安排下與費贊合組[[kingdom-of-libya|利比亞王國]]而獨立。", "en": "" },
+  "detail": { "predecessors": ["italian-libya"], "successors": ["kingdom-of-libya"], "tint": "#b07a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

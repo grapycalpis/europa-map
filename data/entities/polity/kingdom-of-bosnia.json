@@ -1,0 +1,37 @@
+{
+  "id": "kingdom-of-bosnia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "波士尼亞王國",
+    "en": "Kingdom of Bosnia"
+  },
+  "aliases": {
+    "zh": [
+      "波斯尼亞王國"
+    ],
+    "en": [
+      "Bosnia"
+    ]
+  },
+  "wikidata": "Q2980623",
+  "time": {
+    "start": 1377,
+    "end": 1463
+  },
+  "summary": {
+    "zh": "波士尼亞的班特夫爾特科一世1377年加冕為王，一度成為巴爾幹西部強國。15世紀內鬥不休，1463年被[[ottoman-empire|鄂圖曼帝國]]征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8a9a6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

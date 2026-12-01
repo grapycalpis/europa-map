@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-egypt",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "埃及王國", "en": "Kingdom of Egypt", "orig": [{ "lang": "ar", "text": "المملكة المصرية" }] },
+  "aliases": { "zh": [], "en": ["Egypt"] },
+  "wikidata": "Q124943",
+  "time": { "start": 1922, "end": 1953 },
+  "summary": { "zh": "1922年英國承認埃及獨立後建立的君主國，但英國保留國防與蘇伊士運河等特權；1952年自由軍官組織發動政變，翌年廢除君主制，改為[[egypt|埃及]]共和國。", "en": "" },
+  "detail": { "predecessors": ["sultanate-of-egypt"], "successors": ["egypt"], "tint": "#c4a070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

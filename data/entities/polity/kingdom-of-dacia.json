@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-dacia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "達契亞王國", "en": "Kingdom of Dacia" },
+  "aliases": { "zh": ["達契亞", "達西亞"], "en": ["Dacia", "Dacian Kingdom"] },
+  "wikidata": null,
+  "time": { "start": -82, "end": 106, "approx": true },
+  "summary": {
+    "zh": "達契亞人在今羅馬尼亞一帶建立的王國，布雷比斯塔約在前82年統一諸部，死後一度分裂。1世紀末德切巴魯斯重建強大王國，與羅馬兩度交戰；106年圖拉真攻陷首都薩爾米澤傑圖薩，設為[[roman-empire|羅馬]]的達契亞行省。",
+    "en": "Kingdom of the Dacians (modern Romania), united by Burebista and again by Decebalus; conquered by Trajan in AD 106."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-empire"], "parent": null, "members": [], "tint": "#6a7a5a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

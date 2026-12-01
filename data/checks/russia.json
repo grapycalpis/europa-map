@@ -1,0 +1,8 @@
+{
+  "entity": "russia",
+  "results": [
+    { "source": "s1", "status": "verified", "method": "fulltext", "by": "fact-checker", "at": "2026-12-01",
+      "evidence": "https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf",
+      "note": "聯合國原文 A/RES/68/262（2014年3月27日第80次全體會議通過）執行段第6段呼籲各國、國際組織與專門機構不承認克里米亞自治共和國與塞瓦斯托波爾市地位的任何改變，摘錄逐字相符（證據頁 Wikisource 轉載亦逐字相符），支持主張。" }
+  ]
+}

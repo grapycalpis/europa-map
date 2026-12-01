@@ -1,0 +1,12 @@
+{
+  "id": "austria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧地利", "en": "Austria", "orig": [{ "lang": "de", "text": "Republik Österreich" }] },
+  "aliases": { "zh": ["奧地利共和國", "奧地利第一共和國"], "en": ["Republic of Austria", "First Austrian Republic"] },
+  "wikidata": "Q40",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年[[austria-hungary|奧匈帝國]]解體後成立的共和國，1938年被[[nazi-germany|納粹德國]]併吞；1945年復國但由四強分區占領，1955年簽署國家條約恢復完全主權並宣布永久中立，1995年加入歐盟。", "en": "" },
+  "detail": { "predecessors": ["austria-hungary"], "successors": [], "tint": "#c8aa5c" },
+  "provenance": { "authored_by": "historian-modern" }
+}

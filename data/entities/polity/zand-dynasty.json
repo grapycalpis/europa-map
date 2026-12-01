@@ -1,0 +1,21 @@
+{
+  "id": "zand-dynasty",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "贊德王朝", "en": "Zand dynasty", "orig": [{ "lang": "fa", "text": "زندیان" }] },
+  "aliases": { "zh": ["桑德王朝"], "en": ["Zand Iran"] },
+  "wikidata": "Q97629053",
+  "time": { "start": 1751, "end": 1794 },
+  "summary": {
+    "zh": "卡里姆汗在[[safavid-empire|薩法維王朝]]崩潰後的伊朗內亂中崛起，以設拉子為都統治伊朗大部；1779年他死後陷入繼承鬥爭，1794年為[[qajar-iran|卡扎爾王朝]]所滅。",
+    "en": "Iranian dynasty founded by Karim Khan Zand with its capital at Shiraz; overthrown by the Qajars in 1794."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["qajar-iran"],
+    "parent": null,
+    "tint": "#6aa89a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

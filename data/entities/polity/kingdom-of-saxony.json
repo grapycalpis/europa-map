@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-saxony",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩克森王國", "en": "Kingdom of Saxony", "orig": [{ "lang": "de", "text": "Königreich Sachsen" }] },
+  "aliases": { "zh": ["薩克森"], "en": ["Saxony"] },
+  "wikidata": "Q153015",
+  "time": { "start": 1806, "end": 1918 },
+  "summary": { "zh": "1806年由選侯國升格為王國，長期與法國結盟；1815年維也納會議將其北部大片領土割予[[kingdom-of-prussia|普魯士]]，此後為[[german-confederation|日耳曼邦聯]]與[[german-empire|德意志帝國]]成員，1918年廢除君主制。", "en": "" },
+  "detail": { "predecessors": ["electorate-of-saxony"], "successors": [], "parent": "german-confederation", "tint": "#7f9a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

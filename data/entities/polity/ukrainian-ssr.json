@@ -1,0 +1,12 @@
+{
+  "id": "ukrainian-ssr",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "烏克蘭蘇維埃社會主義共和國", "en": "Ukrainian Soviet Socialist Republic", "orig": [{ "lang": "uk", "text": "Українська Радянська Соціалістична Республіка" }] },
+  "aliases": { "zh": ["蘇維埃烏克蘭"], "en": ["Ukrainian SSR"] },
+  "wikidata": "Q133356",
+  "time": { "start": 1919, "end": 1991 },
+  "summary": { "zh": "俄國內戰期間在布爾什維克支持下成立，1920年控制烏克蘭大部；1922年為[[soviet-union|蘇聯]]創始加盟共和國之一，1991年宣布獨立為[[ukraine|烏克蘭]]。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["ukraine"], "tint": "#9ab06a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

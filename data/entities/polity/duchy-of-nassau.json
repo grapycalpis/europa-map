@@ -1,0 +1,12 @@
+{
+  "id": "duchy-of-nassau",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "拿騷公國", "en": "Duchy of Nassau", "orig": [{ "lang": "de", "text": "Herzogtum Nassau" }] },
+  "aliases": { "zh": ["拿索公國"], "en": ["Nassau"] },
+  "wikidata": "Q836680",
+  "time": { "start": 1806, "end": 1866 },
+  "summary": { "zh": "1806年由拿騷家族兩支領地合併而成，先加入萊茵邦聯，後為[[german-confederation|日耳曼邦聯]]成員，首都威斯巴登；1866年站在奧地利一方，戰後被[[kingdom-of-prussia|普魯士]]吞併。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["kingdom-of-prussia"], "parent": "german-confederation", "tint": "#6a7a9a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

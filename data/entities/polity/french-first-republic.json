@@ -1,0 +1,12 @@
+{
+  "id": "french-first-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法蘭西第一共和國", "en": "French First Republic", "orig": [{ "lang": "fr", "text": "République française" }] },
+  "aliases": { "zh": ["法蘭西共和國"], "en": ["First French Republic"] },
+  "wikidata": "Q58296",
+  "time": { "start": 1792, "end": 1804 },
+  "summary": { "zh": "1792年廢除君主制後成立的法國共和政體，歷經國民公會、督政府與執政府時期；對外戰爭中兼併南尼德蘭與萊茵左岸，並扶植[[batavian-republic|巴達維亞]]、[[helvetic-republic|赫爾維蒂]]等「姊妹共和國」，1804年改制為帝國。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-france"], "successors": [], "tint": "#5b7ba3" },
+  "provenance": { "authored_by": "historian-modern" }
+}

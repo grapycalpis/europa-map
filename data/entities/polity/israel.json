@@ -1,0 +1,18 @@
+{
+  "id": "israel",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "以色列", "en": "Israel", "orig": [{ "lang": "he", "text": "מדינת ישראל" }] },
+  "aliases": { "zh": ["以色列國"], "en": ["State of Israel"] },
+  "wikidata": "Q801",
+  "time": { "start": 1948 },
+  "summary": { "zh": "1948年[[mandatory-palestine|英國託管]]結束時宣布建國，隨即與阿拉伯國家爆發戰爭；1967年戰爭後占領約旦河西岸、加薩走廊與戈蘭高地等地，其中部分地區的地位至今仍受國際爭議。", "en": "" },
+  "detail": { "predecessors": ["mandatory-palestine"], "successors": [], "tint": "#7090b0" },
+  "sources": [
+    { "id": "s1", "work": "un-sc-res-497", "loc": "operative paragraph 1", "claim": "安理會決定以色列對戈蘭高地施行其法律、管轄與行政的決定無效",
+      "evidence": { "url": "https://documents.un.org/api/symbol/access?s=S/RES/497(1981)&l=en&t=pdf", "quote": "Decides that the Israeli decision to impose its laws, jurisdiction and administration in the occupied Syrian Golan Heights is null and void" } },
+    { "id": "s2", "work": "icj-wall-advisory-2004", "loc": "Advisory Opinion of 9 July 2004, request for advisory opinion", "claim": "聯合國大會向國際法院提出的諮詢問題稱以色列為占領國、該地區為被占領巴勒斯坦領土",
+      "evidence": { "url": "https://www.icj-cij.org/case/131", "quote": "the wall being built by Israel, the occupying Power, in the Occupied Palestinian Territory" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

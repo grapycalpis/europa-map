@@ -1,0 +1,309 @@
+{
+  "snapshot": "s1400",
+  "source": "hb:world_1400@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "White Horde": {
+      "polity": "golden-horde",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "托克塔米什於1378至1380年間重新統一朮赤兀魯思，1400年時東西兩翼仍屬同一個金帳汗國（實權在也迪古手中）；「白帳」「藍帳」的稱呼在史料中本有混淆，合併為金帳汗國。上游 SUBJECTO 寫 Mongol Empire，也已去除。"
+    },
+    "Blue Horde": {
+      "merge_into": "White Horde",
+      "fix_note": "同屬金帳汗國，見 White Horde 的說明。此塊另把莫斯科、梁贊、特維爾等向汗國納貢的羅斯公國一併畫入，需 geodata-engineer 以 override 拆出。"
+    },
+    "Kalmar Union": {
+      "polity": "kalmar-union",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "此 feature 含整個格陵蘭；挪威王室對格陵蘭的權利只及於西南沿岸的諾斯聚落，而且這些聚落到15世紀已近廢棄。"
+    },
+    "Mamluke Sultanate": {
+      "polity": "mamluk-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Timurid Empire": {
+      "polity": "timurid-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Holy Roman Empire": {
+      "polity": "holy-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Poland-Lithuania": {
+      "polity": "kingdom-of-poland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "1385年《克雷沃聯合》後，波蘭王國與立陶宛大公國由同一君主統治，但仍是兩個國家；上游合為一塊，暫以波蘭王國標示（與 s1492 的處理一致）。上游 PARTOF 寫 Riazan，屬誤植，已去除。"
+    },
+    "Novgorod": {
+      "polity": "novgorod-republic",
+      "level": 0,
+      "relation": "tributary",
+      "suzerain": "golden-horde",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游 SUBJECTO 寫 Mongol Empire；蒙古帝國早已分裂，諾夫哥羅德是透過弗拉基米爾大公向金帳汗國納貢的共和國，改為朝貢關係。"
+    },
+    "Siberians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西伯利亞諸民族",
+        "en": "Siberian peoples"
+      }
+    },
+    "Hafsid Caliphate": {
+      "polity": "hafsid-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Sámi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Kingdom of Hungary": {
+      "polity": "kingdom-of-hungary",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "France": {
+      "polity": "kingdom-of-france",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Castile": {
+      "polity": "crown-of-castile",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "English territory": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游以 English territory 標示英格蘭王室領地（含威爾斯、愛爾蘭領地與加斯科涅），改為英格蘭王國。愛爾蘭全島都畫入，實際上1400年英格蘭只控制都柏林周邊。"
+    },
+    "Morocco": {
+      "polity": "marinid-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Seljuk Caliphate": {
+      "polity": "beylik-of-karaman",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "時代錯置與名稱錯誤：羅姆蘇丹國14世紀初已解體，塞爾柱也從未稱哈里發。1400年時安那托利亞中部以卡拉曼侯國為主，東部錫瓦斯一帶1398年後短暫歸鄂圖曼；以卡拉曼侯國近似標示。"
+    },
+    "Ottoman Empire": {
+      "polity": "ottoman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Aragón": {
+      "polity": "crown-of-aragon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Teutonic Knights": {
+      "polity": "state-of-the-teutonic-order",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Byzantine Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游畫出的範圍過大：1400年時拜占庭只剩君士坦丁堡（上游未涵蓋）、少數色雷斯城鎮與摩里亞專制國，希臘中部多屬鄂圖曼或拉丁諸侯。同一 feature 無法拆分。"
+    },
+    "Portugal": {
+      "polity": "kingdom-of-portugal",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Bosnia": {
+      "polity": "kingdom-of-bosnia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游沿用1300年拉什卡的同一幾何，只改名為 Bosnia；1400年時此區東部屬塞爾維亞專制公國（鄂圖曼附庸），需以 override 修正。"
+    },
+    "Principality of Wallachia": {
+      "polity": "wallachia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Beylik of Aydin": {
+      "polity": "beylik-of-aydin",
+      "level": 0,
+      "relation": "occupied",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "艾登侯國1390年已被鄂圖曼兼併，1402年安卡拉戰役後才由帖木兒扶植復國；1400年時屬鄂圖曼占領。"
+    },
+    "#28": {
+      "polity": "kingdom-of-naples",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游把義大利南部大陸標為 Sicily；1282年後大陸部分由安茹王室統治，即拿坡里王國。"
+    },
+    "Scotland": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Bulgar Khanate": {
+      "merge_into": "Ottoman Empire",
+      "fix_note": "時代錯置與名稱錯誤：第二保加利亞帝國的特爾諾沃1393年、維丁1396年先後被鄂圖曼攻占，1400年時已是鄂圖曼領土，併入鄂圖曼帝國。"
+    },
+    "Moldova": {
+      "polity": "principality-of-moldavia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游 PARTOF 寫 Mongol Empire；摩爾達維亞公國1359年前後已獨立，與蒙古無關。"
+    },
+    "Papal States": {
+      "polity": "papal-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Georgia": {
+      "polity": "kingdom-of-georgia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Granada": {
+      "polity": "emirate-of-granada",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "#35": {
+      "polity": "kingdom-of-sicily",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Trebizond": {
+      "polity": "empire-of-trebizond",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Sardinia": {
+      "polity": "crown-of-aragon",
+      "level": 0,
+      "relation": "contested",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "1400年時亞拉岡與阿博雷亞法官領地仍在爭奪薩丁尼亞，標為爭議。"
+    },
+    "Britany": {
+      "polity": "duchy-of-brittany",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "kingdom-of-france",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游錯拼：Britany 應為 Brittany。"
+    },
+    "Navarre": {
+      "polity": "kingdom-of-navarre",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Cyprus": {
+      "polity": "kingdom-of-cyprus",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Corsica": {
+      "polity": "republic-of-genoa",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "上游畫成無主區塊；科西嘉自13世紀末屬熱那亞（1396至1409年熱那亞本身由法國保護）。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Venice": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    }
+  }
+}

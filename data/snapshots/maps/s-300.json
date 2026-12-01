@@ -1,0 +1,316 @@
+{
+  "snapshot": "s-300",
+  "source": "hb:world_bc300@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#3": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯諸部落",
+        "en": "Arab tribes"
+      },
+      "fix_note": "上游未命名的阿拉伯半島北部；s-200 的同一區塊上游標為 Arabs，此處沿用為文化區標籤。"
+    },
+    "#10": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的斯堪地那維亞；s-400 的同一區塊上游標為 Germanic tribes，此處沿用。"
+    },
+    "#37": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩莫奈人",
+        "en": "Samnites"
+      },
+      "fix_note": "上游未命名的薩莫奈地區（亞平寧山脈中南段）；s-500、s-400 的同一地區上游標為 Samnites。前298年起羅馬與薩莫奈人爆發第三次戰爭，此時仍未被羅馬併吞。"
+    },
+    "#40": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的日德蘭半島北端，與斯堪地那維亞同列為日耳曼諸部落，僅作示意。"
+    },
+    "Saharan pastoral nomads": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      }
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Kingdom of Antigonus": {
+      "polity": "antigonid-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "此塊呈現的是伊普蘇斯會戰（前301年）之前、獨眼安提柯一世據有小亞細亞與敘利亞的局面；嚴格說來前300年時他已戰死、領土遭瓜分。快照適用期因此訂為前306–302年，不改幾何。"
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Ptolemaic Kingdom": {
+      "polity": "ptolemaic-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Carthaginian Empire": {
+      "polity": "carthage",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Seleucid Kingdom": {
+      "polity": "seleucid-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Celts": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      }
+    },
+    "Plain-Pottery culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "素面陶文化",
+        "en": "Plain-Pottery culture"
+      }
+    },
+    "Cappadocia": {
+      "polity": "kingdom-of-cappadocia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Atropatene": {
+      "polity": "media-atropatene",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Brushed Pottery culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "刷紋陶文化",
+        "en": "Brushed Pottery culture"
+      }
+    },
+    "Nabatean Kingdom": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "納巴泰人",
+        "en": "Nabataeans"
+      },
+      "fix_note": "時代錯置：前312年前後，狄奧多羅斯（《歷史叢書》19.94）描述納巴泰人仍是露天而居、不建房屋的游牧民；納巴泰王國要到前2世紀才見於記載，故此時改為族群標籤。"
+    },
+    "Bell-shaped burials culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "鐘形墓文化",
+        "en": "Bell-shaped burials culture"
+      }
+    },
+    "Kingdom of Kassander": {
+      "polity": "kingdom-of-macedonia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游以統治者為名；這是卡山德統治下的馬其頓王國，對應到馬其頓王國。"
+    },
+    "Kingdom of Lysimachus": {
+      "polity": "kingdom-of-lysimachus",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Milograd culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "米洛格勒文化",
+        "en": "Milograd culture"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Armenia": {
+      "polity": "kingdom-of-armenia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Bosporan Kingdom": {
+      "polity": "bosporan-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Eastern Masurian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "東馬祖里文化",
+        "en": "Eastern Masurian culture"
+      }
+    },
+    "Greek city-states": {
+      "polity": "greek-city-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Meroe": {
+      "polity": "kingdom-of-kush",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游以都城麥羅埃為名；政權是庫施王國，統一對應。"
+    },
+    "Pomeranian culture ": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波美拉尼亞文化",
+        "en": "Pomeranian culture"
+      },
+      "fix_note": "上游 NAME 結尾多一個空格（鍵照錄以便比對），標籤去除空格。"
+    },
+    "Colchis": {
+      "polity": "kingdom-of-colchis",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Roman Republic": {
+      "polity": "roman-republic",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Western Masurian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西馬祖里文化",
+        "en": "Western Masurian culture"
+      }
+    },
+    "Curonians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西波羅的文化（庫爾蘭）",
+        "en": "Western Balts (Courland)"
+      },
+      "fix_note": "時代錯置：庫爾蘭人之名要到9世紀的文獻才出現；改以地區稱呼當地的西波羅的文化。"
+    },
+    "Sambian-Nothangian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "桑比亞－納坦吉亞文化",
+        "en": "Sambian-Natangian culture"
+      }
+    },
+    "Italy": {
+      "polity": "greek-city-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "名稱錯誤：上游把這塊標為 Italy，且 SUBJECTO、PARTOF 皆空，但位置是西西里島東部。前300年前後此地屬敘拉古僭主阿加索克利斯（前304年起稱王）的勢力範圍，對應到希臘諸城邦。"
+    },
+    "Crete": {
+      "polity": "greek-city-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游單獨標為 Crete；克里特島此時由多個互相獨立的希臘城邦分治，並無統一政權，對應到希臘諸城邦。"
+    },
+    "Bithynia": {
+      "polity": "kingdom-of-bithynia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    }
+  }
+}

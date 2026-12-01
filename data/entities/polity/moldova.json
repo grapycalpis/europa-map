@@ -1,0 +1,16 @@
+{
+  "id": "moldova",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "摩爾多瓦", "en": "Moldova", "orig": [{ "lang": "ro", "text": "Republica Moldova" }] },
+  "aliases": { "zh": ["摩爾多瓦共和國"], "en": ["Republic of Moldova"] },
+  "wikidata": "Q217",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年獨立，隨即在德涅斯特河東岸爆發衝突，該地區（外涅斯特里亞）至今不受中央政府實際控制；歐安組織支持在尊重摩爾多瓦領土完整的基礎上解決爭端。", "en": "" },
+  "detail": { "predecessors": ["soviet-union"], "successors": [], "tint": "#a8906a" },
+  "sources": [
+    { "id": "s1", "work": "osce-mission-to-moldova", "loc": "\"Our work in Moldova\"", "claim": "歐安組織支持以摩爾多瓦的主權與領土完整為基礎解決外涅斯特里亞問題",
+      "evidence": { "url": "https://moldova.osce.org/mission-to-moldova", "quote": "based on the independence, sovereignty and territorial integrity of the Republic of Moldova" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

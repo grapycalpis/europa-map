@@ -1,0 +1,39 @@
+{
+  "id": "emirate-of-granada",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "格拉納達埃米爾國",
+    "en": "Emirate of Granada"
+  },
+  "aliases": {
+    "zh": [
+      "格拉納達王國",
+      "納斯爾王朝"
+    ],
+    "en": [
+      "Nasrid Kingdom of Granada",
+      "Granada"
+    ]
+  },
+  "wikidata": "Q238445",
+  "time": {
+    "start": 1232,
+    "end": 1492
+  },
+  "summary": {
+    "zh": "納斯爾王朝在[[almohad-caliphate|穆瓦希德王朝]]崩潰後建立，是伊比利半島最後一個伊斯蘭國家，長期向[[crown-of-castile|卡斯提爾]]納貢，阿蘭布拉宮為其代表建築。1492年向天主教雙王投降。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7d9f6d"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

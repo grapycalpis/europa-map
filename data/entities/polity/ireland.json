@@ -1,0 +1,12 @@
+{
+  "id": "ireland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "愛爾蘭", "en": "Ireland", "orig": [{ "lang": "ga", "text": "Éire" }] },
+  "aliases": { "zh": ["愛爾蘭自由邦", "愛爾蘭共和國"], "en": ["Irish Free State", "Republic of Ireland"] },
+  "wikidata": "Q27",
+  "time": { "start": 1922 },
+  "summary": { "zh": "1922年依《英愛條約》成立愛爾蘭自由邦，1937年新憲法改稱愛爾蘭，1949年宣布為共和國並退出大英國協；1973年加入歐洲共同體。", "en": "" },
+  "detail": { "predecessors": ["united-kingdom-of-great-britain-and-ireland"], "successors": [], "tint": "#6a9a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

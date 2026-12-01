@@ -1,0 +1,38 @@
+{
+  "id": "bagratid-armenia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "亞美尼亞王國（巴格拉圖尼王朝）",
+    "en": "Bagratid Armenia"
+  },
+  "aliases": {
+    "zh": [
+      "巴格拉圖尼亞美尼亞"
+    ],
+    "en": [
+      "Kingdom of Armenia (Bagratid)",
+      "Bagratuni Armenia"
+    ]
+  },
+  "wikidata": "Q2622868",
+  "time": {
+    "start": 885,
+    "end": 1045
+  },
+  "summary": {
+    "zh": "885年阿紹特一世獲[[abbasid-caliphate|阿拔斯哈里發]]與[[byzantine-empire|拜占庭]]承認為王，10世紀後期以阿尼為都，文化繁榮。王國後分裂為數個小王國，1045年阿尼被拜占庭兼併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a6786b"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

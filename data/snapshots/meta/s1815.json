@@ -1,0 +1,15 @@
+{
+  "id": "s1815",
+  "year": 1815,
+  "from": 1815,
+  "to": 1830,
+  "source": "hb:world_1815@4b5039e5",
+  "caption": {
+    "zh": "1815年：維也納會議後的歐洲新秩序，[[german-confederation|日耳曼邦聯]]取代神聖羅馬帝國",
+    "en": "1815: the post-Napoleonic order of the Congress of Vienna"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1815年維也納會議為始，適用到1830年七月革命、比利時革命與希臘獨立獲承認為止。已知限制：上游把南尼德蘭（今比利時）畫入[[austrian-empire|奧地利帝國]]，實應屬[[kingdom-of-the-netherlands|尼德蘭聯合王國]]；[[qajar-iran|波斯]]仍含1813年已割讓給俄國的喬治亞與北部汗國；塞爾維亞自治公國與多瑙河兩公國未自鄂圖曼分出。日耳曼邦聯外框只由中小邦溶解而成，奧地利與普魯士的邦聯內領土以本國呈現。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: Belgium is wrongly drawn inside the Austrian Empire; Persia still includes Georgia; the German Confederation outline covers only the minor states."
+  }
+}

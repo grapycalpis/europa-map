@@ -1,0 +1,20 @@
+{
+  "id": "principalities-of-hohenzollern",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "霍亨索倫諸侯國", "en": "Principalities of Hohenzollern" },
+  "aliases": { "zh": ["霍亨索倫－黑興根", "霍亨索倫－西格馬林根"], "en": ["Hohenzollern-Hechingen", "Hohenzollern-Sigmaringen"] },
+  "wikidata": null,
+  "time": { "start": 1576, "end": 1850 },
+  "summary": {
+    "zh": "1576年施瓦本的霍亨索倫伯爵領分割為黑興根與西格馬林根兩支，1623年升為侯國；與[[kingdom-of-prussia|普魯士]]王室同屬霍亨索倫家族，1850年兩侯國都把主權讓與普魯士。",
+    "en": "The two Swabian Hohenzollern principalities, Hechingen and Sigmaringen, formed by partition in 1576; ceded to Prussia in 1850."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": ["kingdom-of-prussia"],
+    "parent": "holy-roman-empire",
+    "tint": "#8f8f9f"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

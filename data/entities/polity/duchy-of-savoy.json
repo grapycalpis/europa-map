@@ -1,0 +1,15 @@
+{
+  "id": "duchy-of-savoy",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩伏依公國", "en": "Duchy of Savoy" },
+  "aliases": { "zh": ["薩瓦公國"], "en": ["Savoy", "Savoy-Piedmont"] },
+  "wikidata": "Q426025",
+  "time": { "start": 1416, "end": 1860 },
+  "summary": {
+    "zh": "1416年皇帝西吉斯蒙德將薩伏依伯國升格為公國，領地橫跨阿爾卑斯山兩側，1563年遷都杜林。1720年公爵取得[[kingdom-of-sardinia|薩丁尼亞王國]]王號，公國成為該王國的一部分，1860年薩伏依本土割讓給法國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["kingdom-of-sardinia"], "parent": "holy-roman-empire", "members": [], "tint": "#7f95a6" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

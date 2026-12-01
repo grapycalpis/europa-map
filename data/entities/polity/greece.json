@@ -1,0 +1,12 @@
+{
+  "id": "greece",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "希臘", "en": "Greece", "orig": [{ "lang": "el", "text": "Ελλάδα" }] },
+  "aliases": { "zh": ["希臘王國", "希臘共和國"], "en": ["Kingdom of Greece", "Hellenic Republic"] },
+  "wikidata": "Q41",
+  "time": { "start": 1830 },
+  "summary": { "zh": "1830年《倫敦議定書》承認其脫離[[ottoman-empire|鄂圖曼帝國]]獨立，1832年確立為王國；經巴爾幹戰爭等擴張至今日疆域，歷經共和與君主制多次更迭，1974年起為共和國。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#5d94b8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

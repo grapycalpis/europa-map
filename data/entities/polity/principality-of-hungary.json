@@ -1,0 +1,39 @@
+{
+  "id": "principality-of-hungary",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "匈牙利大公國",
+    "en": "Principality of Hungary"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Grand Principality of Hungary",
+      "Magyars"
+    ]
+  },
+  "wikidata": "Q2899771",
+  "time": {
+    "start": 895,
+    "end": 1000,
+    "approx": true
+  },
+  "summary": {
+    "zh": "馬札爾人在阿爾帕德率領下於895年前後越過喀爾巴阡山，征服潘諾尼亞盆地，10世紀前半屢次劫掠西歐。955年萊希費爾德戰敗後轉趨定居，1000年建立[[kingdom-of-hungary|匈牙利王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-hungary"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#7aa08c"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

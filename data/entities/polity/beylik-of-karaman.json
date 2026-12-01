@@ -1,0 +1,39 @@
+{
+  "id": "beylik-of-karaman",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "卡拉曼侯國",
+    "en": "Beylik of Karaman"
+  },
+  "aliases": {
+    "zh": [
+      "卡拉曼王朝"
+    ],
+    "en": [
+      "Karamanids",
+      "Karaman"
+    ]
+  },
+  "wikidata": "Q1469100",
+  "time": {
+    "start": 1250,
+    "end": 1487,
+    "approx": true
+  },
+  "summary": {
+    "zh": "安那托利亞中南部的突厥侯國，以科尼亞與拉蘭達為中心，自視為[[sultanate-of-rum|羅姆蘇丹國]]的繼承者，長期與[[ottoman-empire|鄂圖曼]]爭霸，15世紀後期被兼併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9a8466"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

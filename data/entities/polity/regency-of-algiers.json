@@ -1,0 +1,20 @@
+{
+  "id": "regency-of-algiers",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿爾及爾攝政國", "en": "Regency of Algiers", "orig": [{ "lang": "ar", "text": "إيالة الجزائر" }] },
+  "aliases": { "zh": ["阿爾及爾", "阿爾及爾省"], "en": ["Ottoman Algeria", "Deylik of Algiers"] },
+  "wikidata": "Q3045696",
+  "time": { "start": 1516, "end": 1830 },
+  "summary": {
+    "zh": "1516年奧魯奇·巴巴羅薩奪取阿爾及爾，其弟海雷丁其後向[[ottoman-empire|鄂圖曼帝國]]稱臣，形成名義上屬鄂圖曼的自治政權；以私掠船活動聞名地中海，1830年為法國征服。",
+    "en": "Autonomous Ottoman province founded after the Barbarossa brothers took Algiers in 1516; known for corsair activity until the French conquest of 1830."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": ["french-algeria"],
+    "parent": null,
+    "tint": "#9fa36a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

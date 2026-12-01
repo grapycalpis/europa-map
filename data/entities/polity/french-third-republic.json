@@ -1,0 +1,12 @@
+{
+  "id": "french-third-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法蘭西第三共和國", "en": "French Third Republic", "orig": [{ "lang": "fr", "text": "Troisième République" }] },
+  "aliases": { "zh": ["法國"], "en": ["France"] },
+  "wikidata": "Q70802",
+  "time": { "start": 1870, "end": 1940 },
+  "summary": { "zh": "1870年普法戰爭中第二帝國崩潰後成立，歷經巴黎公社與德雷福斯事件等危機而延續70年，期間大幅擴張北非與西非殖民地；1940年遭德國擊敗後瓦解。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#5a7d9a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

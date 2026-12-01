@@ -1,0 +1,21 @@
+{
+  "id": "austrian-netherlands",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧屬尼德蘭", "en": "Austrian Netherlands", "orig": [{ "lang": "nl", "text": "Oostenrijkse Nederlanden" }] },
+  "aliases": { "zh": ["奧地利屬尼德蘭"], "en": ["Austrian Low Countries"] },
+  "wikidata": "Q700283",
+  "time": { "start": 1714, "end": 1797 },
+  "summary": {
+    "zh": "[[spanish-netherlands|西屬尼德蘭]]在西班牙王位繼承戰爭後轉歸[[habsburg-monarchy|哈布斯堡君主國]]，範圍約當今比利時與盧森堡；1790年曾短暫宣布獨立，1795年遭法國吞併，1797年正式割讓。",
+    "en": "The southern Netherlands under the Austrian Habsburgs from 1714, annexed by France in 1795 and formally ceded in 1797."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["spanish-netherlands"],
+    "successors": [],
+    "parent": null,
+    "tint": "#d4b66a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

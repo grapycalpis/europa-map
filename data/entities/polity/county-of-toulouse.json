@@ -1,0 +1,39 @@
+{
+  "id": "county-of-toulouse",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "土魯斯伯國",
+    "en": "County of Toulouse"
+  },
+  "aliases": {
+    "zh": [
+      "圖盧茲伯國"
+    ],
+    "en": [
+      "Comté de Toulouse",
+      "Toulouse"
+    ]
+  },
+  "wikidata": "Q1334322",
+  "time": {
+    "start": 778,
+    "end": 1271,
+    "approx": true
+  },
+  "summary": {
+    "zh": "法國南部的大伯國，以土魯斯為中心，12世紀為朗格多克最強大的諸侯。阿爾比十字軍後勢力瓦解，1271年併入[[kingdom-of-france|法蘭西王國]]王室領地。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b28a6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

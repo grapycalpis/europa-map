@@ -1,0 +1,12 @@
+{
+  "id": "american-occupation-zone-of-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德國美國占領區", "en": "American occupation zone of Germany", "orig": [{ "lang": "de", "text": "Amerikanische Besatzungszone" }] },
+  "aliases": { "zh": ["美占區"], "en": [] },
+  "wikidata": null,
+  "time": { "start": 1945, "end": 1949 },
+  "summary": { "zh": "1945至1949年由美國管理的德國南部占領區，包括巴伐利亞與黑森等地；1949年與英、法占領區合組[[west-germany|德意志聯邦共和國]]。", "en": "" },
+  "detail": { "predecessors": ["nazi-germany"], "successors": ["west-germany"], "parent": "allied-occupied-germany", "tint": "#8f8a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

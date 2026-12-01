@@ -1,0 +1,16 @@
+{
+  "id": "russia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "俄羅斯", "en": "Russia", "orig": [{ "lang": "ru", "text": "Российская Федерация" }] },
+  "aliases": { "zh": ["俄羅斯聯邦"], "en": ["Russian Federation"] },
+  "wikidata": "Q159",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體後由俄羅斯聯邦承繼其國際地位；2014年宣布兼併[[ukraine|烏克蘭]]的克里米亞，聯合國大會決議呼籲各國不予承認，2022年全面入侵烏克蘭。", "en": "" },
+  "detail": { "predecessors": ["soviet-union", "russian-sfsr"], "successors": [], "tint": "#9a7a6a" },
+  "sources": [
+    { "id": "s1", "work": "un-ga-res-68-262", "loc": "operative paragraph 6", "claim": "聯合國大會呼籲各國不承認克里米亞地位的改變",
+      "evidence": { "url": "https://en.wikisource.org/wiki/United_Nations_General_Assembly_Resolution_68/262", "quote": "not to recognize any alteration of the status of the Autonomous Republic of Crimea" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

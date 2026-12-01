@@ -1,0 +1,41 @@
+{
+  "id": "kingdom-of-leon",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "雷昂王國",
+    "en": "Kingdom of León"
+  },
+  "aliases": {
+    "zh": [
+      "萊昂王國"
+    ],
+    "en": [
+      "León"
+    ]
+  },
+  "wikidata": "Q175276",
+  "time": {
+    "start": 910,
+    "end": 1230
+  },
+  "summary": {
+    "zh": "[[kingdom-of-asturias|阿斯圖里亞斯]]王廷遷往雷昂後形成的王國，是伊比利半島北部基督教勢力的主體。1037年起數度與[[kingdom-of-castile|卡斯提爾]]合併，1230年永久合一。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-asturias"
+    ],
+    "successors": [
+      "crown-of-castile"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#9a6f9a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

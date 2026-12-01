@@ -1,0 +1,15 @@
+{
+  "id": "etruscan-city-states",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "伊特拉斯坎諸城邦", "en": "Etruscan city-states", "orig": [{ "lang": "la", "text": "Etruria" }] },
+  "aliases": { "zh": ["伊特拉斯坎", "伊特魯里亞", "伊特拉斯坎人"], "en": ["Etruria", "Etruscans", "Etruscan League"] },
+  "wikidata": null,
+  "time": { "start": -800, "end": -264, "approx": true },
+  "summary": {
+    "zh": "義大利中部伊特拉斯坎人的城邦聯合體，以十二城聯盟著稱，並非統一國家。前6世紀勢力擴及波河平原與坎帕尼亞，深刻影響早期羅馬；此後遭凱爾特人與[[roman-republic|羅馬共和國]]夾擊，前264年沃爾西尼陷落後全境歸羅馬。",
+    "en": "League of Etruscan cities in central Italy; at its height in the 6th century BC, absorbed by Rome by 264 BC."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#b07a5a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

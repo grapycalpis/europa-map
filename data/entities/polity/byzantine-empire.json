@@ -1,0 +1,15 @@
+{
+  "id": "byzantine-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "拜占庭帝國", "en": "Byzantine Empire", "orig": [{ "lang": "grc", "text": "Βασιλεία τῶν Ῥωμαίων" }] },
+  "aliases": { "zh": ["東羅馬帝國", "東羅馬"], "en": ["Eastern Roman Empire", "Byzantium"] },
+  "wikidata": "Q12544",
+  "time": { "start": 395, "end": 1453 },
+  "summary": {
+    "zh": "羅馬帝國的東半部，以君士坦丁堡為首都，395年分治後獨立運作，西羅馬滅亡後成為唯一的羅馬帝國。逐漸以希臘語為主、信奉東正教，國祚延續千餘年，1453年君士坦丁堡被鄂圖曼攻陷而亡。",
+    "en": "Eastern half of the Roman Empire, ruled from Constantinople from 395 until its fall to the Ottomans in 1453."
+  },
+  "detail": { "predecessors": ["roman-empire"], "successors": [], "parent": null, "members": [], "tint": "#7a5a8f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

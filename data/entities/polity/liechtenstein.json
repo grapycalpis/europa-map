@@ -1,0 +1,21 @@
+{
+  "id": "liechtenstein",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "列支敦斯登", "en": "Liechtenstein", "orig": [{ "lang": "de", "text": "Fürstentum Liechtenstein" }] },
+  "aliases": { "zh": ["列支敦斯登侯國", "列支敦士登"], "en": ["Principality of Liechtenstein"] },
+  "wikidata": "Q347",
+  "time": { "start": 1719 },
+  "summary": {
+    "zh": "1719年[[holy-roman-empire|神聖羅馬]]皇帝查理六世把列支敦斯登家族購得的瓦杜茲與謝倫貝格合併，升為帝國侯國；1806年加入萊茵邦聯而取得主權，延續至今，1923年起與瑞士結成關稅同盟。",
+    "en": "Imperial principality created in 1719 from Vaduz and Schellenberg; sovereign from 1806 and still in existence, in a customs union with Switzerland since 1923."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#9a6f8f"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

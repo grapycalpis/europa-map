@@ -1,0 +1,15 @@
+{
+  "id": "principality-of-brunswick-wolfenbuttel",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "不倫瑞克－沃爾芬比特爾侯國", "en": "Principality of Brunswick-Wolfenbüttel" },
+  "aliases": { "zh": ["沃爾芬比特爾侯國"], "en": ["Brunswick-Wolfenbüttel", "Brunswick"] },
+  "wikidata": "Q830084",
+  "time": { "start": 1269, "end": 1807 },
+  "summary": {
+    "zh": "1269年不倫瑞克－呂訥堡公國分割後形成的韋爾夫家族侯國，以沃爾芬比特爾為都，1753年遷回不倫瑞克。1807年被併入拿破崙的西發里亞王國，1815年復國為[[duchy-of-brunswick|不倫瑞克公國]]。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["duchy-of-brunswick"], "parent": "holy-roman-empire", "members": [], "tint": "#9a8a70" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

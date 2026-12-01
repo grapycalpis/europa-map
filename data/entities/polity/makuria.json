@@ -1,0 +1,41 @@
+{
+  "id": "makuria",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "馬庫里亞王國",
+    "en": "Makuria"
+  },
+  "aliases": {
+    "zh": [
+      "馬庫里亞"
+    ],
+    "en": [
+      "Kingdom of Makuria",
+      "Makkura"
+    ]
+  },
+  "wikidata": "Q829356",
+  "time": {
+    "start": 550,
+    "end": 1400,
+    "approx": true
+  },
+  "summary": {
+    "zh": "努比亞的基督教王國，以棟古拉為都，約7世紀至8世紀初合併北方的[[nobatia|諾巴提亞]]。652年與阿拉伯人訂立和約，此後長期維持獨立，14世紀起在[[mamluk-sultanate|馬木路克]]壓力下衰落。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "nobatia"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a9937a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

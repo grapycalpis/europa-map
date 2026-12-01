@@ -16,7 +16,7 @@
 <body>
 <a class="skip-link" href="#atlas" data-i18n="site.skip">跳到地圖</a>
 <div class="app">
-  <header class="topbar">
+  <header class="topbar" data-testid="topbar">
     <a class="brand" href="./">
       <span class="seal" aria-hidden="true"><span>歐</span><span>陸</span></span>
       <span class="brand-text">
@@ -56,6 +56,7 @@
     </div>
     <div class="map-scale" data-i18n-attr="aria-label:map.scale" aria-label="比例尺" role="img"><span class="map-scale-bar"></span><span class="map-scale-label"></span></div>
     <p class="map-status" id="map-status" role="status" hidden></p>
+    <div class="map-tip" id="map-tip" role="tooltip" hidden></div>
     <p class="map-attrib">
       <span class="attrib-approx" data-i18n="attr.approx">疆界為示意性近似，非測繪邊界</span>
       <span class="attrib-more">

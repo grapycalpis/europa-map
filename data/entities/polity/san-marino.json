@@ -1,0 +1,15 @@
+{
+  "id": "san-marino",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "聖馬利諾", "en": "San Marino", "orig": [{ "lang": "it", "text": "Repubblica di San Marino" }] },
+  "aliases": { "zh": ["聖馬利諾共和國", "聖馬力諾"], "en": ["Republic of San Marino", "Most Serene Republic of San Marino"] },
+  "wikidata": "Q238",
+  "time": { "start": 301, "approx": true },
+  "summary": {
+    "zh": "義大利半島東北部蒂塔諾山上的城市共和國。傳說由石匠聖馬利努斯於301年建立，這只是傳說年份，並無同時代史料佐證。中世紀發展為自治公社，此後一直保持獨立，是現存最古老的共和國之一。",
+    "en": "City-republic on Monte Titano; by tradition founded by Saint Marinus in 301 (a legendary date). One of the oldest surviving republics."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#7f9fc0" },
+  "provenance": { "authored_by": "historian-classical" }
+}

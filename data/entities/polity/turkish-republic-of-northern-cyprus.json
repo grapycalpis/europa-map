@@ -1,0 +1,16 @@
+{
+  "id": "turkish-republic-of-northern-cyprus",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "北賽普勒斯土耳其共和國", "en": "Turkish Republic of Northern Cyprus", "orig": [{ "lang": "tr", "text": "Kuzey Kıbrıs Türk Cumhuriyeti" }] },
+  "aliases": { "zh": ["北賽普勒斯", "土裔賽普勒斯人控制區"], "en": ["Northern Cyprus", "TRNC", "Turkish Cypriot-administered area"] },
+  "wikidata": null,
+  "time": { "start": 1983 },
+  "summary": { "zh": "1974年土耳其出兵後，島嶼北部由土裔賽普勒斯人控制，1983年宣布成立此「共和國」；僅獲土耳其承認，聯合國安理會第541號決議認定該宣告在法律上無效，國際上普遍視此地為[[cyprus|賽普勒斯]]領土。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#c89a6a" },
+  "sources": [
+    { "id": "s1", "work": "un-sc-res-541", "loc": "operative paragraph 2 (18 November 1983)", "claim": "安理會認定北賽普勒斯的建國宣告在法律上無效",
+      "evidence": { "url": "https://en.wikisource.org/wiki/United_Nations_Security_Council_Resolution_541", "quote": "as legally invalid and calls for its withdrawal" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

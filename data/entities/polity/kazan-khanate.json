@@ -1,0 +1,15 @@
+{
+  "id": "kazan-khanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "喀山汗國", "en": "Khanate of Kazan" },
+  "aliases": { "zh": [], "en": ["Kazan Khanate"] },
+  "wikidata": "Q186537",
+  "time": { "start": 1438, "end": 1552, "approx": true },
+  "summary": {
+    "zh": "被逐出[[golden-horde|金帳汗國]]的汗王烏魯·穆罕默德約1438年在伏爾加河中游、舊[[volga-bulgaria|伏爾加保加利亞]]之地建立的汗國，以喀山為都。與[[grand-duchy-of-moscow|莫斯科]]長期交戰，1552年被伊凡四世攻陷。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["golden-horde"], "successors": [], "parent": null, "members": [], "tint": "#9a9a6a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

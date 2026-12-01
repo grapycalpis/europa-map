@@ -1,0 +1,12 @@
+{
+  "id": "french-west-africa",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "法屬西非", "en": "French West Africa", "orig": [{ "lang": "fr", "text": "Afrique-Occidentale française" }] },
+  "aliases": { "zh": [], "en": ["AOF"] },
+  "wikidata": "Q210682",
+  "time": { "start": 1895, "end": 1958 },
+  "summary": { "zh": "1895年法國將西非各殖民地組成的聯邦，首府後設於達卡，轄塞內加爾、茅利塔尼亞、法屬蘇丹（今[[mali|馬利]]）等地；1958年各領地改為自治共和國，1960年相繼獨立。", "en": "" },
+  "detail": { "predecessors": [], "successors": ["mauritania", "mali"], "tint": "#8a9fb5" },
+  "provenance": { "authored_by": "historian-modern" }
+}

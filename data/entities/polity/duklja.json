@@ -1,0 +1,40 @@
+{
+  "id": "duklja",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "杜克利亞",
+    "en": "Duklja"
+  },
+  "aliases": {
+    "zh": [
+      "杜克利亞王國",
+      "迪奧克萊亞"
+    ],
+    "en": [
+      "Doclea",
+      "Dioclea"
+    ]
+  },
+  "wikidata": "Q1252942",
+  "time": {
+    "start": 1000,
+    "end": 1186,
+    "approx": true
+  },
+  "summary": {
+    "zh": "亞得里亞海東岸的塞爾維亞人公國，約當今蒙特內哥羅一帶。11世紀擺脫[[byzantine-empire|拜占庭]]控制，1077年統治者米哈伊洛獲教宗承認為王；12世紀後衰落，1186年前後併入拉什卡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9a7d9e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

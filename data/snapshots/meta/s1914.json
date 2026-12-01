@@ -1,0 +1,15 @@
+{
+  "id": "s1914",
+  "year": 1914,
+  "from": 1913,
+  "to": 1918,
+  "source": "hb:world_1914@4b5039e5",
+  "caption": {
+    "zh": "1914年：第一次世界大戰前夕，[[austria-hungary|奧匈帝國]]、[[russian-empire|俄羅斯帝國]]與[[ottoman-empire|鄂圖曼帝國]]仍並立",
+    "en": "1914: on the eve of the First World War"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1913年巴爾幹戰爭結束為始，代表大戰期間的戰前法定國界，適用到1918年帝國崩潰為止；戰時占領未畫出。已知限制：上游把亞塞拜然、喬治亞、亞美尼亞列為國家（1918年才獨立），已改屬俄羅斯帝國；冰島仍屬丹麥；阿拉伯半島內陸以單一塊呈現，未區分沙烏地與拉希德兩家；埃及1914年12月成為英國保護國、賽普勒斯同年11月被英國兼併，本快照未反映。",
+    "en": "Approximate, not surveyed boundaries. Pre-war legal borders; wartime occupations are not drawn. Upstream anachronisms in the Caucasus have been corrected."
+  }
+}

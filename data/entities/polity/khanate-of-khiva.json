@@ -1,0 +1,20 @@
+{
+  "id": "khanate-of-khiva",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "希瓦汗國", "en": "Khanate of Khiva" },
+  "aliases": { "zh": ["花剌子模汗國"], "en": ["Khiva Khanate", "Khwarazm"] },
+  "wikidata": "Q491106",
+  "time": { "start": 1511, "end": 1920 },
+  "summary": {
+    "zh": "1511年烏茲別克人的一支在阿姆河下游的花剌子模綠洲建立的汗國，後以希瓦為都；位於鹹海南岸，1873年成為[[russian-empire|俄羅斯]]保護國，1920年滅亡。",
+    "en": "Uzbek khanate in the Khwarazm oasis on the lower Amu Darya, founded in 1511; a Russian protectorate from 1873, abolished in 1920."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#b0a080"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

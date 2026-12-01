@@ -1,0 +1,42 @@
+{
+  "id": "kingdom-of-castile",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "卡斯提爾王國",
+    "en": "Kingdom of Castile"
+  },
+  "aliases": {
+    "zh": [
+      "卡斯提亞王國"
+    ],
+    "en": [
+      "Castile",
+      "Castilla"
+    ]
+  },
+  "wikidata": "Q179293",
+  "time": {
+    "start": 1035,
+    "end": 1230
+  },
+  "summary": {
+    "zh": "1035年斐迪南一世以卡斯提爾伯國稱王，1037年又取得雷昂。此後兩國數度分合，1085年阿方索六世攻下托雷多；1230年斐迪南三世最終合併兩國，形成[[crown-of-castile|卡斯提爾王冠]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "county-of-castile"
+    ],
+    "successors": [
+      "crown-of-castile"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#b0855a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

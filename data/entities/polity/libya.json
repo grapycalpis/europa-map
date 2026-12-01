@@ -1,0 +1,12 @@
+{
+  "id": "libya",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "利比亞", "en": "Libya", "orig": [{ "lang": "ar", "text": "ليبيا" }] },
+  "aliases": { "zh": ["阿拉伯利比亞民眾國", "利比亞國"], "en": ["Libyan Arab Jamahiriya", "State of Libya"] },
+  "wikidata": "Q1016",
+  "time": { "start": 1969 },
+  "summary": { "zh": "1969年政變推翻[[kingdom-of-libya|利比亞王國]]後成立的共和國，1977年起改稱「民眾國」，由格達費長期統治；2011年內戰中政權垮台，此後長期處於對立政府分治的局面。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-libya"], "successors": [], "tint": "#8f9f6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

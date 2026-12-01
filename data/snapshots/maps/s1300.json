@@ -1,0 +1,311 @@
+{
+  "snapshot": "s1300",
+  "source": "hb:world_1300@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Khanate of the Golden Horde": {
+      "polity": "golden-horde",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游 SUBJECTO 寫 Mongol Empire；1260年代以後蒙古帝國已分裂，金帳汗國實質獨立，去除隸屬關係。"
+    },
+    "Ryazan": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "羅斯諸公國（金帳汗國藩屬）",
+        "en": "Rus' principalities (under the Golden Horde)"
+      },
+      "fix_note": "名稱與形狀錯誤：梁贊只是奧卡河畔的一個公國，此塊約130萬 km²，涵蓋弗拉基米爾、特維爾、梁贊、斯摩稜斯克、切爾尼戈夫、基輔乃至加利西亞，當時是向金帳汗國納貢的眾多羅斯公國。暫改為文化區，需 geodata-engineer 以 override 拆分。"
+    },
+    "Mamluke Sultanate": {
+      "polity": "mamluk-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Ilkhanate": {
+      "polity": "ilkhanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Holy Roman Empire": {
+      "polity": "holy-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Novgorod": {
+      "polity": "novgorod-republic",
+      "level": 0,
+      "relation": "tributary",
+      "suzerain": "golden-horde",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Siberians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西伯利亞諸民族",
+        "en": "Siberian peoples"
+      }
+    },
+    "Hafsid Caliphate": {
+      "polity": "hafsid-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Samis": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Norway": {
+      "polity": "kingdom-of-norway",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Byzantine Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游把希臘本土與愛琴海諸島全畫入拜占庭；1300年時伊庇魯斯專制國、雅典公國、亞該亞侯國及威尼斯屬地各自分立。同一 feature 無法拆分，需以 override 修正。"
+    },
+    "Hungary": {
+      "polity": "kingdom-of-hungary",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "France": {
+      "polity": "kingdom-of-france",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Seljuk Caliphate": {
+      "polity": "sultanate-of-rum",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "ilkhanate",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱錯誤：塞爾柱君主稱蘇丹，從未自立為哈里發。此塊為安那托利亞的羅姆蘇丹國，1243年後是伊兒汗國的附庸，1300年前後已瀕臨解體。"
+    },
+    "Castile": {
+      "polity": "crown-of-castile",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "English territory": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游以 English territory 標示英格蘭王室領地（含威爾斯、愛爾蘭領地與加斯科涅），改為英格蘭王國。愛爾蘭全島都畫入，實際上英格蘭控制的範圍較小。"
+    },
+    "Morocco": {
+      "polity": "marinid-sultanate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Sweden": {
+      "polity": "kingdom-of-sweden",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Lithuania": {
+      "polity": "grand-duchy-of-lithuania",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Poland": {
+      "polity": "kingdom-of-poland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Aragón": {
+      "polity": "crown-of-aragon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Bulgar Khanate": {
+      "polity": "second-bulgarian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱錯誤：此塊位於多瑙河下游南岸，是以特爾諾沃為都的第二保加利亞帝國，不是汗國，也不是1236年已亡的伏爾加保加利亞。"
+    },
+    "Teutonic Knights": {
+      "polity": "state-of-the-teutonic-order",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Sicily": {
+      "polity": "kingdom-of-sicily",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "1282年西西里晚禱事件後，島嶼歸亞拉岡王室，大陸部分由安茹王室統治（後稱拿坡里王國），兩者都自稱西西里王國。此 feature 合併兩地，無法拆分，暫標為西西里王國。"
+    },
+    "Portugal": {
+      "polity": "kingdom-of-portugal",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Raška": {
+      "polity": "kingdom-of-serbia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Denmark": {
+      "polity": "kingdom-of-denmark",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Scotland": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Papal States": {
+      "polity": "papal-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Georgia": {
+      "polity": "kingdom-of-georgia",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "ilkhanate",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Granada": {
+      "polity": "emirate-of-granada",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Trebizond": {
+      "polity": "empire-of-trebizond",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Sardinia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩丁尼亞諸領地",
+        "en": "Sardinian domains"
+      },
+      "fix_note": "1300年時薩丁尼亞由阿博雷亞法官領地與比薩、熱那亞屬地分據，1324年後亞拉岡才進占，以文化區標示。"
+    },
+    "Britany": {
+      "polity": "duchy-of-brittany",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "kingdom-of-france",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游錯拼：Britany 應為 Brittany。"
+    },
+    "Navarre": {
+      "polity": "kingdom-of-navarre",
+      "level": 0,
+      "relation": "personal-union",
+      "suzerain": "kingdom-of-france",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Cyprus": {
+      "polity": "kingdom-of-cyprus",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Corsica": {
+      "polity": "republic-of-genoa",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "上游畫成無主區塊；1284年梅洛里亞海戰後科西嘉轉歸熱那亞。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Grand Duchy of Moscow": {
+      "polity": "grand-duchy-of-moscow",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "golden-horde",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "1300年時莫斯科仍是金帳汗國之下的一個公國，大公稱號要到14世紀才取得；沿用莫斯科大公國實體。上游面積過小，周邊羅斯地區被併入錯標的 Ryazan。"
+    },
+    "Venice": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    }
+  }
+}

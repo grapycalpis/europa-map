@@ -1,0 +1,21 @@
+{
+  "id": "kingdom-of-prussia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "普魯士王國", "en": "Kingdom of Prussia", "orig": [{ "lang": "de", "text": "Königreich Preußen" }] },
+  "aliases": { "zh": ["普魯士", "布蘭登堡－普魯士"], "en": ["Prussia", "Brandenburg-Prussia"] },
+  "wikidata": "Q27306",
+  "time": { "start": 1701, "end": 1918 },
+  "summary": {
+    "zh": "1701年布蘭登堡選侯腓特烈三世在[[duchy-of-prussia|普魯士公國]]加冕為「在普魯士的國王」，其各地領土遂合稱普魯士；18世紀奪取西利西亞並參與瓜分[[polish-lithuanian-commonwealth|波蘭]]，躋身歐洲強權。",
+    "en": "Kingdom proclaimed in 1701 by the Elector of Brandenburg in ducal Prussia; became a great power in the 18th century."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["duchy-of-prussia"],
+    "successors": [],
+    "parent": null,
+    "tint": "#4f6b8a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "principality-of-polotsk",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "波洛茨克公國",
+    "en": "Principality of Polotsk"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Polotsk"
+    ]
+  },
+  "wikidata": "Q517333",
+  "time": {
+    "start": 987,
+    "end": 1307,
+    "approx": true
+  },
+  "summary": {
+    "zh": "西德維納河上游的羅斯公國，由弗拉基米爾一世之子伊茲雅斯拉夫一系世襲，長期與基輔抗衡。13世紀後逐漸受[[grand-duchy-of-lithuania|立陶宛大公國]]控制，1307年前後併入。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7a8f7a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

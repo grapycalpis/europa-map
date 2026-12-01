@@ -1,0 +1,37 @@
+{
+  "id": "timurid-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "帖木兒帝國",
+    "en": "Timurid Empire"
+  },
+  "aliases": {
+    "zh": [
+      "帖木兒王朝"
+    ],
+    "en": [
+      "Timurids"
+    ]
+  },
+  "wikidata": "Q484195",
+  "time": {
+    "start": 1370,
+    "end": 1507
+  },
+  "summary": {
+    "zh": "帖木兒1370年在河中地區稱霸後建立，四方征戰，1402年在安卡拉擊敗並俘虜[[ottoman-empire|鄂圖曼]]蘇丹巴耶濟德一世。帖木兒死後帝國收縮，後裔在赫拉特等地延續至1507年。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6f8a9f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

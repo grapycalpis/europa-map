@@ -1,0 +1,12 @@
+{
+  "id": "swiss-confederation-1815-1848",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "瑞士邦聯（1815–1848）", "en": "Swiss Confederation (1815–1848)", "orig": [{ "lang": "de", "text": "Schweizerische Eidgenossenschaft" }] },
+  "aliases": { "zh": ["瑞士", "復辟時期的瑞士邦聯"], "en": ["Switzerland", "Restoration Switzerland"] },
+  "wikidata": null,
+  "time": { "start": 1815, "end": 1848 },
+  "summary": { "zh": "維也納會議承認由22個州組成的瑞士邦聯及其永久中立；各州高度自治，1847年分離聯盟戰爭後，翌年制定聯邦憲法改組為[[switzerland|瑞士聯邦]]。", "en": "" },
+  "detail": { "predecessors": ["helvetic-republic"], "successors": ["switzerland"], "tint": "#b4615c" },
+  "provenance": { "authored_by": "historian-modern" }
+}

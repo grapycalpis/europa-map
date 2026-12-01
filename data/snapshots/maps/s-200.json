@@ -1,0 +1,322 @@
+{
+  "snapshot": "s-200",
+  "source": "hb:world_bc200@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "#39": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      },
+      "fix_note": "上游未命名的紅海西岸丘陵；s-323、s-300 的同一區塊上游標為 Saharan pastoral nomads，此處沿用。"
+    },
+    "#40": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "上游未命名的日德蘭半島北端，與北歐同列為日耳曼諸部落，僅作示意。"
+    },
+    "Saharan pastoral nomads": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒哈拉游牧民",
+        "en": "Saharan pastoral nomads"
+      }
+    },
+    "Scythians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩爾馬提亞人與斯基泰人",
+        "en": "Sarmatians and Scythians"
+      },
+      "fix_note": "上游整片草原都標為 Scythians；前3至前2世紀薩爾馬提亞人已西進取代斯基泰人成為黑海北岸草原的主人，斯基泰人退守克里米亞一帶，改用涵蓋兩者的標籤。"
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Seleucid Kingdom": {
+      "polity": "seleucid-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "minor states": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "小亞細亞與高加索諸小國",
+        "en": "Minor states of Asia Minor and the Caucasus"
+      },
+      "fix_note": "上游籠統標為 minor states，涵蓋加拉太、本都、卡帕多細亞、亞美尼亞、阿特羅帕特尼與高加索諸國，無法拆分幾何；不指派給單一政權，以淡色區塊標示。"
+    },
+    "Arabs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿拉伯諸部落",
+        "en": "Arab tribes"
+      }
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Ptolemaic Kingdom": {
+      "polity": "ptolemaic-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Rome": {
+      "polity": "roman-republic",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游只標 Rome；政權是羅馬共和國。"
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Norsemen": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "日耳曼諸部落",
+        "en": "Germanic tribes"
+      },
+      "fix_note": "時代錯置：Norsemen（北方人）是維京時代的稱呼；前200年的斯堪地那維亞改用其他快照一致的「日耳曼諸部落」。"
+    },
+    "Celts": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "凱爾特人",
+        "en": "Celts"
+      }
+    },
+    "Kingdom of Syphax": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "馬賽西里人（韋爾米納王國）",
+        "en": "Masaesyli (kingdom of Vermina)"
+      },
+      "fix_note": "名稱過時：西法克斯已於前203年被俘。李維《羅馬史》31.11 與 31.19 記載前200年其子韋爾米納仍據有西努米底亞一隅並遣使羅馬，故改以韋爾米納與其族名標示；此王國存續年代不明，暫不建立政權實體。"
+    },
+    "Plain-Pottery culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "素面陶文化",
+        "en": "Plain-Pottery culture"
+      }
+    },
+    "Mauretania": {
+      "polity": "kingdom-of-mauretania",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Brushed Pottery culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "刷紋陶文化",
+        "en": "Brushed Pottery culture"
+      }
+    },
+    "Nabatean Kingdom": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "納巴泰人",
+        "en": "Nabataeans"
+      },
+      "fix_note": "時代錯置：納巴泰人此時仍是部落聯盟；有名可考的第一位統治者阿雷塔斯一世見於前169/168年，故前200年改為族群標籤。"
+    },
+    "Maan": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "米奈人",
+        "en": "Minaeans"
+      },
+      "fix_note": "上游拼作 Maan，即南阿拉伯的米奈（Ma'in）；此塊位於漢志的商隊路線一帶，並非米奈本土（葉門，在畫框外）。米奈王國的終結年代諸說不一，暫以族群標籤標示，不建立政權實體。"
+    },
+    "Bell-shaped burials culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "鐘形墓文化",
+        "en": "Bell-shaped burials culture"
+      }
+    },
+    "Macedon and Hellenic League": {
+      "polity": "kingdom-of-macedonia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游把腓力五世的馬其頓與其主導的希臘同盟畫成一塊；同盟成員名義上是盟邦而非領土，對應到馬其頓王國並於快照說明中註明。"
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Milograd culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "米洛格勒文化",
+        "en": "Milograd culture"
+      }
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Turcik tribes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西西伯利亞森林草原諸部",
+        "en": "West Siberian forest-steppe peoples"
+      },
+      "fix_note": "錯拼且時代錯置：Turcik 應為 Turkic；突厥語族群要到西元6世紀突厥汗國興起後才見於此區記載，前200年改用中性的地區標籤。"
+    },
+    "Carthage": {
+      "polity": "carthage",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Kingdom of Gala": {
+      "polity": "kingdom-of-numidia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱過時：加拉是馬西尼薩之父，前3世紀末已死。前200年此地由馬西尼薩統治，李維《羅馬史》31.11 記載元老院祝賀他「收復並擴大了祖傳王國」，對應到努米底亞王國。"
+    },
+    "Bosporan Kingdom": {
+      "polity": "bosporan-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Eastern Masurian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "東馬祖里文化",
+        "en": "Eastern Masurian culture"
+      }
+    },
+    "Meroe": {
+      "polity": "kingdom-of-kush",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游以都城麥羅埃為名；政權是庫施王國，統一對應。"
+    },
+    "Pomeranian culture ": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波美拉尼亞文化",
+        "en": "Pomeranian culture"
+      },
+      "fix_note": "上游 NAME 結尾多一個空格（鍵照錄以便比對），標籤去除空格。"
+    },
+    "?": {
+      "drop": true,
+      "fix_note": "上游 NAME 為「?」（東色雷斯至多布羅加），依計畫 §7 捨棄，顯示為陸地。此地前200年為色雷斯諸部與黑海沿岸希臘城市，不臆測歸屬。"
+    },
+    "Dardania": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "達爾達尼人",
+        "en": "Dardani"
+      }
+    },
+    "Western Masurian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西馬祖里文化",
+        "en": "Western Masurian culture"
+      }
+    },
+    "Curonians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "西波羅的文化（庫爾蘭）",
+        "en": "Western Balts (Courland)"
+      },
+      "fix_note": "時代錯置：庫爾蘭人之名要到9世紀的文獻才出現；改以地區稱呼當地的西波羅的文化。"
+    },
+    "Pergamon": {
+      "polity": "kingdom-of-pergamon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Sambian-Nothangian culture": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "桑比亞－納坦吉亞文化",
+        "en": "Sambian-Natangian culture"
+      }
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    }
+  }
+}

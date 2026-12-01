@@ -1,0 +1,12 @@
+{
+  "id": "switzerland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "瑞士", "en": "Switzerland", "orig": [{ "lang": "de", "text": "Schweiz" }, { "lang": "fr", "text": "Suisse" }, { "lang": "it", "text": "Svizzera" }] },
+  "aliases": { "zh": ["瑞士聯邦"], "en": ["Swiss Confederation"] },
+  "wikidata": "Q39",
+  "time": { "start": 1848 },
+  "summary": { "zh": "1848年聯邦憲法建立的聯邦國家，以伯恩為聯邦城市，今由26個州組成；奉行永久中立，未參與兩次世界大戰，2002年加入聯合國。", "en": "" },
+  "detail": { "predecessors": ["swiss-confederation-1815-1848"], "successors": [], "tint": "#b4615c" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "state-of-palestine",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴勒斯坦", "en": "State of Palestine", "orig": [{ "lang": "ar", "text": "دولة فلسطين" }] },
+  "aliases": { "zh": ["巴勒斯坦國", "約旦河西岸與加薩走廊"], "en": ["Palestine", "West Bank and Gaza Strip"] },
+  "wikidata": "Q219060",
+  "time": { "start": 1988 },
+  "summary": { "zh": "1988年宣布建國，主張以約旦河西岸（含東耶路撒冷）與加薩走廊為領土；這些地區自1967年起由[[israel|以色列]]占領，國際法院2004年諮詢案即以「被占領巴勒斯坦領土」稱之。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#7a9a6a" },
+  "sources": [
+    { "id": "s1", "work": "icj-wall-advisory-2004", "loc": "Advisory Opinion of 9 July 2004, request for advisory opinion", "claim": "聯合國大會向國際法院提出的諮詢問題以「被占領巴勒斯坦領土」稱呼該地區，並稱以色列為占領國",
+      "evidence": { "url": "https://www.icj-cij.org/case/131", "quote": "the wall being built by Israel, the occupying Power, in the Occupied Palestinian Territory" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-the-netherlands",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "荷蘭王國", "en": "Kingdom of the Netherlands", "orig": [{ "lang": "nl", "text": "Koninkrijk der Nederlanden" }] },
+  "aliases": { "zh": ["荷蘭", "尼德蘭聯合王國"], "en": ["Netherlands", "United Kingdom of the Netherlands"] },
+  "wikidata": "Q29999",
+  "time": { "start": 1815 },
+  "summary": { "zh": "1815年維也納會議將北方的荷蘭與南方原奧屬尼德蘭合併為聯合王國；1830年南部獨立為[[kingdom-of-belgium|比利時]]，1839年獲承認，此後本土疆域大致穩定至今。", "en": "" },
+  "detail": { "predecessors": ["batavian-republic"], "successors": [], "tint": "#c98a4b" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ukraine",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "烏克蘭", "en": "Ukraine", "orig": [{ "lang": "uk", "text": "Україна" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q212",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年[[soviet-union|蘇聯]]解體時宣布獨立並經公投確認；2014年克里米亞遭[[russia|俄羅斯]]兼併、東部爆發戰事，聯合國大會決議重申其領土完整，2022年俄羅斯發動全面入侵。", "en": "" },
+  "detail": { "predecessors": ["ukrainian-ssr"], "successors": [], "tint": "#9ab06a" },
+  "sources": [
+    { "id": "s1", "work": "un-ga-res-68-262", "loc": "operative paragraph 1", "claim": "聯合國大會重申烏克蘭的領土完整",
+      "evidence": { "url": "https://en.wikisource.org/wiki/United_Nations_General_Assembly_Resolution_68/262", "quote": "Affirms its commitment to the sovereignty, political independence, unity and territorial integrity of Ukraine" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

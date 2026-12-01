@@ -1,0 +1,37 @@
+{
+  "id": "kingdom-of-bohemia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "波希米亞王國",
+    "en": "Kingdom of Bohemia"
+  },
+  "aliases": {
+    "zh": [
+      "波西米亞王國"
+    ],
+    "en": [
+      "Bohemia"
+    ]
+  },
+  "wikidata": "Q42585",
+  "time": {
+    "start": 1198,
+    "end": 1918
+  },
+  "summary": {
+    "zh": "普舍美斯家族統治的波希米亞公國於1198年取得世襲王號，國王並為帝國選侯。14世紀盧森堡家族的查理四世以布拉格為帝都，1526年起王位由哈布斯堡家族繼承。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#a3706e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

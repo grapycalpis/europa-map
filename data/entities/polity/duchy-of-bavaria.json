@@ -1,0 +1,36 @@
+{
+  "id": "duchy-of-bavaria",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "巴伐利亞公國",
+    "en": "Duchy of Bavaria"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Bavaria"
+    ]
+  },
+  "wikidata": "Q47261",
+  "time": {
+    "start": 555,
+    "end": 1623,
+    "approx": true
+  },
+  "summary": {
+    "zh": "6世紀起由阿吉洛爾芬家族統治的公國，788年被併入[[kingdom-of-the-franks|法蘭克王國]]，後為[[east-francia|東法蘭克]]的部族公國。1180年起由維特爾斯巴赫家族統治，1623年升為選侯國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#6c8fb5"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

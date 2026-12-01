@@ -1,0 +1,41 @@
+{
+  "id": "kingdom-of-poland",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "波蘭王國",
+    "en": "Kingdom of Poland"
+  },
+  "aliases": {
+    "zh": [
+      "波蘭"
+    ],
+    "en": [
+      "Crown of the Kingdom of Poland",
+      "Poland",
+      "Poland-Lithuania"
+    ]
+  },
+  "wikidata": null,
+  "time": {
+    "start": 1025,
+    "end": 1795
+  },
+  "summary": {
+    "zh": "1025年波列斯瓦夫一世加冕而成立，1138年起分裂為諸公國，1320年重新統一。1385年與[[grand-duchy-of-lithuania|立陶宛大公國]]結成共主聯合，1569年組成波蘭立陶宛聯邦，1795年被瓜分而亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "duchy-of-poland"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b4707a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "fatimid-caliphate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "法蒂瑪哈里發國",
+    "en": "Fatimid Caliphate"
+  },
+  "aliases": {
+    "zh": [
+      "法蒂瑪王朝",
+      "法提瑪王朝"
+    ],
+    "en": [
+      "Fatimids"
+    ]
+  },
+  "wikidata": "Q160307",
+  "time": {
+    "start": 909,
+    "end": 1171
+  },
+  "summary": {
+    "zh": "伊斯瑪儀派建立的什葉派哈里發國，909年在伊夫里奇亞推翻[[aghlabid-emirate|阿格拉布王朝]]，969年征服埃及並營建開羅為都。後期由權臣掌政，1171年薩拉丁廢之，建立[[ayyubid-sultanate|艾尤布王朝]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "ayyubid-sultanate"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#5f8f7a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "safavid-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "薩法維帝國", "en": "Safavid Empire", "orig": [{ "lang": "fa", "text": "صفویان" }] },
+  "aliases": { "zh": ["薩法維王朝", "薩非王朝"], "en": ["Safavid dynasty", "Safavid Iran"] },
+  "wikidata": "Q18234383",
+  "time": { "start": 1501, "end": 1736 },
+  "summary": {
+    "zh": "1501年伊斯瑪儀一世攻取大不里士、取代[[aq-qoyunlu|白羊王朝]]而建立的伊朗王朝，以十二伊瑪目派什葉派為國教；與[[ottoman-empire|鄂圖曼帝國]]長期爭奪高加索與兩河流域，1722年伊斯法罕失陷後衰亡。",
+    "en": "Iranian dynasty founded by Ismail I in 1501 that made Twelver Shi'ism the state religion; long rival of the Ottomans, collapsing after 1722."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["aq-qoyunlu"],
+    "successors": [],
+    "parent": null,
+    "tint": "#5fa3a0"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

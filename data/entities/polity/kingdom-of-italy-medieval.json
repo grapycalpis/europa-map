@@ -1,0 +1,42 @@
+{
+  "id": "kingdom-of-italy-medieval",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "義大利王國（中世紀）",
+    "en": "Kingdom of Italy (medieval)"
+  },
+  "aliases": {
+    "zh": [
+      "義大利王國"
+    ],
+    "en": [
+      "Regnum Italiae",
+      "Kingdom of Italy"
+    ]
+  },
+  "wikidata": null,
+  "time": {
+    "start": 888,
+    "end": 962
+  },
+  "summary": {
+    "zh": "[[carolingian-empire|卡洛林帝國]]解體後，義大利北部與中部的王位由斯波萊托、弗留利等地諸侯與勃艮第王族輪番爭奪。962年奧托一世稱帝後，王國成為[[holy-roman-empire|神聖羅馬帝國]]的組成部分。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "carolingian-empire"
+    ],
+    "successors": [
+      "holy-roman-empire"
+    ],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#9fae7a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "estonia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "愛沙尼亞", "en": "Estonia", "orig": [{ "lang": "et", "text": "Eesti" }] },
+  "aliases": { "zh": ["愛沙尼亞共和國"], "en": ["Republic of Estonia"] },
+  "wikidata": "Q191",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年宣布獨立，經獨立戰爭後於1920年《塔爾圖條約》獲[[russian-sfsr|蘇俄]]承認；1940年遭[[soviet-union|蘇聯]]占領併入，1991年恢復獨立，2004年加入歐盟與北約。", "en": "" },
+  "detail": { "predecessors": ["russian-empire"], "successors": [], "tint": "#6a8aa8" },
+  "provenance": { "authored_by": "historian-modern" }
+}

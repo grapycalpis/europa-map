@@ -1,0 +1,12 @@
+{
+  "id": "slovakia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "斯洛伐克", "en": "Slovakia", "orig": [{ "lang": "sk", "text": "Slovensko" }] },
+  "aliases": { "zh": ["斯洛伐克共和國"], "en": ["Slovak Republic"] },
+  "wikidata": "Q214",
+  "time": { "start": 1993 },
+  "summary": { "zh": "1993年[[czechoslovakia|捷克斯洛伐克]]和平分裂後獨立，以布拉提斯拉瓦為首都，2004年加入歐盟與北約。", "en": "" },
+  "detail": { "predecessors": ["czechoslovakia"], "successors": [], "tint": "#7a9ab0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

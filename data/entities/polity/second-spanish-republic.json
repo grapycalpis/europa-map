@@ -1,0 +1,12 @@
+{
+  "id": "second-spanish-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西班牙第二共和國", "en": "Second Spanish Republic", "orig": [{ "lang": "es", "text": "Segunda República Española" }] },
+  "aliases": { "zh": ["西班牙共和國"], "en": ["Spanish Republic"] },
+  "wikidata": "Q178038",
+  "time": { "start": 1931, "end": 1939 },
+  "summary": { "zh": "1931年國王出走後成立的共和國，推動土地改革與政教分離；1936年軍事叛變引發西班牙內戰，1939年共和政府戰敗，由[[francoist-spain|佛朗哥政權]]取代。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-spain"], "successors": ["francoist-spain"], "tint": "#b88f6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

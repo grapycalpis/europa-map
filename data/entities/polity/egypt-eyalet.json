@@ -1,0 +1,21 @@
+{
+  "id": "egypt-eyalet",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "埃及省（鄂圖曼）", "en": "Egypt Eyalet", "orig": [{ "lang": "tr", "text": "Eyâlet-i Mısır" }] },
+  "aliases": { "zh": ["鄂圖曼埃及"], "en": ["Ottoman Egypt"] },
+  "wikidata": "Q491507",
+  "time": { "start": 1517, "end": 1867 },
+  "summary": {
+    "zh": "1517年[[ottoman-empire|鄂圖曼]]滅[[mamluk-sultanate|馬木路克蘇丹國]]後設立的埃及行省，由總督治理，但馬木路克貝伊長期掌握實權；19世紀在穆罕默德·阿里治下近乎獨立，1867年改為[[khedivate-of-egypt|赫迪夫國]]。",
+    "en": "Ottoman province of Egypt after the conquest of 1517, in which Mamluk beys long held real power; became the Khedivate in 1867."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["mamluk-sultanate"],
+    "successors": ["khedivate-of-egypt"],
+    "parent": null,
+    "tint": "#c9b27a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

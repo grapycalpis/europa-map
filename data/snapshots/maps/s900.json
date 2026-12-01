@@ -1,0 +1,404 @@
+{
+  "snapshot": "s900",
+  "source": "hb:world_900@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Abbasid Caliphate": {
+      "polity": "abbasid-caliphate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Khazars": {
+      "polity": "khazar-khaganate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Tuaregs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "圖阿雷格人",
+        "en": "Tuaregs"
+      }
+    },
+    "Berbers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "柏柏人諸部落",
+        "en": "Berber tribes"
+      }
+    },
+    "Oghuz Turks": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "烏古斯人",
+        "en": "Oghuz Turks"
+      }
+    },
+    "Kyivan Rus": {
+      "polity": "kievan-rus",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Byzantine Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Aghlabid Emirate": {
+      "polity": "aghlabid-emirate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Sami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Idrisid Caliphate": {
+      "polity": "idrisid-dynasty",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "名稱錯誤：伊德里斯王朝的統治者稱伊瑪目或埃米爾，未曾建立哈里發國。"
+    },
+    "Slavic tribes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯拉夫諸部落",
+        "en": "Slavic tribes"
+      }
+    },
+    "Bedouins": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "貝都因人",
+        "en": "Bedouins"
+      }
+    },
+    "Emirate of Córdoba": {
+      "polity": "emirate-of-cordoba",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "East Francia": {
+      "polity": "east-francia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "West Francia": {
+      "polity": "west-francia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Carolingian Empire": {
+      "polity": "kingdom-of-italy-medieval",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "時代錯置：卡洛林帝國888年已解體。此塊涵蓋義大利北中部、上下勃艮第與洛塔林吉亞，900年時分屬義大利王國、勃艮第諸王國，洛塔林吉亞則歸東法蘭克。暫以面積較大的義大利王國標示，需 geodata-engineer 以 override 拆分。"
+    },
+    "Volga Bulgars": {
+      "polity": "volga-bulgaria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Makkura": {
+      "polity": "makuria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Kingdom of Norway": {
+      "polity": "kingdom-of-norway",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Avars": {
+      "polity": "principality-of-hungary",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "時代錯置：阿瓦爾人在9世紀初已從史料中消失。此塊為喀爾巴阡盆地東部，895至900年間已被馬札爾人征服，改為匈牙利大公國。"
+    },
+    "Magyars": {
+      "merge_into": "Pechenegs",
+      "fix_note": "時代錯置：此塊是黑海北岸的「埃泰爾克茲」，馬札爾人約895年被佩切涅格人逐出後遷入喀爾巴阡盆地，900年時此地已屬佩切涅格人，併入佩切涅格人文化區。"
+    },
+    "Bulgars": {
+      "polity": "first-bulgarian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Great Moravia": {
+      "polity": "great-moravia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游 PARTOF 寫 Slavic tribes；大摩拉維亞是獨立國家，去除隸屬關係。"
+    },
+    "Baltic tribes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波羅的諸部落",
+        "en": "Baltic tribes"
+      }
+    },
+    "Croatian kingdom": {
+      "polity": "duchy-of-croatia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "名稱時代錯置：克羅埃西亞約925年托米斯拉夫稱王後才成為王國，900年時仍是公國。"
+    },
+    "#28": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "諾斯人（冰島）",
+        "en": "Norse settlers (Iceland)"
+      },
+      "fix_note": "上游未命名的冰島；870年代起已有諾斯人移居，930年才設立全島議會，補上文化區標籤。"
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Swedes and Goths": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯維阿人與耶阿特人",
+        "en": "Swedes and Geats"
+      }
+    },
+    "Irlanda": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛爾蘭諸小王國",
+        "en": "Irish petty kingdoms"
+      },
+      "fix_note": "上游錯拼：Irlanda 應為 Ireland。"
+    },
+    "Danes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "丹人",
+        "en": "Danes"
+      }
+    },
+    "Mercia": {
+      "polity": "kingdom-of-mercia",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "kingdom-of-wessex",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游沿用800年的英格蘭格局。900年時麥西亞東半部（含東安格利亞）屬丹麥法區，西半部由埃塞爾雷德治理並奉威塞克斯為主，改為威塞克斯的附庸；丹麥法區無法從同一 feature 拆出。"
+    },
+    "Asturias": {
+      "polity": "kingdom-of-asturias",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Serbia": {
+      "polity": "principality-of-serbia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Lombard duchies": {
+      "polity": "duchy-of-benevento",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "此塊為義大利南部的倫巴底貝內文托親王國（及其分出的薩萊諾、卡普阿）。"
+    },
+    "Chuds": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "楚德人",
+        "en": "Chuds"
+      }
+    },
+    "Pechenegs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "佩切涅格人",
+        "en": "Pechenegs"
+      }
+    },
+    "#39": {
+      "merge_into": "Kingdom of Norway",
+      "fix_note": "上游未命名的挪威內陸，併入挪威王國。"
+    },
+    "Polyanians": {
+      "merge_into": "Kyivan Rus",
+      "fix_note": "波利亞尼人是基輔一帶的東斯拉夫部族，900年時已是基輔羅斯的核心，併入基輔羅斯。"
+    },
+    "Picts": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "9世紀中葉起皮克特人與蘇格蘭人已在同一王室下合併，900年前後史料開始稱「阿爾巴王國」，改為蘇格蘭王國。"
+    },
+    "Celtic kingdoms": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "不列顛人諸王國",
+        "en": "Brittonic kingdoms"
+      }
+    },
+    "Emirate of Sicily": {
+      "polity": "emirate-of-sicily",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Britany": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布列塔尼人",
+        "en": "Bretons"
+      },
+      "fix_note": "上游錯拼：Britany 應為 Brittany。"
+    },
+    "Welsh": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "威爾斯諸王國",
+        "en": "Welsh kingdoms"
+      }
+    },
+    "Scots": {
+      "merge_into": "Picts",
+      "fix_note": "蘇格蘭人（達爾里阿達）與皮克特人已合為同一王國，併入蘇格蘭王國。"
+    },
+    "Wessex": {
+      "polity": "kingdom-of-wessex",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Northumbria": {
+      "polity": "kingdom-of-northumbria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "900年時諾森布里亞南部由丹麥人以約克為中心立王統治，名稱沿用諾森布里亞。"
+    },
+    "Chelmia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "札胡姆列",
+        "en": "Zachlumia"
+      },
+      "fix_note": "上游拼為 Chelmia，即札胡姆列（Zachlumia），亞得里亞海岸的斯拉夫小公國。"
+    },
+    "Cyprus": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "contested",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "688至965年間賽普勒斯由拜占庭與阿拉伯人共管，上游畫成獨立區塊，改為拜占庭並標為爭議。"
+    },
+    "Essex": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "丹麥法區",
+        "en": "Danelaw"
+      },
+      "fix_note": "上游沿用800年的格局。900年時艾塞克斯已屬丹麥人統治的丹麥法區，不再是獨立王國。"
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      },
+      "fix_note": "上游有兩個 Guanches feature 幾何重複，清理時已去除重複的一塊（見 names 的 dropped）。"
+    },
+    "Kent": {
+      "merge_into": "Wessex",
+      "fix_note": "時代錯置：肯特自825年前後已歸威塞克斯統治，併入威塞克斯。"
+    }
+  }
+}

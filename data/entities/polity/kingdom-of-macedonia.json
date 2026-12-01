@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-macedonia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "馬其頓王國", "en": "Kingdom of Macedonia", "orig": [{ "lang": "grc", "text": "Μακεδονία" }] },
+  "aliases": { "zh": ["馬其頓", "古馬其頓", "亞歷山大帝國", "馬其頓帝國"], "en": ["Macedon", "Ancient Macedonia", "Empire of Alexander", "Macedonian Empire", "Antigonid Macedonia"] },
+  "wikidata": null,
+  "time": { "start": -700, "end": -168, "approx": true },
+  "summary": {
+    "zh": "希臘北部的王國。阿吉德王朝的腓力二世於前4世紀稱霸希臘，其子亞歷山大征服[[achaemenid-empire|阿契美尼德帝國]]。亞歷山大死後歷經卡山德等繼業者統治，前277年起由安提柯王朝治理，前168年皮德納戰役敗於[[roman-republic|羅馬]]後滅亡。",
+    "en": "Northern Greek kingdom; under Philip II and Alexander it dominated Greece and conquered Persia. Ended after defeat by Rome at Pydna in 168 BC."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#8a6fa3" },
+  "provenance": { "authored_by": "historian-classical" }
+}

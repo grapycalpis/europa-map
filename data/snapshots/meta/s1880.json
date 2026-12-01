@@ -1,0 +1,15 @@
+{
+  "id": "s1880",
+  "year": 1880,
+  "from": 1878,
+  "to": 1885,
+  "source": "hb:world_1880@4b5039e5",
+  "caption": {
+    "zh": "1880年：柏林會議後的巴爾幹，[[german-empire|德意志帝國]]與[[kingdom-of-italy|義大利王國]]已完成統一",
+    "en": "1880: the Balkans after the Congress of Berlin; Germany and Italy newly unified"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1878年柏林會議為始，適用到1885年保加利亞合併東魯米利亞為止。已知限制：上游巴爾幹形狀錯誤嚴重，[[bulgaria|保加利亞]]塊含克里特島與馬其頓、[[greece|希臘]]塊北延至塞薩洛尼基，皆與1878年後的實際疆界不符；利比亞沿岸的鄂圖曼屬地與撒哈拉無名塊相連而被捨棄；卡爾斯仍畫在鄂圖曼境內；突尼斯1881年成為法國保護國、埃及1882年遭英國占領，本快照未反映。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: Balkan shapes are badly wrong upstream (Bulgaria includes Crete and Macedonia; Greece extends to Thessaloniki); Ottoman Libya is missing."
+  }
+}

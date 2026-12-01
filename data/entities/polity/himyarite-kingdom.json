@@ -1,0 +1,15 @@
+{
+  "id": "himyarite-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "希木葉爾王國", "en": "Himyarite Kingdom" },
+  "aliases": { "zh": ["希木葉爾", "希米亞爾王國", "希姆葉爾"], "en": ["Himyar", "Himyarites"] },
+  "wikidata": "Q289577",
+  "time": { "start": -110, "end": 525, "approx": true },
+  "summary": {
+    "zh": "葉門高地的南阿拉伯王國，約前110年興起，3世紀末兼併示巴而統一南阿拉伯。4世紀末王室改信猶太教；525年被紅海對岸的阿克蘇姆王國攻滅。",
+    "en": "South Arabian kingdom in highland Yemen (c. 110 BC); unified South Arabia in the late 3rd century and fell to Aksum in 525."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#9a7a9a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

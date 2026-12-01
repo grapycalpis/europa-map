@@ -1,0 +1,15 @@
+{
+  "id": "bosporan-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "博斯普魯斯王國", "en": "Bosporan Kingdom" },
+  "aliases": { "zh": ["奇梅里亞博斯普魯斯王國", "博斯普蘭王國"], "en": ["Kingdom of the Cimmerian Bosporus", "Bosporus"] },
+  "wikidata": "Q321371",
+  "time": { "start": -438, "end": 370, "approx": true },
+  "summary": {
+    "zh": "以刻赤海峽兩岸為中心的希臘化王國，首都潘提卡彭。前438年起由斯巴達科斯王朝統治，以向希臘輸出穀物致富；前2世紀末歸本都的米特里達梯六世，其後成為[[roman-empire|羅馬]]的附庸王國，延續到4世紀。",
+    "en": "Greek kingdom on both shores of the Kerch Strait, ruled from Panticapaeum; later a Roman client kingdom lasting into the 4th century."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#6a8fa0" },
+  "provenance": { "authored_by": "historian-classical" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "wattasid-sultanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "瓦塔斯王朝", "en": "Wattasid Sultanate" },
+  "aliases": { "zh": ["瓦塔西德王朝"], "en": ["Wattasids", "Wattasid dynasty"] },
+  "wikidata": null,
+  "time": { "start": 1472, "end": 1554 },
+  "summary": {
+    "zh": "原為[[marinid-sultanate|馬林王朝]]的宰相家族，1472年攻下非斯，自立為摩洛哥蘇丹。在位期間葡萄牙人奪占沿岸據點，南方的薩阿德王朝崛起，1554年瓦塔斯王朝為其所滅。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": ["marinid-sultanate"], "successors": [], "parent": null, "members": [], "tint": "#a38a66" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

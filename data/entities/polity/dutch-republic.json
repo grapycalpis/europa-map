@@ -1,0 +1,21 @@
+{
+  "id": "dutch-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "尼德蘭聯省共和國", "en": "Dutch Republic", "orig": [{ "lang": "nl", "text": "Republiek der Zeven Verenigde Nederlanden" }] },
+  "aliases": { "zh": ["荷蘭共和國", "聯省共和國"], "en": ["Republic of the Seven United Netherlands", "United Provinces"] },
+  "wikidata": "Q170072",
+  "time": { "start": 1581, "end": 1795 },
+  "summary": {
+    "zh": "尼德蘭北部七省反抗[[kingdom-of-spain|西班牙]]，1581年宣布廢黜腓力二世，組成以聯省議會為核心的共和國；17世紀成為商業與海上強權，1648年獲正式承認，1795年由[[batavian-republic|巴達維亞共和國]]取代。",
+    "en": "Federal republic of the seven northern Netherlands provinces that renounced Philip II in 1581; a leading commercial and naval power until 1795."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["habsburg-netherlands"],
+    "successors": ["batavian-republic"],
+    "parent": null,
+    "tint": "#d9904a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

@@ -77,6 +77,7 @@ npm run report:unlinked  # 未加連結的提及報告，輸出到 reports/
   - 然後用 `node scripts/serve.mjs --dir .cache/build-<agent> --port <自選>` 提供服務。
 - 每個 agent 只能寫自己被分配的路徑。`.claude/hooks/guard-paths.mjs` 會依 `agent_type` 強制執行，越界的寫入會被拒絕。
 - 多人會寫的資料一律「一筆一檔」，不要把多個實體塞進同一個檔案。
+- **`data/` 底下的檔案一律用 Write 或 Edit 工具寫入**，不要用腳本或 shell 重新導向批次產生。原因是寫入帳本只記錄工具寫入，用腳本寫的話，帳本會漏記，出處稽核就無法確認誰寫過哪個檔案。
 - 跨時代的實體需求，寫一個請求檔到 `data/inbox/<自己的 agent 名>/<id>.json`，由 entity-linker 合併。
 - historian 不要手打 Wikidata QID，由 entity-linker 查詢後填入。
 - 查核者只能拿到出處和要驗證的主張，不讀作者的推理過程，而且必須自己重新抓證據。

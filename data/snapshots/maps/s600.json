@@ -1,0 +1,265 @@
+{
+  "snapshot": "s600",
+  "source": "hb:world_600@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Eastern Roman Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Sasanian Empire": {
+      "polity": "sasanian-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Saami": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Frankish Kingdom": {
+      "polity": "kingdom-of-the-franks",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Visigothic Kingdom": {
+      "polity": "visigothic-kingdom",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Avars": {
+      "polity": "avar-khaganate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Hejaz": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "漢志阿拉伯部落",
+        "en": "Arab tribes of the Hejaz"
+      }
+    },
+    "Lombard principalities": {
+      "polity": "kingdom-of-the-lombards",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "上游名稱改為倫巴底王國（含半自主的斯波萊托、貝內文托公國）。此 feature 另含科西嘉，600年時科西嘉仍屬拜占庭，同一 feature 無法拆分。"
+    },
+    "#15": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "不列顛人與盎格魯人諸王國",
+        "en": "Brittonic and Anglian kingdoms"
+      },
+      "fix_note": "上游未命名的威爾斯、英格蘭北部與蘇格蘭南部，當時由不列顛人諸王國與伯尼西亞、德伊勒等盎格魯王國分據，補上文化區標籤。"
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Neustria": {
+      "merge_into": "Frankish Kingdom",
+      "fix_note": "紐斯特里亞是法蘭克王國的分國之一，不是獨立政權，併入法蘭克王國。"
+    },
+    "Blemmyes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布雷米人",
+        "en": "Blemmyes"
+      }
+    },
+    "Khazars": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "可薩人",
+        "en": "Khazars"
+      },
+      "fix_note": "時代錯置：可薩汗國要到7世紀中葉西突厥汗國瓦解後才立國，600年時可薩人仍附屬於西突厥，改為文化區。"
+    },
+    "Nobatia": {
+      "polity": "nobatia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "#22": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛爾蘭諸小王國",
+        "en": "Irish petty kingdoms"
+      },
+      "fix_note": "上游未命名的愛爾蘭島，補上文化區標籤。"
+    },
+    "Cantia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "盎格魯－撒克遜諸王國",
+        "en": "Anglo-Saxon kingdoms"
+      },
+      "fix_note": "上游標為 Cantia（肯特），但此塊涵蓋英格蘭東南與中部大片地區，遠超過肯特王國；改為盎格魯－撒克遜諸王國的文化區標籤。"
+    },
+    "Saxons": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "撒克遜人",
+        "en": "Saxons"
+      }
+    },
+    "Frisians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "弗里斯蘭人",
+        "en": "Frisians"
+      }
+    },
+    "Slavs": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯拉夫人",
+        "en": "Slavs"
+      },
+      "fix_note": "上游 SUBJECTO 寫 Eastern Roman Empire；東阿爾卑斯的斯拉夫人此時受阿瓦爾人支配，並非拜占庭屬民，去除隸屬關係。"
+    },
+    "Bulgars": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "保加爾人",
+        "en": "Bulgars"
+      }
+    },
+    "#28": {
+      "polity": "avar-khaganate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "時代錯置：上游標為 Ostrogoths，但東哥德王國已於553年前後滅亡。此塊位於多瑙河中游（今奧地利東部），600年時屬阿瓦爾人勢力範圍。"
+    },
+    "Swedes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "斯維阿人",
+        "en": "Swedes (Svear)"
+      }
+    },
+    "#30": {
+      "merge_into": "Danes",
+      "fix_note": "上游未命名的日德蘭半島，併入丹人文化區。"
+    },
+    "Danes": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "丹人",
+        "en": "Danes"
+      }
+    },
+    "Vasconia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "巴斯克人",
+        "en": "Basques (Vascones)"
+      },
+      "fix_note": "上游標為法蘭克屬地 Vasconia；瓦斯科尼亞公國到602年才由法蘭克人設立，且此塊位於庇里牛斯山南側的巴斯克地區，改為巴斯克人文化區。"
+    },
+    "Broërec": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "布列塔尼人",
+        "en": "Bretons"
+      }
+    },
+    "#35": {
+      "merge_into": "Frankish Kingdom",
+      "fix_note": "上游未命名的法蘭德斯沿海，屬法蘭克王國。"
+    },
+    "Dumnonia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "杜姆諾尼亞（不列顛人）",
+        "en": "Dumnonia (Britons)"
+      }
+    },
+    "#37": {
+      "merge_into": "Danes",
+      "fix_note": "上游未命名的日德蘭北部，併入丹人文化區。"
+    },
+    "#38": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "時代錯置：上游標為 Ostrogoths；此塊為伊斯特里亞半島，600年時屬拜占庭的拉溫納總督區。"
+    },
+    "Guta": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "哥得蘭人",
+        "en": "Gutes"
+      }
+    },
+    "#40": {
+      "merge_into": "Danes",
+      "fix_note": "上游未命名的菲因島，併入丹人文化區。"
+    },
+    "#42": {
+      "merge_into": "Danes",
+      "fix_note": "上游未命名的洛蘭島，併入丹人文化區。"
+    }
+  }
+}

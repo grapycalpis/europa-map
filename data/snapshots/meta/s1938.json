@@ -1,0 +1,15 @@
+{
+  "id": "s1938",
+  "year": 1938,
+  "from": 1938,
+  "to": 1939,
+  "source": "hb:world_1938@4b5039e5",
+  "caption": {
+    "zh": "1938年：[[nazi-germany|納粹德國]]併吞奧地利並取得蘇台德區，西班牙內戰方酣",
+    "en": "1938: Nazi Germany annexes Austria and the Sudetenland; the Spanish Civil War rages"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照呈現1938年底慕尼黑協定與第一次維也納仲裁後的疆界，適用到1939年德國占領捷克與第二次世界大戰爆發為止。已知限制：西班牙內戰兩方控制區未區分；外約旦被併入伊拉克塊；冰島與格陵蘭併在丹麥塊內；上游的「以色列」與「美索不達米亞」屬時代錯置，已改為巴勒斯坦託管地與伊拉克王國；[[saudi-arabia|沙烏地阿拉伯]]由上游的漢志、哈伊勒等塊重組而成；東安那托利亞誤標為亞美尼亞，已改屬土耳其。",
+    "en": "Approximate, not surveyed boundaries. Late 1938, after Munich. Upstream anachronisms (Israel, British Mesopotamia, Hejaz) have been corrected; the Spanish Civil War front is not drawn."
+  }
+}

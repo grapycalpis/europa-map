@@ -1,0 +1,12 @@
+{
+  "id": "kingdom-of-belgium",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "比利時王國", "en": "Kingdom of Belgium", "orig": [{ "lang": "nl", "text": "Koninkrijk België" }, { "lang": "fr", "text": "Royaume de Belgique" }] },
+  "aliases": { "zh": ["比利時"], "en": ["Belgium"] },
+  "wikidata": "Q31",
+  "time": { "start": 1830 },
+  "summary": { "zh": "1830年南部各省脫離[[kingdom-of-the-netherlands|荷蘭]]獨立，1831年建立君主立憲政體，1839年獲國際承認並保證中立；兩次世界大戰皆遭德國占領，今為聯邦制國家。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-the-netherlands"], "successors": [], "tint": "#a88f5a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

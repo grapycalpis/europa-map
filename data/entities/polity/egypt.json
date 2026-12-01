@@ -1,0 +1,12 @@
+{
+  "id": "egypt",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "埃及", "en": "Egypt", "orig": [{ "lang": "ar", "text": "مصر" }] },
+  "aliases": { "zh": ["埃及共和國", "阿拉伯埃及共和國"], "en": ["Republic of Egypt", "Arab Republic of Egypt"] },
+  "wikidata": "Q79",
+  "time": { "start": 1953 },
+  "summary": { "zh": "1953年廢除[[kingdom-of-egypt|埃及王國]]的君主制而成立共和國，1958至1971年稱[[united-arab-republic|阿拉伯聯合共和國]]，其後改稱阿拉伯埃及共和國；1979年與以色列簽訂和約，2011年革命推翻長期執政的總統。", "en": "" },
+  "detail": { "predecessors": ["kingdom-of-egypt"], "successors": [], "tint": "#c4a070" },
+  "provenance": { "authored_by": "historian-modern" }
+}

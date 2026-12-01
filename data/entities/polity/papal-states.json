@@ -1,0 +1,37 @@
+{
+  "id": "papal-states",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "教宗國",
+    "en": "Papal States"
+  },
+  "aliases": {
+    "zh": [
+      "教皇國"
+    ],
+    "en": [
+      "States of the Church"
+    ]
+  },
+  "wikidata": "Q170174",
+  "time": {
+    "start": 756,
+    "end": 1870
+  },
+  "summary": {
+    "zh": "756年[[kingdom-of-the-franks|法蘭克]]國王丕平把從倫巴底人手中奪得的拉溫納等地交給教宗，奠定教宗世俗統治的基礎，領土橫跨義大利中部。1870年羅馬被義大利王國占領而終結。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#c9b27c"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

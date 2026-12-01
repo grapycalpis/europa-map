@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-bithynia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "比提尼亞王國", "en": "Kingdom of Bithynia" },
+  "aliases": { "zh": ["比提尼亞", "庇推尼"], "en": ["Bithynia"] },
+  "wikidata": "Q3762571",
+  "time": { "start": -326, "end": -74, "approx": true },
+  "summary": {
+    "zh": "小亞細亞西北部的王國，本地統治者濟波伊特斯約自前326年起在位，前297年稱王。其子尼科美德一世引入加拉太人為傭兵，並建都尼科米底亞；末代國王尼科美德四世前74年死時把王國遺贈[[roman-republic|羅馬]]。",
+    "en": "Kingdom in north-western Asia Minor (from 297 BC), capital Nicomedia; bequeathed to Rome by Nicomedes IV in 74 BC."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#9a6a7a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

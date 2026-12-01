@@ -1,0 +1,37 @@
+{
+  "id": "kingdom-of-cyprus",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "賽普勒斯王國",
+    "en": "Kingdom of Cyprus"
+  },
+  "aliases": {
+    "zh": [
+      "塞浦路斯王國"
+    ],
+    "en": [
+      "Cyprus"
+    ]
+  },
+  "wikidata": "Q213638",
+  "time": {
+    "start": 1192,
+    "end": 1489
+  },
+  "summary": {
+    "zh": "第三次十字軍期間英王理查一世奪取賽普勒斯，後轉讓給居伊·德·呂西尼昂，其家族在島上建立十字軍王國。1489年由[[republic-of-venice|威尼斯]]接管。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8f8fae"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

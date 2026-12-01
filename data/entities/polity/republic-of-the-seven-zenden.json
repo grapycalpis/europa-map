@@ -1,0 +1,20 @@
+{
+  "id": "republic-of-the-seven-zenden",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "七區共和國", "en": "Republic of the Seven Zenden", "orig": [{ "lang": "de", "text": "Republik der Sieben Zenden" }] },
+  "aliases": { "zh": ["瓦萊七區共和國", "上瓦萊共和國"], "en": ["Republic of the Seven Tithings", "Republic of the Seven Dizains", "Valais"] },
+  "wikidata": null,
+  "time": { "start": 1613, "end": 1798 },
+  "summary": {
+    "zh": "上瓦萊的七個「區」逐步奪取[[prince-bishopric-of-sion|錫永主教]]的世俗權力，17世紀初起自視為共和國，並統治下瓦萊；作為[[old-swiss-confederacy|瑞士邦聯]]的盟邦，1798年併入[[helvetic-republic|赫爾維蒂共和國]]。",
+    "en": "Republic of the seven Upper Valais districts that took secular power from the Bishop of Sion in the early 17th century; an ally of the Swiss Confederacy until 1798."
+  },
+  "detail": {
+    "predecessors": ["prince-bishopric-of-sion"],
+    "successors": ["helvetic-republic"],
+    "parent": null,
+    "tint": "#c0a0a0"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

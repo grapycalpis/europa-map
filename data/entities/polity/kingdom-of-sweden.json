@@ -1,0 +1,35 @@
+{
+  "id": "kingdom-of-sweden",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "瑞典王國",
+    "en": "Kingdom of Sweden"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Sweden"
+    ]
+  },
+  "wikidata": "Q34",
+  "time": {
+    "start": 995,
+    "approx": true
+  },
+  "summary": {
+    "zh": "由斯維阿人與耶阿特人逐步整合而成，約995年即位的奧洛夫·舍特康努格常被視為兩族共同的首位國王。12至13世紀向芬蘭擴張，1397年加入[[kalmar-union|卡爾馬聯合]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#6c95a8"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

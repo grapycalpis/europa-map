@@ -1,0 +1,12 @@
+{
+  "id": "syria",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "敘利亞", "en": "Syria", "orig": [{ "lang": "ar", "text": "سوريا" }] },
+  "aliases": { "zh": ["敘利亞共和國", "敘利亞阿拉伯共和國"], "en": ["Syrian Republic", "Syrian Arab Republic"] },
+  "wikidata": "Q858",
+  "time": { "start": 1946 },
+  "summary": { "zh": "1946年法軍撤出後獨立，政變頻仍，1958至1961年與埃及合組[[united-arab-republic|阿拉伯聯合共和國]]；1963年起復興黨執政，2011年爆發內戰，2024年阿塞德政權垮台。", "en": "" },
+  "detail": { "predecessors": ["french-mandate-for-syria-and-the-lebanon"], "successors": [], "tint": "#7a9a8a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

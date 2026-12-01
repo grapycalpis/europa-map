@@ -1,0 +1,12 @@
+{
+  "id": "grand-duchy-of-mecklenburg-schwerin",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "梅克倫堡－什未林大公國", "en": "Grand Duchy of Mecklenburg-Schwerin", "orig": [{ "lang": "de", "text": "Großherzogtum Mecklenburg-Schwerin" }] },
+  "aliases": { "zh": [], "en": [] },
+  "wikidata": "Q158445",
+  "time": { "start": 1815, "end": 1918 },
+  "summary": { "zh": "1815年維也納會議將梅克倫堡－什未林公國升格為大公國，位於波羅的海南岸，以農業為主並長期保留等級議會；為[[german-confederation|日耳曼邦聯]]成員，1871年加入[[german-empire|德意志帝國]]。", "en": "" },
+  "detail": { "predecessors": ["duchy-of-mecklenburg-schwerin"], "successors": [], "parent": "german-confederation", "tint": "#6a8f8a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

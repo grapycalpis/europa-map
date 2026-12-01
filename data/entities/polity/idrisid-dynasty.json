@@ -1,0 +1,35 @@
+{
+  "id": "idrisid-dynasty",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "伊德里斯王朝",
+    "en": "Idrisid dynasty"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Idrisids"
+    ]
+  },
+  "wikidata": "Q431575",
+  "time": {
+    "start": 788,
+    "end": 974
+  },
+  "summary": {
+    "zh": "阿里後裔伊德里斯一世逃離阿拔斯的迫害，788年在摩洛哥北部建立的王朝，以非斯為中心。10世紀夾處[[fatimid-caliphate|法蒂瑪]]與[[caliphate-of-cordoba|哥多華]]之間，974年滅亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a58f6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

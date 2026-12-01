@@ -1,0 +1,12 @@
+{
+  "id": "azerbaijan",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "亞塞拜然", "en": "Azerbaijan", "orig": [{ "lang": "az", "text": "Azərbaycan" }] },
+  "aliases": { "zh": ["亞塞拜然共和國", "阿塞拜疆"], "en": ["Republic of Azerbaijan"] },
+  "wikidata": "Q227",
+  "time": { "start": 1991 },
+  "summary": { "zh": "1991年獨立，隨即與[[armenia|亞美尼亞]]為納戈爾諾－卡拉巴赫爆發戰爭；2020年與2023年的軍事行動後恢復對該地區全境的控制。", "en": "" },
+  "detail": { "predecessors": ["azerbaijan-ssr"], "successors": [], "tint": "#6a9a9a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

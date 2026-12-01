@@ -1,0 +1,21 @@
+{
+  "id": "kingdom-of-ireland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "愛爾蘭王國", "en": "Kingdom of Ireland", "orig": [{ "lang": "ga", "text": "Ríocht na hÉireann" }] },
+  "aliases": { "zh": ["愛爾蘭"], "en": ["Ireland"] },
+  "wikidata": "Q215530",
+  "time": { "start": 1542, "end": 1800 },
+  "summary": {
+    "zh": "1542年英格蘭國王亨利八世把「愛爾蘭領主」改為愛爾蘭國王，此後愛爾蘭是與[[kingdom-of-england|英格蘭]]（1707年後為[[kingdom-of-great-britain|大不列顛]]）共主的王國，直到1801年併入[[united-kingdom-of-great-britain-and-ireland|聯合王國]]。",
+    "en": "Kingdom created in 1542 when Henry VIII took the title King of Ireland; held by the English, then British, crown until the 1801 union."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["united-kingdom-of-great-britain-and-ireland"],
+    "parent": null,
+    "tint": "#6fa27a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

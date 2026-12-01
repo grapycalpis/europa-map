@@ -1,0 +1,12 @@
+{
+  "id": "russian-sfsr",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "俄羅斯蘇維埃聯邦社會主義共和國", "en": "Russian Soviet Federative Socialist Republic", "orig": [{ "lang": "ru", "text": "Российская Советская Федеративная Социалистическая Республика" }] },
+  "aliases": { "zh": ["蘇俄", "俄羅斯蘇維埃共和國"], "en": ["Russian SFSR", "Soviet Russia", "RSFSR"] },
+  "wikidata": "Q2184",
+  "time": { "start": 1917, "end": 1991 },
+  "summary": { "zh": "1917年十月革命後成立的蘇維埃國家，在內戰中擊敗白軍；1922年與烏克蘭、白俄羅斯及外高加索共組[[soviet-union|蘇聯]]，此後為其最大的加盟共和國。", "en": "" },
+  "detail": { "predecessors": ["russian-empire"], "successors": ["soviet-union", "russia"], "tint": "#b86e5e" },
+  "provenance": { "authored_by": "historian-modern" }
+}

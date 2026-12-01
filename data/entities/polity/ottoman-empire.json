@@ -1,0 +1,40 @@
+{
+  "id": "ottoman-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "鄂圖曼帝國",
+    "en": "Ottoman Empire"
+  },
+  "aliases": {
+    "zh": [
+      "奧圖曼帝國",
+      "奧斯曼帝國",
+      "土耳其帝國"
+    ],
+    "en": [
+      "Ottoman Sultanate"
+    ]
+  },
+  "wikidata": "Q12560",
+  "time": {
+    "start": 1299,
+    "end": 1922,
+    "approx": true
+  },
+  "summary": {
+    "zh": "奧斯曼一世在安那托利亞西北部建立的突厥侯國，14世紀渡海擴張至巴爾幹，1453年攻陷君士坦丁堡、滅[[byzantine-empire|拜占庭帝國]]，此後成為橫跨三洲的大帝國，1922年廢除蘇丹制。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a65f5a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "french-occupation-zone-of-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德國法國占領區", "en": "French occupation zone of Germany", "orig": [{ "lang": "de", "text": "Französische Besatzungszone" }] },
+  "aliases": { "zh": ["法占區"], "en": [] },
+  "wikidata": null,
+  "time": { "start": 1945, "end": 1949 },
+  "summary": { "zh": "1945至1949年由法國管理的德國西南部占領區，由美、英占領區劃出；其中薩爾區於1947年另設為受法國保護的薩爾保護領，其餘於1949年併入[[west-germany|德意志聯邦共和國]]。", "en": "" },
+  "detail": { "predecessors": ["nazi-germany"], "successors": ["west-germany"], "parent": "allied-occupied-germany", "tint": "#8a8f7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

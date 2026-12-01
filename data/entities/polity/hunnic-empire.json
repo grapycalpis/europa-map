@@ -1,0 +1,15 @@
+{
+  "id": "hunnic-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "匈人帝國", "en": "Hunnic Empire" },
+  "aliases": { "zh": ["匈人", "阿提拉帝國"], "en": ["Huns", "Empire of Attila"] },
+  "wikidata": "Q10295972",
+  "time": { "start": 370, "end": 469, "approx": true },
+  "summary": {
+    "zh": "來自中亞草原的匈人約在370年代越過頓河，擊潰阿蘭人與哥德人，建立以多瑙河中游為中心的游牧帝國。5世紀中葉阿提拉在位時威脅[[western-roman-empire|西羅馬]]與[[byzantine-empire|東羅馬]]；453年阿提拉死後帝國瓦解，469年其子鄧吉西克戰死。",
+    "en": "Nomadic empire of the Huns from the 370s, centred on the middle Danube; at its height under Attila, it collapsed after his death in 453."
+  },
+  "detail": { "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#8a6a4f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

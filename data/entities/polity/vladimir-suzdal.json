@@ -1,0 +1,41 @@
+{
+  "id": "vladimir-suzdal",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "弗拉基米爾－蘇茲達爾公國",
+    "en": "Vladimir-Suzdal"
+  },
+  "aliases": {
+    "zh": [
+      "弗拉基米爾大公國"
+    ],
+    "en": [
+      "Grand Principality of Vladimir",
+      "Vladimir-Suzdalian Rus"
+    ]
+  },
+  "wikidata": "Q83546",
+  "time": {
+    "start": 1157,
+    "end": 1331,
+    "approx": true
+  },
+  "summary": {
+    "zh": "[[kievan-rus|基輔羅斯]]東北部的公國，12世紀安德烈·博戈柳布斯基遷都弗拉基米爾，勢力凌駕基輔。1238年遭蒙古摧毀，此後大公之位由[[golden-horde|金帳汗國]]冊封，最終為莫斯科所承襲。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "grand-duchy-of-moscow"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#9a7a5e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

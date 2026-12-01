@@ -1,0 +1,21 @@
+{
+  "id": "duchy-of-wurttemberg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "符騰堡公國", "en": "Duchy of Württemberg", "orig": [{ "lang": "de", "text": "Herzogtum Württemberg" }] },
+  "aliases": { "zh": ["符騰堡"], "en": ["Württemberg", "Wurttemberg"] },
+  "wikidata": "Q2227570",
+  "time": { "start": 1495, "end": 1803 },
+  "summary": {
+    "zh": "1495年沃姆斯帝國會議把符騰堡伯國升為公國；位於施瓦本，以斯圖加特為都，宗教改革後信奉路德宗，為[[holy-roman-empire|神聖羅馬帝國]]成員，1803年升為選侯國，1806年成為[[kingdom-of-wurttemberg|符騰堡王國]]。",
+    "en": "Swabian duchy created at the Diet of Worms in 1495, Lutheran after the Reformation; became an electorate in 1803 and a kingdom in 1806."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["kingdom-of-wurttemberg"],
+    "parent": "holy-roman-empire",
+    "tint": "#a8805a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

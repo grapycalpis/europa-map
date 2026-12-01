@@ -1,0 +1,39 @@
+{
+  "id": "kingdom-of-burgundy",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "勃艮第王國",
+    "en": "Kingdom of Burgundy"
+  },
+  "aliases": {
+    "zh": [
+      "亞爾王國"
+    ],
+    "en": [
+      "Kingdom of Arles",
+      "Arelat"
+    ]
+  },
+  "wikidata": null,
+  "time": {
+    "start": 933,
+    "end": 1378,
+    "approx": true
+  },
+  "summary": {
+    "zh": "上、下勃艮第兩國約933年合併而成，又稱亞爾王國，範圍由瑞士西部延伸至普羅旺斯。1032年末代國王去世後由[[holy-roman-empire|神聖羅馬帝國]]皇帝繼承，成為帝國三王國之一。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#a7956a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

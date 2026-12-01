@@ -1,0 +1,15 @@
+{
+  "id": "republic-of-lucca",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "盧卡共和國", "en": "Republic of Lucca" },
+  "aliases": { "zh": ["盧卡"], "en": ["Lucca"] },
+  "wikidata": "Q1235720",
+  "time": { "start": 1160, "end": 1805, "approx": true },
+  "summary": {
+    "zh": "托斯卡納的城市共和國，12世紀取得自治，以絲織業聞名。14世紀一度落入[[republic-of-pisa|比薩]]掌控，1369年恢復獨立後延續數百年，1805年被拿破崙改為盧卡與皮翁比諾公國。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#a7867a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

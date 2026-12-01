@@ -1,0 +1,15 @@
+{
+  "id": "s-1",
+  "year": -1,
+  "from": -9,
+  "to": 9,
+  "source": "hb:world_bc1@4b5039e5",
+  "caption": {
+    "zh": "前1年：奧古斯都治下的[[roman-empire|羅馬帝國]]環抱地中海，東方與[[parthian-empire|帕提亞帝國]]對峙。",
+    "en": "1 BC: Augustus's Roman Empire rings the Mediterranean, facing Parthia in the east."
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。適用期從德魯蘇斯進抵易北河（前9年）到條頓堡森林戰役（9年），其間羅馬一度把萊茵河與易北河之間視為控制範圍，上游也照此畫入帝國。已知限制：附庸王國（[[odrysian-kingdom|奧德里西亞]]、[[herodian-kingdom|希律王國]]、[[bosporan-kingdom|博斯普魯斯]]）以宗主色相標示；東歐草原未標示；[[kingdom-of-dacia|達契亞]]此時其實分裂為數個王國，上游畫成一塊。",
+    "en": "Schematic approximation, not surveyed boundaries. Client kingdoms are drawn in the suzerain's hue; Dacia was in fact divided at this time."
+  }
+}

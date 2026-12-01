@@ -1,0 +1,39 @@
+{
+  "id": "galicia-volhynia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "加利西亞－沃里尼亞公國",
+    "en": "Galicia-Volhynia"
+  },
+  "aliases": {
+    "zh": [
+      "加里西亞－沃里尼亞",
+      "羅塞尼亞王國"
+    ],
+    "en": [
+      "Kingdom of Ruthenia",
+      "Principality of Galicia–Volhynia"
+    ]
+  },
+  "wikidata": "Q239502",
+  "time": {
+    "start": 1199,
+    "end": 1349
+  },
+  "summary": {
+    "zh": "1199年羅曼·姆斯季斯拉維奇合併加利西亞與沃里尼亞而成，位於羅斯西南部。其子達尼洛1253年獲教宗加冕為王，14世紀中葉領土被[[kingdom-of-poland|波蘭]]與[[grand-duchy-of-lithuania|立陶宛]]瓜分。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8c7aa0"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

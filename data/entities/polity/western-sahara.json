@@ -1,0 +1,16 @@
+{
+  "id": "western-sahara",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西撒哈拉", "en": "Western Sahara", "orig": [{ "lang": "ar", "text": "الصحراء الغربية" }] },
+  "aliases": { "zh": ["撒拉威阿拉伯民主共和國"], "en": ["Sahrawi Arab Democratic Republic"] },
+  "wikidata": "Q6250",
+  "time": { "start": 1976 },
+  "summary": { "zh": "原為[[spanish-sahara|西屬撒哈拉]]，1976年西班牙撤出後主權歸屬未決：[[morocco|摩洛哥]]控制大部分地區並主張主權，波利薩里奧陣線則宣布成立撒拉威阿拉伯民主共和國；國際法院1975年認為摩洛哥與此地沒有領土主權聯繫。", "en": "" },
+  "detail": { "predecessors": ["spanish-sahara"], "successors": [], "tint": "#c8a46a" },
+  "sources": [
+    { "id": "s1", "work": "icj-western-sahara-advisory-1975", "loc": "Advisory Opinion of 16 October 1975, case summary", "claim": "國際法院認為西撒哈拉與摩洛哥王國之間沒有領土主權聯繫",
+      "evidence": { "url": "https://www.icj-cij.org/case/61", "quote": "did not establish any tie of territorial sovereignty between the territory of Western Sahara and the Kingdom of Morocco" } }
+  ],
+  "provenance": { "authored_by": "historian-modern" }
+}

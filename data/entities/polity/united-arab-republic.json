@@ -1,0 +1,12 @@
+{
+  "id": "united-arab-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿拉伯聯合共和國", "en": "United Arab Republic", "orig": [{ "lang": "ar", "text": "الجمهورية العربية المتحدة" }] },
+  "aliases": { "zh": [], "en": ["UAR"] },
+  "wikidata": "Q170468",
+  "time": { "start": 1958, "end": 1971 },
+  "summary": { "zh": "1958年[[egypt|埃及]]與[[syria|敘利亞]]合併成立的國家，由納瑟任總統；1961年敘利亞政變退出，埃及仍沿用此國名至1971年。", "en": "" },
+  "detail": { "predecessors": ["egypt", "syria"], "successors": ["egypt", "syria"], "tint": "#b89a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

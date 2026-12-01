@@ -1,0 +1,41 @@
+{
+  "id": "west-francia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "西法蘭克王國",
+    "en": "West Francia"
+  },
+  "aliases": {
+    "zh": [
+      "西法蘭克"
+    ],
+    "en": [
+      "Kingdom of the West Franks"
+    ]
+  },
+  "wikidata": "Q46370",
+  "time": {
+    "start": 843,
+    "end": 987
+  },
+  "summary": {
+    "zh": "843年分給禿頭查理的王國，即後來法國的前身。王權在維京人入侵與地方諸侯坐大下逐漸衰弱，987年雨果·卡佩當選國王，一般以此為[[kingdom-of-france|法蘭西王國]]的開端。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "carolingian-empire"
+    ],
+    "successors": [
+      "kingdom-of-france"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#8a7aa6"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

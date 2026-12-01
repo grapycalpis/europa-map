@@ -1,0 +1,38 @@
+{
+  "id": "great-moravia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "大摩拉維亞",
+    "en": "Great Moravia"
+  },
+  "aliases": {
+    "zh": [
+      "大摩拉維亞公國"
+    ],
+    "en": [
+      "Great Moravian Empire"
+    ]
+  },
+  "wikidata": "Q193152",
+  "time": {
+    "start": 833,
+    "end": 907,
+    "approx": true
+  },
+  "summary": {
+    "zh": "9世紀摩拉維亞斯拉夫人建立的國家，863年迎來西里爾與美多德兄弟傳教，促成斯拉夫文字的誕生。全盛時涵蓋波希米亞等地，10世紀初在馬札爾人入侵下瓦解。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b58a6e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "second-bulgarian-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "第二保加利亞帝國",
+    "en": "Second Bulgarian Empire"
+  },
+  "aliases": {
+    "zh": [
+      "保加利亞第二帝國"
+    ],
+    "en": [
+      "Tsardom of Bulgaria"
+    ]
+  },
+  "wikidata": "Q420759",
+  "time": {
+    "start": 1185,
+    "end": 1396
+  },
+  "summary": {
+    "zh": "1185年彼得與阿森兄弟起兵反抗[[byzantine-empire|拜占庭]]而復國，以特爾諾沃為都，13世紀伊凡·阿森二世時稱霸巴爾幹。14世紀分裂，1393年特爾諾沃、1396年維丁先後被[[ottoman-empire|鄂圖曼]]攻占。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#946a7a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "electorate-of-hanover",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "漢諾威選侯國", "en": "Electorate of Hanover", "orig": [{ "lang": "de", "text": "Kurfürstentum Braunschweig-Lüneburg" }] },
+  "aliases": { "zh": ["不倫瑞克－呂訥堡選侯國", "漢諾威"], "en": ["Electorate of Brunswick-Lüneburg", "Hanover"] },
+  "wikidata": "Q706018",
+  "time": { "start": 1692, "end": 1814 },
+  "summary": {
+    "zh": "不倫瑞克－呂訥堡家族的漢諾威支系於1692年獲封[[holy-roman-empire|神聖羅馬帝國]]選侯；1714年選侯喬治繼承[[kingdom-of-great-britain|大不列顛]]王位，兩國從此共主，1814年升為[[kingdom-of-hanover|漢諾威王國]]。",
+    "en": "Electorate of the Hanoverian Guelphs from 1692, in personal union with Great Britain from 1714; became the Kingdom of Hanover in 1814."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["kingdom-of-hanover"],
+    "parent": "holy-roman-empire",
+    "tint": "#a8765f"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

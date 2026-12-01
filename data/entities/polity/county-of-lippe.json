@@ -1,0 +1,20 @@
+{
+  "id": "county-of-lippe",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "利珀伯國", "en": "County of Lippe", "orig": [{ "lang": "de", "text": "Grafschaft Lippe" }] },
+  "aliases": { "zh": ["利珀－德特莫爾德"], "en": ["Lippe-Detmold", "Lippe"] },
+  "wikidata": "Q1541723",
+  "time": { "start": 1528, "end": 1789 },
+  "summary": {
+    "zh": "西發里亞東部利珀家族的領地，1528年升為伯國，以德特莫爾德為中心，為[[holy-roman-empire|神聖羅馬帝國]]成員；1789年升為[[principality-of-lippe|利珀侯國]]。",
+    "en": "Westphalian county of the House of Lippe centred on Detmold; raised to a principality in 1789."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": ["principality-of-lippe"],
+    "parent": "holy-roman-empire",
+    "tint": "#8f9d70"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

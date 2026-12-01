@@ -1,0 +1,35 @@
+{
+  "id": "duchy-of-austria",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "奧地利公國",
+    "en": "Duchy of Austria"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Austria"
+    ]
+  },
+  "wikidata": "Q3624335",
+  "time": {
+    "start": 1156,
+    "end": 1453
+  },
+  "summary": {
+    "zh": "1156年皇帝腓特烈一世把奧地利邊區升格為公國，交給巴本堡家族。1278年起由哈布斯堡家族統治，1453年獲承認為大公國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#b06a6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "commonwealth-of-england",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英格蘭共和國", "en": "Commonwealth of England" },
+  "aliases": { "zh": ["英格蘭聯邦", "護國公政體"], "en": ["The Commonwealth", "The Protectorate"] },
+  "wikidata": "Q330362",
+  "time": { "start": 1649, "end": 1660 },
+  "summary": {
+    "zh": "1649年查理一世被處決後，英格蘭廢除君主制與上議院，由殘餘國會與克倫威爾主政，並征服[[kingdom-of-ireland|愛爾蘭]]與蘇格蘭；1653至1659年為護國公政體，1660年王政復辟。",
+    "en": "Republican regime in England after the execution of Charles I in 1649, including the Protectorate of 1653–1659; ended with the Restoration in 1660."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["kingdom-of-england"],
+    "successors": ["kingdom-of-england"],
+    "parent": null,
+    "tint": "#9a5a5a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

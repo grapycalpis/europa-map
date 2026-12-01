@@ -1,0 +1,475 @@
+{
+  "snapshot": "s1100",
+  "source": "hb:world_1100@4b5039e5",
+  "map": {
+    "": {
+      "drop": true
+    },
+    "Cuman-Kipchak confederation": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "庫曼－欽察人",
+        "en": "Cumans and Kipchaks"
+      }
+    },
+    "Fatimid Caliphate": {
+      "polity": "fatimid-caliphate",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未畫出1098至1099年第一次十字軍建立的埃德薩、安條克與耶路撒冷等十字軍國家，巴勒斯坦仍畫在法蒂瑪王朝之下。"
+    },
+    "Almoravid dynasty": {
+      "polity": "almoravid-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Kievan Rus": {
+      "polity": "kievan-rus",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Finno-Ugric taiga hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "芬蘭－烏戈爾泰加林狩獵採集民",
+        "en": "Finno-Ugric taiga hunter-gatherers"
+      }
+    },
+    "Seljuk Empire": {
+      "polity": "seljuk-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Sámi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩米人",
+        "en": "Sámi"
+      }
+    },
+    "Byzantine Empire": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Holy Roman Empire": {
+      "polity": "holy-roman-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Kingdom of France": {
+      "polity": "kingdom-of-france",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Volga Bulgars": {
+      "polity": "volga-bulgaria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Paleo-Siberian hunter-gatherers": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古西伯利亞狩獵採集民",
+        "en": "Paleo-Siberian hunter-gatherers"
+      }
+    },
+    "Hungary": {
+      "polity": "kingdom-of-hungary",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "Poland": {
+      "polity": "kingdom-of-poland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Norway": {
+      "polity": "kingdom-of-norway",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Oghuz": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "烏古斯人",
+        "en": "Oghuz Turks"
+      }
+    },
+    "Bulgar Khanate": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "時代錯置：第一保加利亞帝國1018年已被巴西爾二世征服，1185年才復國；1100年時此地是拜占庭的保加利亞行省。"
+    },
+    "Makkura": {
+      "polity": "makuria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Sweden": {
+      "polity": "kingdom-of-sweden",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "#23": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "波羅的諸部落",
+        "en": "Baltic tribes"
+      },
+      "fix_note": "上游未命名的波羅的海東岸（今拉脫維亞、立陶宛一帶），補上文化區標籤。"
+    },
+    "#24": {
+      "merge_into": "Cuman-Kipchak confederation",
+      "fix_note": "上游把多瑙河口以北（今摩爾多瓦一帶）標為 Alans；1100年時此地是庫曼人的草原，與北高加索的阿蘭尼亞無關，併入庫曼－欽察人。"
+    },
+    "Armenia": {
+      "polity": "seljuk-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游 SUBJECTO 寫 Byzantine Empire；1071年曼齊刻爾特戰役後拜占庭已失去亞美尼亞高原，1100年時此地由塞爾柱系的突厥諸侯統治。"
+    },
+    "Prussians": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "古普魯士人",
+        "en": "Old Prussians"
+      }
+    },
+    "England": {
+      "polity": "kingdom-of-england",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1
+    },
+    "León": {
+      "polity": "kingdom-of-leon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Arctic marine mammal hunters": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "北極海獸獵人",
+        "en": "Arctic marine mammal hunters"
+      }
+    },
+    "Celtic kingdoms": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "愛爾蘭與威爾斯諸王國",
+        "en": "Irish and Welsh kingdoms"
+      }
+    },
+    "Icelandic Commonwealth": {
+      "polity": "icelandic-commonwealth",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Kingdom of Georgia": {
+      "polity": "kingdom-of-georgia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Burgandy": {
+      "merge_into": "Holy Roman Empire",
+      "fix_note": "上游錯拼：Burgandy 應為 Burgundy。勃艮第（亞爾）王國自1032年起由神聖羅馬皇帝繼承，是帝國三王國之一，併入帝國，成員改列在 holy-roman-empire 的 detail.members。"
+    },
+    "Denmark": {
+      "polity": "kingdom-of-denmark",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "#35": {
+      "polity": "alania",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Karakalpaks": {
+      "merge_into": "Kievan Rus",
+      "fix_note": "位置錯誤：卡拉卡爾帕克人（黑帽部）是羅斯南部基輔一帶的突厥系附庸部族；此塊位於奧卡河中游（穆羅姆－梁贊一帶），屬羅斯諸公國，併入基輔羅斯。"
+    },
+    "Scotland": {
+      "polity": "kingdom-of-scotland",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2
+    },
+    "Principality of Polotsk": {
+      "polity": "principality-of-polotsk",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Duchy of Benevento": {
+      "polity": "duchy-of-apulia-and-calabria",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 2,
+      "fix_note": "時代錯置：貝內文托親王國1077年已亡。此 feature 涵蓋義大利南部與西西里，1100年時分別是諾曼人的阿普利亞與卡拉布里亞公國及其封臣西西里伯國，以公國標示。"
+    },
+    "Castilla": {
+      "merge_into": "León",
+      "fix_note": "1072至1109年阿方索六世同時統治雷昂與卡斯提爾，1100年兩國同一君主，併入雷昂。"
+    },
+    "Serbia": {
+      "polity": "duklja",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "此塊位於今赫塞哥維納與蒙特內哥羅一帶，1100年時屬杜克利亞王國；塞爾維亞內陸的拉什卡並未畫出。"
+    },
+    "Papal States": {
+      "polity": "papal-states",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Navarre": {
+      "merge_into": "Aragón",
+      "fix_note": "1076至1134年納瓦拉與亞拉岡由同一君主統治（1100年為佩德羅一世），併入亞拉岡。"
+    },
+    "Croatia": {
+      "polity": "kingdom-of-croatia",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Shirvan": {
+      "polity": "shirvanshahs",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4
+    },
+    "Sardinia": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "薩丁尼亞諸法官領地",
+        "en": "Judicates of Sardinia"
+      }
+    },
+    "Britany": {
+      "polity": "duchy-of-brittany",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "kingdom-of-france",
+      "kind": "state",
+      "label_rank": 3,
+      "fix_note": "上游錯拼：Britany 應為 Brittany。"
+    },
+    "#49": {
+      "merge_into": "Scotland",
+      "fix_note": "上游未命名的蘇格蘭高地，屬蘇格蘭王國範圍，併入。"
+    },
+    "Syunik": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "休尼克",
+        "en": "Syunik"
+      }
+    },
+    "Kakheti-Hereti": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "卡赫季－赫雷季",
+        "en": "Kakheti-Hereti"
+      }
+    },
+    "Aragón": {
+      "polity": "kingdom-of-aragon",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Tashir": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "塔希爾",
+        "en": "Tashir"
+      }
+    },
+    "Artsakh": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "阿爾察赫",
+        "en": "Artsakh"
+      }
+    },
+    "Arran": {
+      "polity": "shaddadids",
+      "level": 0,
+      "relation": "vassal",
+      "suzerain": "seljuk-empire",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "上游以地區名 Arran 標示；沙達德王朝的甘札支系約1075年已結束，1100年時阿蘭地區直屬塞爾柱，此處以沙達德王朝（阿尼支系）為塞爾柱附庸近似標示，待查證。"
+    },
+    "Maskat": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "馬斯庫特",
+        "en": "Maskut"
+      }
+    },
+    "Leks": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "列茲金人",
+        "en": "Lezgins"
+      }
+    },
+    "Cyprus": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "賽普勒斯1100年屬拜占庭，上游畫成獨立區塊，併入拜占庭帝國。"
+    },
+    "Corsica": {
+      "polity": "republic-of-pisa",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 4,
+      "fix_note": "上游畫成無主區塊；11世紀末教宗把科西嘉的管轄權交給比薩大主教，1100年時屬比薩的勢力範圍。"
+    },
+    "Durdzuks": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "杜爾茲克人",
+        "en": "Durdzuks"
+      }
+    },
+    "Khundzi": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "洪扎赫（阿瓦爾人）",
+        "en": "Khunzakh (Avars)"
+      }
+    },
+    "Guanches": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "關切人",
+        "en": "Guanches"
+      }
+    },
+    "Venice": {
+      "polity": "republic-of-venice",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 3
+    },
+    "Goghtn": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "戈赫騰",
+        "en": "Goghtn"
+      }
+    },
+    "#65": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未命名的埃維亞島，屬拜占庭帝國。"
+    },
+    "Emirate of Tiflis": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "第比利斯埃米爾國",
+        "en": "Emirate of Tbilisi"
+      }
+    },
+    "#68": {
+      "polity": "byzantine-empire",
+      "level": 0,
+      "relation": "sovereign",
+      "kind": "state",
+      "label_rank": 1,
+      "fix_note": "上游未命名的基克拉澤斯群島，屬拜占庭帝國。"
+    },
+    "Derbent": {
+      "polity": null,
+      "kind": "culture",
+      "label": {
+        "zh": "傑爾賓特",
+        "en": "Derbent"
+      }
+    }
+  }
+}

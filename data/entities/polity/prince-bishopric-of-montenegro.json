@@ -1,0 +1,21 @@
+{
+  "id": "prince-bishopric-of-montenegro",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "蒙特內哥羅主教公國", "en": "Prince-Bishopric of Montenegro", "orig": [{ "lang": "sr", "text": "Митрополија црногорска" }] },
+  "aliases": { "zh": ["黑山主教國", "蒙特內哥羅"], "en": ["Montenegro"] },
+  "wikidata": "Q3324486",
+  "time": { "start": 1516, "end": 1852 },
+  "summary": {
+    "zh": "由采蒂涅的東正教都主教兼掌政教的山地政權；1697年後由彼得羅維奇－涅戈什家族世襲，處於[[ottoman-empire|鄂圖曼帝國]]邊緣而實際自治，1852年改為世俗的[[montenegro|蒙特內哥羅公國]]。",
+    "en": "Theocratic state of the Orthodox metropolitans of Cetinje, hereditary in the Petrović-Njegoš family from 1697; secularized in 1852."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": ["montenegro"],
+    "parent": null,
+    "tint": "#7a8aa8"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

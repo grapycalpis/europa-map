@@ -1,0 +1,12 @@
+{
+  "id": "albania",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿爾巴尼亞", "en": "Albania", "orig": [{ "lang": "sq", "text": "Shqipëria" }] },
+  "aliases": { "zh": ["阿爾巴尼亞公國", "阿爾巴尼亞王國", "阿爾巴尼亞人民共和國"], "en": ["Principality of Albania", "Albanian Kingdom", "People's Socialist Republic of Albania"] },
+  "wikidata": "Q222",
+  "time": { "start": 1912 },
+  "summary": { "zh": "1912年宣布脫離[[ottoman-empire|鄂圖曼帝國]]獨立，先後為公國、共和國與王國，1939年遭義大利占領；1946年起由共產黨統治並長期封閉，1991年後轉型為多黨民主。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#8f5a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

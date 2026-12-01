@@ -1,0 +1,41 @@
+{
+  "id": "grand-duchy-of-moscow",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "莫斯科大公國",
+    "en": "Grand Duchy of Moscow"
+  },
+  "aliases": {
+    "zh": [
+      "莫斯科公國"
+    ],
+    "en": [
+      "Muscovy",
+      "Grand Principality of Moscow"
+    ]
+  },
+  "wikidata": "Q170770",
+  "time": {
+    "start": 1263,
+    "end": 1547,
+    "approx": true
+  },
+  "summary": {
+    "zh": "亞歷山大·涅夫斯基之子丹尼爾約1263年受封莫斯科，其後裔藉[[golden-horde|金帳汗國]]授予的大公位逐步兼併鄰國。1480年擺脫蒙古宗主權，1547年伊凡四世加冕為沙皇。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "vladimir-suzdal"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#9c5f5f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

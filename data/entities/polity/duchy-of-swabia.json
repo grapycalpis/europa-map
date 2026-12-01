@@ -1,0 +1,39 @@
+{
+  "id": "duchy-of-swabia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "士瓦本公國",
+    "en": "Duchy of Swabia"
+  },
+  "aliases": {
+    "zh": [
+      "施瓦本公國"
+    ],
+    "en": [
+      "Swabia",
+      "Alamannia"
+    ]
+  },
+  "wikidata": "Q693980",
+  "time": {
+    "start": 915,
+    "end": 1268,
+    "approx": true
+  },
+  "summary": {
+    "zh": "以阿勒曼尼人居地為基礎的部族公國，約當今德國西南部與瑞士東北部。1079年起由霍亨斯陶芬家族掌握，1268年該家族絕嗣後公國解體。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": "holy-roman-empire",
+    "members": [],
+    "tint": "#a89a5e"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

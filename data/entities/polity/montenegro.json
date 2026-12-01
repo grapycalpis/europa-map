@@ -1,0 +1,12 @@
+{
+  "id": "montenegro",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "蒙特內哥羅", "en": "Montenegro", "orig": [{ "lang": "sr", "text": "Crna Gora" }] },
+  "aliases": { "zh": ["蒙特內哥羅公國", "蒙特內哥羅王國", "黑山"], "en": ["Principality of Montenegro", "Kingdom of Montenegro"] },
+  "wikidata": "Q236",
+  "time": { "start": 1852 },
+  "summary": { "zh": "1852年由采邑主教國改制為世俗公國，1878年《柏林條約》承認其獨立，1910年稱王國；1918年併入[[kingdom-of-yugoslavia|南斯拉夫]]，2006年公投後再度獨立。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#8a6a8a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

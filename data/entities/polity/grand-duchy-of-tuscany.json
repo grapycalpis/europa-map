@@ -1,0 +1,20 @@
+{
+  "id": "grand-duchy-of-tuscany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "托斯卡尼大公國", "en": "Grand Duchy of Tuscany", "orig": [{ "lang": "it", "text": "Granducato di Toscana" }] },
+  "aliases": { "zh": ["托斯卡納大公國", "托斯卡尼"], "en": ["Tuscany"] },
+  "wikidata": "Q154849",
+  "time": { "start": 1569, "end": 1859 },
+  "summary": {
+    "zh": "1569年教宗庇護五世封梅迪奇家族的科西莫一世為托斯卡尼大公，以佛羅倫斯為都，領有原[[republic-of-florence|佛羅倫斯]]與錫耶納的土地；1737年梅迪奇家族絕嗣，改由洛林家族統治。",
+    "en": "Medici state raised to a grand duchy in 1569, comprising the former Florentine and Sienese territories; passed to the House of Lorraine in 1737."
+  },
+  "detail": {
+    "predecessors": ["republic-of-florence"],
+    "successors": [],
+    "parent": null,
+    "tint": "#8fae7a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

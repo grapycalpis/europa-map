@@ -1,0 +1,39 @@
+{
+  "id": "duchy-of-apulia-and-calabria",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿普利亞與卡拉布里亞公國",
+    "en": "Duchy of Apulia and Calabria"
+  },
+  "aliases": {
+    "zh": [
+      "阿普利亞公國"
+    ],
+    "en": [
+      "Duchy of Apulia"
+    ]
+  },
+  "wikidata": "Q3715874",
+  "time": {
+    "start": 1059,
+    "end": 1130
+  },
+  "summary": {
+    "zh": "1059年教宗冊封諾曼人羅伯特·吉斯卡爾為阿普利亞與卡拉布里亞公爵，其弟羅傑一世征服西西里並稱伯爵。1127年公國由羅傑二世繼承，1130年合為[[kingdom-of-sicily|西西里王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-sicily"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#ad8f5f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

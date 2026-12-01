@@ -1,0 +1,39 @@
+{
+  "id": "kingdom-of-abkhazia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿布哈茲王國",
+    "en": "Kingdom of Abkhazia"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Abkhazian Kingdom",
+      "Kingdom of the Abkhazians"
+    ]
+  },
+  "wikidata": "Q325493",
+  "time": {
+    "start": 778,
+    "end": 1008,
+    "approx": true
+  },
+  "summary": {
+    "zh": "8世紀末擺脫[[byzantine-empire|拜占庭]]的黑海東岸王國，後以庫塔伊西為都，擴展至西喬治亞。978年由巴格拉特三世繼承，1008年他再承襲卡特利，成為統一的[[kingdom-of-georgia|喬治亞王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-georgia"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#7f9c88"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

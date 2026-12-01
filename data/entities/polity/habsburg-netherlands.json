@@ -1,0 +1,15 @@
+{
+  "id": "habsburg-netherlands",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "哈布斯堡尼德蘭", "en": "Habsburg Netherlands" },
+  "aliases": { "zh": ["十七省"], "en": ["Seventeen Provinces", "Burgundian Netherlands"] },
+  "wikidata": "Q1031430",
+  "time": { "start": 1482, "end": 1556 },
+  "summary": {
+    "zh": "勃艮第的瑪麗嫁給哈布斯堡的馬克西米連，1482年她去世後，低地諸省歸哈布斯堡家族。查理五世1549年以國事詔書使十七省成為不可分割的整體，1556年他退位後轉歸西班牙哈布斯堡。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": ["spanish-netherlands", "dutch-republic"], "parent": "holy-roman-empire", "members": [], "tint": "#c08a5c" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "achaemenid-empire",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "阿契美尼德帝國", "en": "Achaemenid Empire" },
+  "aliases": { "zh": ["波斯第一帝國", "阿契美尼德王朝", "古波斯帝國"], "en": ["First Persian Empire", "Achaemenid Persia"] },
+  "wikidata": "Q389688",
+  "time": { "start": -550, "end": -330, "approx": true },
+  "summary": {
+    "zh": "居魯士二世於前550年前後建立的波斯帝國，疆域從愛琴海延伸到印度河，以行省制度治理多民族。大流士一世與薛西斯一世兩度進攻希臘未果；前330年被[[kingdom-of-macedonia|馬其頓]]的亞歷山大征服而亡。",
+    "en": "Persian empire founded by Cyrus II c. 550 BC, stretching from the Aegean to the Indus; conquered by Alexander of Macedon by 330 BC."
+  },
+  "detail": { "predecessors": [], "successors": ["kingdom-of-macedonia"], "parent": null, "members": [], "tint": "#b08d57" },
+  "provenance": { "authored_by": "historian-classical" }
+}

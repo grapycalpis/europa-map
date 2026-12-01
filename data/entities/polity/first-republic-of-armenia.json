@@ -1,0 +1,12 @@
+{
+  "id": "first-republic-of-armenia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "亞美尼亞第一共和國", "en": "First Republic of Armenia", "orig": [{ "lang": "hy", "text": "Հայաստանի Հանրապետություն" }] },
+  "aliases": { "zh": ["亞美尼亞民主共和國"], "en": ["Democratic Republic of Armenia"] },
+  "wikidata": "Q139670",
+  "time": { "start": 1918, "end": 1920 },
+  "summary": { "zh": "俄國革命後於1918年宣布獨立，飽受戰爭、難民與饑荒衝擊；1920年《色佛爾條約》曾規劃擴大其疆域，但同年先後遭土耳其民族主義軍隊與紅軍進攻，12月成為蘇維埃政權。", "en": "" },
+  "detail": { "predecessors": ["russian-empire"], "successors": ["armenia"], "tint": "#b5856a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

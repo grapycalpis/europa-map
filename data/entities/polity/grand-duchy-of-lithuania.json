@@ -1,0 +1,38 @@
+{
+  "id": "grand-duchy-of-lithuania",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "立陶宛大公國",
+    "en": "Grand Duchy of Lithuania"
+  },
+  "aliases": {
+    "zh": [
+      "立陶宛"
+    ],
+    "en": [
+      "Lithuania"
+    ]
+  },
+  "wikidata": "Q49683",
+  "time": {
+    "start": 1236,
+    "end": 1795,
+    "approx": true
+  },
+  "summary": {
+    "zh": "波羅的語族立陶宛人建立的國家，13世紀明道加斯統一諸部，14世紀向東吞併大片羅斯領土。1385年與[[kingdom-of-poland|波蘭王國]]結成共主聯合，1569年組成波蘭立陶宛聯邦。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7a9a6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

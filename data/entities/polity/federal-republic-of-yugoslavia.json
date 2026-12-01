@@ -1,0 +1,12 @@
+{
+  "id": "federal-republic-of-yugoslavia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "南斯拉夫聯盟共和國", "en": "Federal Republic of Yugoslavia", "orig": [{ "lang": "sr", "text": "Савезна Република Југославија" }] },
+  "aliases": { "zh": ["塞爾維亞與蒙特內哥羅"], "en": ["Serbia and Montenegro", "FRY"] },
+  "wikidata": "Q838261",
+  "time": { "start": 1992, "end": 2006 },
+  "summary": { "zh": "1992年由[[serbia|塞爾維亞]]與[[montenegro|蒙特內哥羅]]組成的聯邦，以[[socialist-federal-republic-of-yugoslavia|南斯拉夫]]的延續自居；1999年戰爭後科索沃改由聯合國管理，2003年改組為塞爾維亞與蒙特內哥羅，2006年解體。", "en": "" },
+  "detail": { "predecessors": ["socialist-federal-republic-of-yugoslavia"], "successors": ["serbia", "montenegro"], "tint": "#8a7aa0" },
+  "provenance": { "authored_by": "historian-modern" }
+}

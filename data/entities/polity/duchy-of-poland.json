@@ -1,0 +1,39 @@
+{
+  "id": "duchy-of-poland",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "波蘭公國",
+    "en": "Duchy of Poland"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Civitas Schinesghe",
+      "Piast Poland"
+    ]
+  },
+  "wikidata": "Q104863335",
+  "time": {
+    "start": 960,
+    "end": 1025,
+    "approx": true
+  },
+  "summary": {
+    "zh": "皮雅斯特家族在西斯拉夫波蘭人之中建立的國家，966年梅什科一世受洗。其子波列斯瓦夫一世擴張疆域，1025年加冕為王，開啟[[kingdom-of-poland|波蘭王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-poland"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#b4707a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

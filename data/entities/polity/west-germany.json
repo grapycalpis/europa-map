@@ -1,0 +1,12 @@
+{
+  "id": "west-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西德", "en": "West Germany", "orig": [{ "lang": "de", "text": "Bundesrepublik Deutschland" }] },
+  "aliases": { "zh": ["德意志聯邦共和國", "聯邦德國"], "en": ["Federal Republic of Germany", "FRG"] },
+  "wikidata": "Q713750",
+  "time": { "start": 1949, "end": 1990 },
+  "summary": { "zh": "1949年由美、英、法三國占領區組成的德意志聯邦共和國，以波昂為臨時首都；經濟快速復興，加入北約與歐洲共同體，1990年[[east-germany|東德]]加入後完成統一，成為今日的[[germany|德國]]。", "en": "" },
+  "detail": { "predecessors": ["allied-occupied-germany"], "successors": ["germany"], "tint": "#8f8a6a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

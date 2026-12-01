@@ -1,0 +1,15 @@
+{
+  "id": "nobatia",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "諾巴提亞", "en": "Nobatia" },
+  "aliases": { "zh": ["諾巴德王國", "諾巴德人"], "en": ["Nobadia", "Nobatae", "Kingdom of Nobatia"] },
+  "wikidata": "Q568523",
+  "time": { "start": 400, "end": 710, "approx": true },
+  "summary": {
+    "zh": "下努比亞諾巴德人的王國，在[[kingdom-of-kush|庫施王國]]衰亡後興起，考古上對應巴拉納文化，後以法拉斯為都。6世紀中葉改信基督教；約7世紀末至8世紀初併入南方的[[makuria|馬庫里亞王國]]。",
+    "en": "Kingdom of the Nobatae in Lower Nubia after the fall of Kush; Christianised in the mid-6th century and united with Makuria c. 700."
+  },
+  "detail": { "predecessors": ["kingdom-of-kush"], "successors": ["makuria"], "parent": null, "members": [], "tint": "#8f6f5f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

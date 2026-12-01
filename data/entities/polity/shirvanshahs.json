@@ -1,0 +1,39 @@
+{
+  "id": "shirvanshahs",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "希爾萬沙王朝",
+    "en": "Shirvanshahs"
+  },
+  "aliases": {
+    "zh": [
+      "希爾萬沙國"
+    ],
+    "en": [
+      "Shirvan",
+      "Shirvanshah state"
+    ]
+  },
+  "wikidata": "Q1642939",
+  "time": {
+    "start": 861,
+    "end": 1538,
+    "approx": true
+  },
+  "summary": {
+    "zh": "高加索東部希爾萬地區的穆斯林王朝，由[[abbasid-caliphate|阿拔斯]]時代的地方總督家族起家，以沙馬基與巴庫為中心。先後臣服[[seljuk-empire|塞爾柱]]、蒙古等強權而延續，1538年被薩法維王朝吞併。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8a9478"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

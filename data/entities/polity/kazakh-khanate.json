@@ -1,0 +1,15 @@
+{
+  "id": "kazakh-khanate",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "哈薩克汗國", "en": "Kazakh Khanate" },
+  "aliases": { "zh": [], "en": ["Qazaq Khanate"] },
+  "wikidata": "Q1433867",
+  "time": { "start": 1465, "end": 1847, "approx": true },
+  "summary": {
+    "zh": "15世紀60年代克烈與賈尼別克兩汗率部脫離阿布海兒的烏茲別克汗國，在七河地區建立的游牧汗國，後分為大、中、小三個玉茲。18世紀起各玉茲陸續接受俄國保護，1847年最後一位汗肯尼薩爾敗亡。",
+    "en": ""
+  },
+  "detail": { "capitals": [], "predecessors": [], "successors": [], "parent": null, "members": [], "tint": "#7f9a9a" },
+  "provenance": { "authored_by": "historian-medieval" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cisalpine-republic",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奇薩爾皮尼共和國", "en": "Cisalpine Republic", "orig": [{ "lang": "it", "text": "Repubblica Cisalpina" }] },
+  "aliases": { "zh": ["山南共和國", "內阿爾卑斯共和國"], "en": [] },
+  "wikidata": "Q213353",
+  "time": { "start": 1797, "end": 1802 },
+  "summary": { "zh": "1797年以米蘭為首都建立的[[french-first-republic|法蘭西共和國]]附庸國，涵蓋倫巴底、摩德納與教宗國北部等地；1799年一度被奧俄聯軍推翻，1800年復國，1802年改組為義大利共和國。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#6f9a7a" },
+  "provenance": { "authored_by": "historian-modern" }
+}

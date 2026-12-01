@@ -1,0 +1,36 @@
+{
+  "id": "kingdom-of-the-lombards",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "倫巴底王國",
+    "en": "Kingdom of the Lombards"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Lombard Kingdom",
+      "Regnum Langobardorum"
+    ]
+  },
+  "wikidata": "Q854415",
+  "time": {
+    "start": 568,
+    "end": 774
+  },
+  "summary": {
+    "zh": "倫巴底人568年自潘諾尼亞進入義大利，以帕維亞為都，與[[byzantine-empire|拜占庭]]分治半島。774年被查理曼征服，王位併入[[kingdom-of-the-franks|法蘭克王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8fa66b"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

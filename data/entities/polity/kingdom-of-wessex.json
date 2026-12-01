@@ -1,0 +1,38 @@
+{
+  "id": "kingdom-of-wessex",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "威塞克斯王國",
+    "en": "Kingdom of Wessex"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Wessex"
+    ]
+  },
+  "wikidata": "Q105313",
+  "time": {
+    "start": 519,
+    "end": 927,
+    "approx": true
+  },
+  "summary": {
+    "zh": "英格蘭西南部的西撒克遜人王國。9世紀阿佛烈大帝抵禦丹麥大軍，其後繼者逐步收復丹麥法區；927年艾塞爾斯坦統一英格蘭，建立[[kingdom-of-england|英格蘭王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-england"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#b07a6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

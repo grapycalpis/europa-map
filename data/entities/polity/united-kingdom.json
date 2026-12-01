@@ -1,0 +1,12 @@
+{
+  "id": "united-kingdom",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "英國", "en": "United Kingdom", "orig": [{ "lang": "en", "text": "United Kingdom of Great Britain and Northern Ireland" }] },
+  "aliases": { "zh": ["大不列顛及北愛爾蘭聯合王國", "聯合王國"], "en": ["UK", "Britain"] },
+  "wikidata": "Q145",
+  "time": { "start": 1922 },
+  "summary": { "zh": "1922年愛爾蘭自由邦分出後，[[united-kingdom-of-great-britain-and-ireland|聯合王國]]以大不列顛及北愛爾蘭為範圍延續，1927年正式更名；二戰後殖民帝國逐步解體，1973年加入歐洲共同體，2020年退出歐盟。", "en": "" },
+  "detail": { "predecessors": ["united-kingdom-of-great-britain-and-ireland"], "successors": [], "tint": "#a8645c" },
+  "provenance": { "authored_by": "historian-modern" }
+}

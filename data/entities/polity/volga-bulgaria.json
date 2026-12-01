@@ -1,0 +1,37 @@
+{
+  "id": "volga-bulgaria",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "伏爾加保加利亞",
+    "en": "Volga Bulgaria"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Volga Bulgars",
+      "Volga-Kama Bulgaria"
+    ]
+  },
+  "wikidata": "Q185488",
+  "time": {
+    "start": 750,
+    "end": 1236,
+    "approx": true
+  },
+  "summary": {
+    "zh": "北遷的保加爾人在伏爾加河與卡馬河匯流一帶形成的國家，以保加爾城為中心，曾臣屬[[khazar-khaganate|可薩汗國]]，10世紀初接受伊斯蘭教。1236年遭蒙古征服。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#8e8a5c"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

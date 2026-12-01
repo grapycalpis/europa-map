@@ -1,0 +1,15 @@
+{
+  "id": "carthage",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "迦太基", "en": "Carthage", "orig": [{ "lang": "la", "text": "Carthago" }] },
+  "aliases": { "zh": ["迦太基帝國", "迦太基共和國"], "en": ["Carthaginian Empire", "Carthaginian Republic"] },
+  "wikidata": "Q6343",
+  "time": { "start": -814, "end": -146, "approx": true },
+  "summary": {
+    "zh": "腓尼基城市推羅的殖民地，傳統上說建於前814年，後來成為西地中海的海上強權，掌控北非、西西里西部、薩丁尼亞與西班牙南部。三次布匿戰爭敗於[[roman-republic|羅馬共和國]]，前146年城破被毀。",
+    "en": "Phoenician colony of Tyre that became the leading sea power of the western Mediterranean; destroyed by Rome in 146 BC after the Punic Wars."
+  },
+  "detail": { "predecessors": [], "successors": ["roman-republic"], "parent": null, "members": [], "tint": "#4a6a7f" },
+  "provenance": { "authored_by": "historian-classical" }
+}

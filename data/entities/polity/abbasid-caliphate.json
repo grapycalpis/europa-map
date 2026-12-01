@@ -1,0 +1,40 @@
+{
+  "id": "abbasid-caliphate",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "阿拔斯哈里發國",
+    "en": "Abbasid Caliphate"
+  },
+  "aliases": {
+    "zh": [
+      "阿拔斯王朝",
+      "阿拉伯帝國"
+    ],
+    "en": [
+      "Abbasids"
+    ]
+  },
+  "wikidata": "Q12536",
+  "time": {
+    "start": 750,
+    "end": 1258
+  },
+  "summary": {
+    "zh": "750年推翻[[umayyad-caliphate|伍麥亞王朝]]後建立，762年起營建巴格達為都，學術文化鼎盛。10世紀後實權先後旁落於[[buyid-dynasty|布維希王朝]]與[[seljuk-empire|塞爾柱]]，1258年蒙古攻陷巴格達而亡。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "umayyad-caliphate"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#4f7f6a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "british-occupation-zone-of-germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德國英國占領區", "en": "British occupation zone of Germany", "orig": [{ "lang": "de", "text": "Britische Besatzungszone" }] },
+  "aliases": { "zh": ["英占區"], "en": [] },
+  "wikidata": null,
+  "time": { "start": 1945, "end": 1949 },
+  "summary": { "zh": "1945至1949年由[[united-kingdom|英國]]管理的德國西北部占領區，包括魯爾工業區與漢堡；1947年與美占區合併經濟管理，1949年併入[[west-germany|德意志聯邦共和國]]。", "en": "" },
+  "detail": { "predecessors": ["nazi-germany"], "successors": ["west-germany"], "parent": "allied-occupied-germany", "tint": "#958a72" },
+  "provenance": { "authored_by": "historian-modern" }
+}

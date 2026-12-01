@@ -1,0 +1,12 @@
+{
+  "id": "poland",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "波蘭", "en": "Poland", "orig": [{ "lang": "pl", "text": "Polska" }] },
+  "aliases": { "zh": ["波蘭第二共和國", "波蘭人民共和國", "波蘭共和國"], "en": ["Second Polish Republic", "Polish People's Republic", "Republic of Poland"] },
+  "wikidata": "Q36",
+  "time": { "start": 1918 },
+  "summary": { "zh": "1918年第一次世界大戰結束時復國，經波蘇戰爭確立東部邊界；1939年遭德蘇瓜分，戰後疆域整體西移並由共產黨執政，1989年轉型為民主共和國，2004年加入歐盟。", "en": "" },
+  "detail": { "predecessors": [], "successors": [], "tint": "#b27382" },
+  "provenance": { "authored_by": "historian-modern" }
+}

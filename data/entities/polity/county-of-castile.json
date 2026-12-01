@@ -1,0 +1,41 @@
+{
+  "id": "county-of-castile",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "卡斯提爾伯國",
+    "en": "County of Castile"
+  },
+  "aliases": {
+    "zh": [
+      "卡斯提亞伯國"
+    ],
+    "en": [
+      "Castile",
+      "Castilla"
+    ]
+  },
+  "wikidata": null,
+  "time": {
+    "start": 850,
+    "end": 1035,
+    "approx": true
+  },
+  "summary": {
+    "zh": "原為[[kingdom-of-leon|雷昂王國]]東部的邊防伯國，城堡林立而得名，10世紀費爾南·岡薩雷斯時取得實質自主。1035年斐迪南一世以此稱王，伯國升格為[[kingdom-of-castile|卡斯提爾王國]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [
+      "kingdom-of-castile"
+    ],
+    "parent": null,
+    "members": [],
+    "tint": "#b0855a"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

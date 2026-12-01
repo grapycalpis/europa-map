@@ -1,0 +1,12 @@
+{
+  "id": "iran",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "伊朗", "en": "Iran", "orig": [{ "lang": "fa", "text": "جمهوری اسلامی ایران" }] },
+  "aliases": { "zh": ["伊朗伊斯蘭共和國"], "en": ["Islamic Republic of Iran"] },
+  "wikidata": "Q794",
+  "time": { "start": 1979 },
+  "summary": { "zh": "1979年伊斯蘭革命推翻[[pahlavi-iran|巴勒維王朝]]後建立的伊斯蘭共和國，以最高領袖為國家最高權威；1980至1988年與[[iraq|伊拉克]]交戰。", "en": "" },
+  "detail": { "predecessors": ["pahlavi-iran"], "successors": [], "tint": "#4f8a85" },
+  "provenance": { "authored_by": "historian-modern" }
+}

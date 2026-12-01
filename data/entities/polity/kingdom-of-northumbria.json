@@ -1,0 +1,36 @@
+{
+  "id": "kingdom-of-northumbria",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "諾森布里亞王國",
+    "en": "Kingdom of Northumbria"
+  },
+  "aliases": {
+    "zh": [],
+    "en": [
+      "Northumbria"
+    ]
+  },
+  "wikidata": "Q107299",
+  "time": {
+    "start": 654,
+    "end": 954,
+    "approx": true
+  },
+  "summary": {
+    "zh": "由伯尼西亞與德伊勒合併而成的英格蘭北部王國，7至8世紀是修道院文化重鎮。9世紀末南部被丹麥人占據並以約克為中心立王，954年併入[[kingdom-of-england|英格蘭]]。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#7b8fa0"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

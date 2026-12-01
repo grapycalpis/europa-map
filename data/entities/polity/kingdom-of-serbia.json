@@ -1,0 +1,38 @@
+{
+  "id": "kingdom-of-serbia",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "塞爾維亞王國",
+    "en": "Kingdom of Serbia"
+  },
+  "aliases": {
+    "zh": [
+      "拉什卡"
+    ],
+    "en": [
+      "Raška",
+      "Serbian Kingdom"
+    ]
+  },
+  "wikidata": "Q2415003",
+  "time": {
+    "start": 1217,
+    "end": 1346
+  },
+  "summary": {
+    "zh": "1217年斯特凡·尼曼雅之子斯特凡加冕為王，拉什卡升格為王國。13至14世紀藉礦業致富並向南擴張，1346年斯特凡·杜尚稱帝，王國改為塞爾維亞帝國。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#a3706f"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

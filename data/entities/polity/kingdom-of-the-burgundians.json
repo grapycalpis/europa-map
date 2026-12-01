@@ -1,0 +1,15 @@
+{
+  "id": "kingdom-of-the-burgundians",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "勃艮第人王國", "en": "Kingdom of the Burgundians" },
+  "aliases": { "zh": ["勃艮第王國（古代）", "勃艮第人"], "en": ["Burgundians", "First Kingdom of Burgundy"] },
+  "wikidata": "Q13590051",
+  "time": { "start": 411, "end": 534, "approx": true },
+  "summary": {
+    "zh": "勃艮第人約411年在萊茵河中游建國，436年被羅馬將領埃提烏斯借匈人之力擊潰，443年移居隆河上游的薩保迪亞。其後以里昂、日內瓦為中心發展，534年被[[kingdom-of-the-franks|法蘭克王國]]併吞。",
+    "en": "Kingdom of the Burgundians, first on the middle Rhine (c. 411), resettled in the Rhône region in 443; annexed by the Franks in 534."
+  },
+  "detail": { "predecessors": [], "successors": ["kingdom-of-the-franks"], "parent": null, "members": [], "tint": "#a8706a" },
+  "provenance": { "authored_by": "historian-classical" }
+}

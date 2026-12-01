@@ -1,0 +1,20 @@
+{
+  "id": "duchy-of-oldenburg",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "奧爾登堡公國", "en": "Duchy of Oldenburg", "orig": [{ "lang": "de", "text": "Herzogtum Oldenburg" }] },
+  "aliases": { "zh": ["奧登堡公國", "奧爾登堡"], "en": ["Oldenburg"] },
+  "wikidata": "Q697084",
+  "time": { "start": 1774, "end": 1810 },
+  "summary": {
+    "zh": "1773年丹麥把[[county-of-oldenburg|奧爾登堡伯國]]讓予霍爾斯坦－戈托普家族的幼支，次年升為公國，公爵同時兼任呂北克主教；1810年遭拿破崙吞併，復國後於1815年升為[[grand-duchy-of-oldenburg|大公國]]。",
+    "en": "Duchy created in 1774 after Denmark ceded the County of Oldenburg to the younger Holstein-Gottorp line; annexed by France in 1810."
+  },
+  "detail": {
+    "predecessors": ["county-of-oldenburg"],
+    "successors": ["grand-duchy-of-oldenburg"],
+    "parent": "holy-roman-empire",
+    "tint": "#6a929c"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

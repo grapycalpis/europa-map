@@ -1,0 +1,42 @@
+{
+  "id": "crown-of-castile",
+  "type": "polity",
+  "status": "ready",
+  "name": {
+    "zh": "卡斯提爾王冠",
+    "en": "Crown of Castile"
+  },
+  "aliases": {
+    "zh": [
+      "卡斯提爾王國",
+      "卡斯提亞"
+    ],
+    "en": [
+      "Castile",
+      "Corona de Castilla"
+    ]
+  },
+  "wikidata": "Q217196",
+  "time": {
+    "start": 1230,
+    "end": 1715
+  },
+  "summary": {
+    "zh": "1230年[[kingdom-of-castile|卡斯提爾]]與[[kingdom-of-leon|雷昂]]永久合併後的王國聯合體，13世紀攻下哥多華與塞維亞，成為伊比利半島最大的基督教國家。1479年起與[[crown-of-aragon|亞拉岡王冠]]同一君主。",
+    "en": ""
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": [
+      "kingdom-of-castile",
+      "kingdom-of-leon"
+    ],
+    "successors": [],
+    "parent": null,
+    "members": [],
+    "tint": "#b38a58"
+  },
+  "provenance": {
+    "authored_by": "historian-medieval"
+  }
+}

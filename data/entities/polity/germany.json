@@ -1,0 +1,12 @@
+{
+  "id": "germany",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "德國", "en": "Germany", "orig": [{ "lang": "de", "text": "Bundesrepublik Deutschland" }] },
+  "aliases": { "zh": ["德意志聯邦共和國"], "en": ["Federal Republic of Germany"] },
+  "wikidata": "Q183",
+  "time": { "start": 1990 },
+  "summary": { "zh": "1990年10月[[east-germany|東德]]加入[[west-germany|聯邦德國]]而完成統一，首都遷回柏林；為歐盟人口最多、經濟規模最大的成員國。", "en": "" },
+  "detail": { "predecessors": ["west-germany", "east-germany"], "successors": [], "tint": "#8c846c" },
+  "provenance": { "authored_by": "historian-modern" }
+}

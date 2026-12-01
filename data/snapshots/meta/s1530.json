@@ -1,0 +1,15 @@
+{
+  "id": "s1530",
+  "year": 1530,
+  "from": 1526,
+  "to": 1541,
+  "source": "hb:world_1530@4b5039e5",
+  "caption": {
+    "zh": "1530年：[[ottoman-empire|鄂圖曼]]在莫哈赤擊潰匈牙利、兵臨維也納，查理五世兼領[[kingdom-of-spain|西班牙]]與[[holy-roman-empire|神聖羅馬帝國]]",
+    "en": "1530: after Mohács and the siege of Vienna, Charles V rules Spain and the Holy Roman Empire"
+  },
+  "note": {
+    "zh": "示意性近似，非測繪邊界。本快照以1526年莫哈赤戰役為始，適用到1541年鄂圖曼正式占領布達為止。已知限制：[[holy-roman-empire|神聖羅馬帝國]]內部諸邦與哈布斯堡家族領地未細分，王室匈牙利與克羅埃西亞被畫入帝國；上游提前把大不里士、巴格達、突尼斯、特萊姆森與威尼斯的克里特、賽普勒斯畫給鄂圖曼；波蘭王國與立陶宛大公國合為一塊，利沃尼亞也被畫入；佛羅倫斯塊包含錫耶納、曼托瓦等獨立小邦。",
+    "en": "Approximate, not surveyed boundaries. Known limitations: HRE members and Habsburg lands not subdivided; several later Ottoman conquests shown early; Poland and Lithuania merged."
+  }
+}

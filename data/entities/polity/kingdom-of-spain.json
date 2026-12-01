@@ -1,0 +1,21 @@
+{
+  "id": "kingdom-of-spain",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "西班牙王國", "en": "Kingdom of Spain", "orig": [{ "lang": "es", "text": "Monarquía Hispánica" }] },
+  "aliases": { "zh": ["西班牙君主國", "哈布斯堡西班牙"], "en": ["Spanish Monarchy", "Habsburg Spain", "Crown of Spain"] },
+  "wikidata": null,
+  "time": { "start": 1516 },
+  "summary": {
+    "zh": "[[crown-of-castile|卡斯提爾]]與[[crown-of-aragon|亞拉岡]]兩王冠自1479年起由天主教雙王共主，1516年查理一世同時繼承兩國，形成西班牙君主國；16至17世紀為橫跨歐洲與海外的強權。",
+    "en": "Union of the crowns of Castile and Aragon, joined dynastically in 1479 and inherited together by Charles I in 1516."
+  },
+  "detail": {
+    "capitals": [],
+    "predecessors": ["crown-of-castile", "crown-of-aragon"],
+    "successors": [],
+    "parent": null,
+    "tint": "#b5654a"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}

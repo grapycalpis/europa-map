@@ -1,0 +1,12 @@
+{
+  "id": "pahlavi-iran",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "巴勒維王朝", "en": "Pahlavi Iran", "orig": [{ "lang": "fa", "text": "دودمان پهلوی" }] },
+  "aliases": { "zh": ["伊朗王國", "巴列維王朝"], "en": ["Imperial State of Iran", "Pahlavi dynasty"] },
+  "wikidata": "Q107258515",
+  "time": { "start": 1925, "end": 1979 },
+  "summary": { "zh": "禮薩汗於1925年取代[[qajar-iran|卡加王朝]]後建立的王朝，1935年要求各國以「伊朗」稱呼其國並推動現代化；1979年伊斯蘭革命推翻君主制，由[[iran|伊斯蘭共和國]]取代。", "en": "" },
+  "detail": { "predecessors": ["qajar-iran"], "successors": ["iran"], "tint": "#4f8a85" },
+  "provenance": { "authored_by": "historian-modern" }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "republic-of-geneva",
+  "type": "polity",
+  "status": "ready",
+  "name": { "zh": "日內瓦共和國", "en": "Republic of Geneva", "orig": [{ "lang": "fr", "text": "République de Genève" }] },
+  "aliases": { "zh": ["日內瓦"], "en": ["Geneva"] },
+  "wikidata": "Q23366230",
+  "time": { "start": 1541, "end": 1798 },
+  "summary": {
+    "zh": "1530年代日內瓦擺脫薩伏依公爵與主教的統治並改奉新教，1541年喀爾文返回後成為歸正宗的中心；與[[old-swiss-confederacy|瑞士邦聯]]諸州結盟，1798年遭法國吞併。",
+    "en": "City republic that threw off Savoyard and episcopal rule in the 1530s and became the centre of Calvinism; allied with Swiss cantons until annexed by France in 1798."
+  },
+  "detail": {
+    "predecessors": [],
+    "successors": [],
+    "parent": null,
+    "tint": "#9ab0c0"
+  },
+  "provenance": { "authored_by": "historian-early-modern" }
+}
